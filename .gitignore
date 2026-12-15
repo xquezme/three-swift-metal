@@ -1,0 +1,67 @@
+# macOS
+.DS_Store
+
+# SwiftPM / Xcode
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+Package.resolved
+
+# Snapshots build output
+.build/snapshot-diffs/
+
+# Build artifacts (never commit or expose)
+build/
+dist/
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+
+# Internal plans, decision records, prompts, and scratch files (never commit or expose)
+Docs/adr/
+Docs/plans/
+plans/
+*.plan.md
+*.prompt
+*.prompt.*
+prompts/
+.prompts/
+internal/
+
+# Docusaurus docs site dependencies and build output
+docs/node_modules/
+docs/build/
+docs/.docusaurus/
+docs/.cache/
+
+# AI and agent tooling (never commit; skills/ is the only committed agent-facing directory)
+.hermes/
+AGENTS.md
+.plans/
+.claude/
+.claude-plugin/
+.codex/
+.cursor/
+.cursorrules
+.windsurf/
+.aider*
+.continue/
+.cody/
+.gemini/
+.qwen/
+.opencode/
+.openai/
+.chatgpt/
+.mcp.json
+CLAUDE.md
+CODEX.md
+GEMINI.md
+.copilot/
+.github/copilot-instructions.md
+# local agent scratch / prompts
+agent/
+*.prompt.md
+*.log

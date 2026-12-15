@@ -1,0 +1,125 @@
+---
+title: "ThreePostprocessing"
+sidebar_label: "ThreePostprocessing"
+description: "Public API reference for the ThreePostprocessing module."
+---
+
+Public API reference for `ThreePostprocessing`. Post-processing passes and the effect composer over Metal render targets.
+
+## Types
+
+- [`ACESFilmicToneMappingShader`](ACESFilmicToneMappingShader.md) — Applies the ACES filmic tone mapping curve with exposure control.
+- [`AfterimagePass`](AfterimagePass.md) — A post-processing pass that blends the previous frame into the current frame.
+- [`AfterimageShader`](AfterimageShader.md) — The afterimage shader definition for ShaderPass.
+- [`AnaglyphEffect`](AnaglyphEffect.md) — Creates an anaglyph stereo effect using off-axis stereo projections.
+- [`BasicShader`](BasicShader.md) — Displays a solid red half-transparent color.
+- [`BleachBypassShader`](BleachBypassShader.md) — Applies a bleach bypass film look using luminance blending.
+- [`BlendShader`](BlendShader.md) — Mixes two textures using a ratio and opacity.
+- [`BloomPass`](BloomPass.md) — A post-processing pass that adds a Gaussian blur of the scene to itself.
+- [`BlurShaderUtils`](BlurShaderUtils.md) — Sampling helpers for kernel-based post-processing shaders.
+- [`BokehDepthShader`](BokehDepthShader.md) — Depth-pass shader used by the bokeh depth of field effect.
+- [`BokehPass`](BokehPass.md) — A post-processing pass that applies a depth-of-field bokeh effect.
+- [`BokehShader`](BokehShader.md) — The depth-of-field bokeh shader definition for BokehPass.
+- [`BokehShader2`](BokehShader2.md) — Alias exported by the Three.js addons index for BokehShader.
+- [`BrightnessContrastShader`](BrightnessContrastShader.md) — Adjusts the brightness and contrast of a sampled image.
+- [`ClearMaskPass`](ClearMaskPass.md) — A post-processing pass that clears the stencil mask set by MaskPass.
+- [`ClearPass`](ClearPass.md) — A post-processing pass that clears the current read buffer or the canvas.
+- [`ColorCorrectionPass`](ColorCorrectionPass.md) — A post-processing pass that applies color correction.
+- [`ColorCorrectionShader`](ColorCorrectionShader.md) — The color correction shader definition for ShaderPass.
+- [`ColorifyShader`](ColorifyShader.md) — Tints a sampled image with a configurable color.
+- [`ConvolutionShader`](ConvolutionShader.md) — The convolution shader definition for BloomPass and ShaderPass.
+- [`CopyShader`](CopyShader.md) — The full-screen copy shader definition for ShaderPass.
+- [`CubeTexturePass`](CubeTexturePass.md) — Renders a cube texture over the full screen as a background pass.
+- [`DOFMipMapShader`](DOFMipMapShader.md) — Blends depth layers using mipmap-based depth of field.
+- [`DepthLimitedBlurShader`](DepthLimitedBlurShader.md) — A depth-aware separable blur shader for SSAO-style effects.
+- [`DigitalGlitch`](DigitalGlitch.md) — Applies RGB displacement and noise for a digital glitch look.
+- [`DotScreenPass`](DotScreenPass.md) — A post-processing pass that applies a dot screen effect.
+- [`DotScreenShader`](DotScreenShader.md) — The dot screen shader definition for ShaderPass.
+- [`EffectComposer`](EffectComposer.md) — Manages a chain of post-processing passes that produce the final frame.
+- [`ExposureShader`](ExposureShader.md) — Scales the sampled color by an exposure factor.
+- [`FXAAPass`](FXAAPass.md) — A post-processing pass that applies FXAA antialiasing.
+- [`FXAAShader`](FXAAShader.md) — The FXAA shader definition for ShaderPass.
+- [`FilmPass`](FilmPass.md) — A post-processing pass that adds animated film grain.
+- [`FilmShader`](FilmShader.md) — The film grain shader definition for ShaderPass.
+- [`FocusShader`](FocusShader.md) — A focus/DOF blur shader that samples a hexagonal neighborhood around each pixel.
+- [`FreiChenShader`](FreiChenShader.md) — A Frei-Chen edge detection shader.
+- [`FullScreenQuad`](FullScreenQuad.md) — A reusable full-screen quad helper for passes that fill the viewport.
+- [`GTAOBlendShader`](GTAOBlendShader.md) — The GTAOBlendShader shader definition for ShaderPass.
+- [`GTAODepthShader`](GTAODepthShader.md) — The GTAODepthShader shader definition for ShaderPass.
+- [`GTAOPass`](GTAOPass.md) — Ground-truth ambient occlusion pass.
+- [`GTAOShader`](GTAOShader.md) — The GTAOShader shader definition for ShaderPass.
+- [`GammaCorrectionPass`](GammaCorrectionPass.md) — A post-processing pass that applies gamma correction.
+- [`GammaCorrectionShader`](GammaCorrectionShader.md) — The gamma correction shader definition for ShaderPass.
+- [`GlitchPass`](GlitchPass.md) — Pass for creating a digital glitch effect.
+- [`HalftonePass`](HalftonePass.md) — A post-processing pass that applies an RGB halftone effect.
+- [`HalftoneShader`](HalftoneShader.md) — The RGB halftone shader definition for HalftonePass.
+- [`HorizontalBlurShader`](HorizontalBlurShader.md) — Applies a separable horizontal blur kernel.
+- [`HorizontalTiltShiftShader`](HorizontalTiltShiftShader.md) — The horizontal tilt-shift blur shader definition for ShaderPass.
+- [`HueSaturationShader`](HueSaturationShader.md) — Adjusts hue and saturation in YIQ color space.
+- [`KaleidoShader`](KaleidoShader.md) — Applies a kaleidoscope mirror effect around the image center.
+- [`LUTPass`](LUTPass.md) — Applies color grading through a 3D lookup table.
+- [`LuminosityHighPassShader`](LuminosityHighPassShader.md) — The luminosity high pass shader definition for UnrealBloomPass.
+- [`LuminosityShader`](LuminosityShader.md) — Converts the sampled color to luminance.
+- [`MaskPass`](MaskPass.md) — A post-processing pass that writes a stencil mask from a scene.
+- [`MirrorShader`](MirrorShader.md) — Mirrors a sampled image across one of four sides.
+- [`NormalMapShader`](NormalMapShader.md) — Converts a height map into a tangent-space normal map.
+- [`OutlinePass`](OutlinePass.md) — A post-processing pass that renders outlines around selected objects.
+- [`OutputPass`](OutputPass.md) — A post-processing pass that applies tone mapping and output color space transfer.
+- [`OutputShader`](OutputShader.md) — The output shader definition for OutputPass.
+- [`ParallaxBarrierEffect`](ParallaxBarrierEffect.md) — Creates a parallax barrier stereo effect using left and right eye render targets.
+- [`Pass`](Pass.md) — Base class for all post-processing passes.
+- [`PixelationPass`](PixelationPass.md) — A post-processing pass that quantizes the image into uniform pixel blocks.
+- [`PoissonDenoiseShader`](PoissonDenoiseShader.md) — Poisson denoise shader definition.
+- [`RGBShiftPass`](RGBShiftPass.md) — A post-processing pass that shifts the red and blue channels.
+- [`RGBShiftShader`](RGBShiftShader.md) — The RGB shift shader definition for ShaderPass.
+- [`RenderPass`](RenderPass.md) — A post-processing pass that renders a scene with a camera.
+- [`RenderPixelatedPass`](RenderPixelatedPass.md) — A render pass that produces a pixelated beauty pass.
+- [`RenderTransitionPass`](RenderTransitionPass.md) — Renders a transition between two scenes with an optional mask texture.
+- [`SAOPass`](SAOPass.md) — Scalable ambient obscurance pass.
+- [`SAOShader`](SAOShader.md) — A scalable ambient obscurance shader used by scalable ambient obscurance passes.
+- [`SMAABlendShader`](SMAABlendShader.md) — The SMAABlendShader shader definition for ShaderPass.
+- [`SMAAEdgesShader`](SMAAEdgesShader.md) — The SMAAEdgesShader shader definition for ShaderPass.
+- [`SMAAPass`](SMAAPass.md) — Applies Subpixel Morphological Antialiasing using three full-screen passes.
+- [`SMAAShader`](SMAAShader.md) — SMAA edge, weights, and blend shader definitions.
+- [`SMAAWeightsShader`](SMAAWeightsShader.md) — The SMAAWeightsShader shader definition for ShaderPass.
+- [`SSAARenderPass`](SSAARenderPass.md) — Re-renders a scene with jittered camera offsets and accumulates the samples.
+- [`SSAOBlurShader`](SSAOBlurShader.md) — A box blur shader for screen-space ambient occlusion results.
+- [`SSAODepthShader`](SSAODepthShader.md) — A depth visualization shader used by screen-space ambient occlusion passes.
+- [`SSAOPass`](SSAOPass.md) — Screen-space ambient occlusion pass.
+- [`SSAOShader`](SSAOShader.md) — A screen-space ambient occlusion shader.
+- [`SSRBlurShader`](SSRBlurShader.md) — The SSRBlurShader shader definition for ShaderPass.
+- [`SSRDepthShader`](SSRDepthShader.md) — The SSRDepthShader shader definition for ShaderPass.
+- [`SSRPass`](SSRPass.md) — A post-processing pass that computes screen-space reflections.
+- [`SSRPassOutput`](SSRPassOutput.md) — Output modes of SSRPass.
+- [`SSRShader`](SSRShader.md) — The SSRShader shader definition for ShaderPass.
+- [`SavePass`](SavePass.md) — A pass that saves the contents of the read buffer into a render target.
+- [`SepiaShader`](SepiaShader.md) — Applies a sepia color grade with a configurable amount.
+- [`ShaderPass`](ShaderPass.md) — A post-processing pass that renders a full-screen quad with a custom GLSL shader.
+- [`SobelOperatorShader`](SobelOperatorShader.md) — The Sobel edge detection shader definition for ShaderPass.
+- [`SobelPass`](SobelPass.md) — A post-processing pass that applies Sobel edge detection.
+- [`SubsurfaceScatteringShader`](SubsurfaceScatteringShader.md) — The subsurface scattering shader definition based on the Three.js Phong material.
+- [`TAARenderPass`](TAARenderPass.md) — Accumulates jittered camera samples across frames for temporal anti-aliasing.
+- [`TechnicolorPass`](TechnicolorPass.md) — A post-processing pass that applies the two-strip technicolor look.
+- [`TechnicolorShader`](TechnicolorShader.md) — The two-strip technicolor shader definition for ShaderPass.
+- [`TexturePass`](TexturePass.md) — A post-processing pass that renders a texture over the full screen.
+- [`TiltShiftPass`](TiltShiftPass.md) — A post-processing pass that fakes a tilt-shift depth of field with horizontal and vertical
+- [`ToonShader1`](ToonShader1.md) — Collection of stylized toon shaders.
+- [`ToonShader2`](ToonShader2.md) — Stylized two-tone outline shader.
+- [`ToonShaderDotted`](ToonShaderDotted.md) — Dotted toon shader.
+- [`ToonShaderHatching`](ToonShaderHatching.md) — Cross-hatched toon shader.
+- [`TriangleBlurShader`](TriangleBlurShader.md) — Applies a triangular blur kernel.
+- [`UnpackDepthRGBAShader`](UnpackDepthRGBAShader.md) — Visualizes packed depth from an RGBA depth texture.
+- [`UnrealBloomPass`](UnrealBloomPass.md) — A post-processing pass that creates a mip-based bloom effect.
+- [`VelocityShader`](VelocityShader.md) — Mesh velocity shader for motion vectors.
+- [`VerticalBlurShader`](VerticalBlurShader.md) — Applies a separable vertical blur kernel.
+- [`VerticalTiltShiftShader`](VerticalTiltShiftShader.md) — The vertical tilt-shift blur shader definition for ShaderPass.
+- [`VignettePass`](VignettePass.md) — A post-processing pass that applies the vignette shader.
+- [`VignetteShader`](VignetteShader.md) — The Eskil vignette shader definition for ShaderPass.
+- [`VolumeRenderShader1`](VolumeRenderShader1.md) — The volume ray-march shader definition for volume rendering.
+- [`VolumeShader`](VolumeShader.md) — Raycasting volume shader definition.
+- [`WaterRefractionShader`](WaterRefractionShader.md) — Simulates water refraction with animated distortion and overlay blending.
+
+## Top-level Declarations
+
+- `generateMagicSquareNoise` (func) — Generates a repeat-wrapped noise texture from a magic square angle sequence.
+- `generatePdSamplePointInitializer` (func) — Generates the GLSL sample vector initializer source for the Poisson denoise shader.

@@ -1,0 +1,116 @@
+---
+title: "ThreeMaterials"
+sidebar_label: "ThreeMaterials"
+description: "Public API reference for the ThreeMaterials module."
+---
+
+Public API reference for `ThreeMaterials`. Material models and built-in materials following the Three.js API.
+
+## Types
+
+- [`BlendEquation`](BlendEquation.md) — The blend equation used for custom blending.
+- [`BlendFactor`](BlendFactor.md) — A blend factor used by custom blending.
+- [`Blending`](Blending.md) — The blending mode of a material.
+- [`CombineOperation`](CombineOperation.md) — How an environment map is combined with the surface color.
+- [`CullFace`](CullFace.md) — Which faces are culled during rasterization.
+- [`DepthFunc`](DepthFunc.md) — The depth comparison function used by a material.
+- [`DepthPacking`](DepthPacking.md) — The depth packing format of a depth material.
+- [`GLSLVersion`](GLSLVersion.md) — The GLSL version of a shader material.
+- [`LineBasicMaterial`](LineBasicMaterial.md) — A material for rendering simple lines.
+- [`LineDashedMaterial`](LineDashedMaterial.md) — A material for rendering dashed lines.
+- [`Material`](Material.md) — Abstract base class for materials.
+- [`MaterialColorConvertible`](MaterialColorConvertible.md) — A color value accepted by material parameter initializers.
+- [`Materials`](Materials.md) — Registry of the built-in material types.
+- [`MeshBasicMaterial`](MeshBasicMaterial.md) — A material for drawing geometries in a simple shaded way.
+- [`MeshDepthMaterial`](MeshDepthMaterial.md) — A material for drawing geometry by depth.
+- [`MeshDistanceMaterial`](MeshDistanceMaterial.md) — A material used internally for shadow mapping with point lights.
+- [`MeshLambertMaterial`](MeshLambertMaterial.md) — A material for non-shiny surfaces with per-fragment lighting.
+- [`MeshMatcapMaterial`](MeshMatcapMaterial.md) — A material shaded by a matcap texture.
+- [`MeshNormalMaterial`](MeshNormalMaterial.md) — A material that maps normals to colors.
+- [`MeshPhongMaterial`](MeshPhongMaterial.md) — A material for shiny surfaces with specular highlights.
+- [`MeshPhysicalMaterial`](MeshPhysicalMaterial.md) — A physically based material that extends the standard material with clearcoat, transmission, sheen, and other effects.
+- [`MeshStandardMaterial`](MeshStandardMaterial.md) — A physically based material using metalness and roughness.
+- [`MeshToonMaterial`](MeshToonMaterial.md) — A material for non-shiny toon-style surfaces.
+- [`NormalMapType`](NormalMapType.md) — The coordinate space of a normal map.
+- [`PointsMaterial`](PointsMaterial.md) — A material for rendering points.
+- [`Precision`](Precision.md) — The shader precision override for a material.
+- [`RawShaderMaterial`](RawShaderMaterial.md) — A material for custom shaders without built-in shader prefix injection.
+- [`ShaderMaterial`](ShaderMaterial.md) — A material for custom GLSL shaders with built-in engine integration.
+- [`ShaderSource`](ShaderSource.md) — The shader source passed to a material's onBeforeCompile callback.
+- [`ShadowMaterial`](ShadowMaterial.md) — A material for rendering shadows.
+- [`Side`](Side.md) — Which side of faces is rendered.
+- [`SpriteMaterial`](SpriteMaterial.md) — A material for rendering sprites.
+- [`StencilFunc`](StencilFunc.md) — The stencil comparison function used by a material.
+- [`StencilOp`](StencilOp.md) — A stencil operation used by a material.
+
+## Top-level Declarations
+
+- `AddEquation` (let) — Adds the source and destination values.
+- `AddOperation` (let) — Adds the environment map to the surface color.
+- `AdditiveBlending` (let) — Adds the source color to the destination color.
+- `AlwaysDepth` (let) — Always passes the depth comparison.
+- `AlwaysStencilFunc` (let) — Always passes the stencil comparison.
+- `BackSide` (let) — Renders the back side of faces.
+- `BasicDepthPacking` (let) — Packs depth into a single channel.
+- `ConstantAlphaFactor` (let) — Multiplies by the constant blend alpha.
+- `ConstantColorFactor` (let) — Multiplies by the constant blend color.
+- `CullFaceBack` (let) — Culls back faces.
+- `CullFaceFront` (let) — Culls front faces.
+- `CullFaceFrontBack` (let) — Culls front and back faces.
+- `CullFaceNone` (let) — Disables face culling.
+- `CustomBlending` (let) — Uses custom blend factors and equations.
+- `DecrementStencilOp` (let) — Decrements the stencil buffer value.
+- `DecrementWrapStencilOp` (let) — Decrements the stencil buffer value, wrapping at zero.
+- `DoubleSide` (let) — Renders both sides of faces.
+- `DstAlphaFactor` (let) — Multiplies by the destination alpha.
+- `DstColorFactor` (let) — Multiplies by the destination color.
+- `EqualDepth` (let) — Passes when the incoming depth is equal to the stored depth.
+- `EqualStencilFunc` (let) — Passes when the reference value equals the stored value.
+- `FrontSide` (let) — Renders the front side of faces.
+- `GLSL1` (let) — GLSL ES 1.00.
+- `GLSL3` (let) — GLSL ES 3.00.
+- `GreaterDepth` (let) — Passes when the incoming depth is greater than the stored depth.
+- `GreaterEqualDepth` (let) — Passes when the incoming depth is greater than or equal to the stored depth.
+- `GreaterEqualStencilFunc` (let) — Passes when the reference value is greater than or equal to the stored value.
+- `GreaterStencilFunc` (let) — Passes when the reference value is greater than the stored value.
+- `IncrementStencilOp` (let) — Increments the stencil buffer value.
+- `IncrementWrapStencilOp` (let) — Increments the stencil buffer value, wrapping at the maximum.
+- `InvertStencilOp` (let) — Bitwise inverts the stencil buffer value.
+- `KeepStencilOp` (let) — Keeps the current stencil buffer value.
+- `LessDepth` (let) — Passes when the incoming depth is less than the stored depth.
+- `LessEqualDepth` (let) — Passes when the incoming depth is less than or equal to the stored depth.
+- `LessEqualStencilFunc` (let) — Passes when the reference value is less than or equal to the stored value.
+- `LessStencilFunc` (let) — Passes when the reference value is less than the stored value.
+- `MaterialBlending` (let) — Uses the material's own blend settings during rendering.
+- `MaxEquation` (let) — Keeps the maximum of source and destination.
+- `MinEquation` (let) — Keeps the minimum of source and destination.
+- `MixOperation` (let) — Mixes the surface color and the environment map using reflectivity.
+- `MultiplyBlending` (let) — Multiplies the source color with the destination color.
+- `MultiplyOperation` (let) — Multiplies the surface color with the environment map.
+- `NeverDepth` (let) — Never passes the depth comparison.
+- `NeverStencilFunc` (let) — Never passes the stencil comparison.
+- `NoBlending` (let) — Disables blending.
+- `NormalBlending` (let) — Blends source and destination with normal alpha blending.
+- `NotEqualDepth` (let) — Passes when the incoming depth is not equal to the stored depth.
+- `NotEqualStencilFunc` (let) — Passes when the reference value does not equal the stored value.
+- `ObjectSpaceNormalMap` (let) — Interprets normal maps in object space.
+- `OneFactor` (let) — Multiplies by one.
+- `OneMinusConstantAlphaFactor` (let) — Multiplies by one minus the constant blend alpha.
+- `OneMinusConstantColorFactor` (let) — Multiplies by one minus the constant blend color.
+- `OneMinusDstAlphaFactor` (let) — Multiplies by one minus the destination alpha.
+- `OneMinusDstColorFactor` (let) — Multiplies by one minus the destination color.
+- `OneMinusSrcAlphaFactor` (let) — Multiplies by one minus the source alpha.
+- `OneMinusSrcColorFactor` (let) — Multiplies by one minus the source color.
+- `RGBADepthPacking` (let) — Packs depth into all four RGBA channels.
+- `RGBDepthPacking` (let) — Packs depth into the RGB channels.
+- `RGDepthPacking` (let) — Packs depth into the RG channels.
+- `ReplaceStencilOp` (let) — Replaces the stencil buffer value with the reference value.
+- `ReverseSubtractEquation` (let) — Subtracts the source from the destination.
+- `SrcAlphaFactor` (let) — Multiplies by the source alpha.
+- `SrcAlphaSaturateFactor` (let) — Multiplies by the saturated source alpha.
+- `SrcColorFactor` (let) — Multiplies by the source color.
+- `SubtractEquation` (let) — Subtracts the destination from the source.
+- `SubtractiveBlending` (let) — Subtracts the source color from the destination color.
+- `TangentSpaceNormalMap` (let) — Interprets normal maps in tangent space.
+- `ZeroFactor` (let) — Multiplies by zero.
+- `ZeroStencilOp` (let) — Sets the stencil buffer value to zero.

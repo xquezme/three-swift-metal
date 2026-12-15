@@ -1,0 +1,419 @@
+---
+title: "ThreeHelpers"
+sidebar_label: "ThreeHelpers"
+description: "Public API reference for the ThreeHelpers module."
+---
+
+Public API reference for `ThreeHelpers`. Scene-graph helpers for axes, grids, bounds, lights, cameras, and skeletons.
+
+## Types
+
+- [`AnimationPathHelper`](AnimationPathHelper.md) — Visualizes the motion path of an animated object from position keyframes.
+- [`ArrowHelper`](ArrowHelper.md) — A 3D arrow object for visualizing directions.
+- [`AsciiEffect`](AsciiEffect.md) — Renders a scene into a character-cell ASCII frame.
+- [`AxesHelper`](AxesHelper.md) — An axis object to visualize the 3 axes in a simple way.
+- [`BenchGenerator`](BenchGenerator.md) — Generates instanced city benches from merged box parts.
+- [`Box3Helper`](Box3Helper.md) — A helper object to visualize an instance of Box3.
+- [`BoxHelper`](BoxHelper.md) — A helper object that graphically shows the world-axis-aligned bounding box
+- [`BrightnessModule`](BrightnessModule.md) — A brightness module.
+- [`BrightnessParams`](BrightnessParams.md) — Parameters for BrightnessModule.
+- [`BufferGeometryUtils`](BufferGeometryUtils.md) — Utility functions for merging, copying, and modifying buffer geometries.
+- [`CSM`](CSM.md) — Cascaded Shadow Maps helper for directional lights.
+- [`CSMFrustum`](CSMFrustum.md) — Represents the frustum of a cascaded shadow map instance.
+- [`CSMHelper`](CSMHelper.md) — Visual helper that displays cascade frustums for a CSM instance.
+- [`CSMShader`](CSMShader.md) — Shader chunks and material factory for cascaded shadow maps.
+- [`CSMShadowNode`](CSMShadowNode.md) — Cascaded shadow map node data for directional lights.
+- [`CSS2DObject`](CSS2DObject.md) — An object rendered as a native platform view by CSS2DRenderer.
+- [`CSS2DRenderer`](CSS2DRenderer.md) — Renders CSS2DObject views by projecting world positions to screen space.
+- [`CSS3DObject`](CSS3DObject.md) — A 3D object rendered as a native view with Core Animation transformations.
+- [`CSS3DRenderer`](CSS3DRenderer.md) — Renders CSS3DObject and CSS3DSprite views with a native view hierarchy
+- [`CSS3DSprite`](CSS3DSprite.md) — A CSS3D object rendered as a billboard sprite.
+- [`CameraHelper`](CameraHelper.md) — A helper that visualizes the frustum of a camera using line segments.
+- [`CarGenerator`](CarGenerator.md) — Generates instanced city cars bucketed by body type.
+- [`ChannelMixer`](ChannelMixer.md) — A channel mixer matrix with one row per output channel.
+- [`CityGenerator`](CityGenerator.md) — Generates a city block grid with towers, sidewalks, roads, and street furniture.
+- [`CityGeneratorUtils`](CityGeneratorUtils.md) — Shared helpers for procedural city generators.
+- [`ClusteredLighting`](ClusteredLighting.md) — Tiled/clustered lighting strategy.
+- [`ClusteredLightsNode`](ClusteredLightsNode.md) — Forward+ clustered lighting node for point and spot lights.
+- [`ColorGrading`](ColorGrading.md) — A native model for the color grading inspector extension.
+- [`ColorGradingOptions`](ColorGradingOptions.md) — Options for the color grading extension model.
+- [`ColorGradingParameters`](ColorGradingParameters.md) — A type alias for the grading parameter set.
+- [`ColorGradingParams`](ColorGradingParams.md) — The full color grading parameter set used by the LUT math functions.
+- [`ColorWheel`](ColorWheel.md) — A native model for the color balance wheel control.
+- [`ColorWheelModule`](ColorWheelModule.md) — A color wheel module for lift, gamma balance, gain, and offset.
+- [`ColorWheelValues`](ColorWheelValues.md) — A four-component color balance value for a grading wheel.
+- [`ComputeStats`](ComputeStats.md) — Statistics for one compute dispatch.
+- [`Console`](Console.md) — The Console tab with filters, badges, and message deduplication.
+- [`ContrastModule`](ContrastModule.md) — A contrast and pivot module.
+- [`ContrastParams`](ContrastParams.md) — Parameters for ContrastModule.
+- [`ConvexGeometry`](ConvexGeometry.md) — Generates a convex hull mesh from a set of points.
+- [`ConvexHull`](ConvexHull.md) — A convex hull builder using an incremental half-edge algorithm.
+- [`ConvexObjectBreaker`](ConvexObjectBreaker.md) — Breaks convex meshes into pieces around impact points and planes.
+- [`CurveEditor`](CurveEditor.md) — A native model for the tone curve editor.
+- [`CurveEditorOptions`](CurveEditorOptions.md) — Options for the curve editor model.
+- [`CurvePoint`](CurvePoint.md) — A point on a color curve.
+- [`CurveSet`](CurveSet.md) — The master and per-channel tone curves.
+- [`CurvesModule`](CurvesModule.md) — A tone curves module.
+- [`CurvesParams`](CurvesParams.md) — Parameters for CurvesModule.
+- [`DebugEnvironment`](DebugEnvironment.md) — A simple room environment for development lighting.
+- [`DecalGeometry`](DecalGeometry.md) — A geometry projected onto a mesh surface as a decal.
+- [`DecalVertex`](DecalVertex.md) — A vertex pair used while clipping decal geometry in projector space.
+- [`DetachedTabLayout`](DetachedTabLayout.md) — The saved position and size of a detached tab window.
+- [`DirectionalLightHelper`](DirectionalLightHelper.md) — A helper object to assist with visualizing a DirectionalLight's effect on
+- [`DynamicLighting`](DynamicLighting.md) — Dynamic per-scene lighting strategy with configurable light limits.
+- [`DynamicLightsNode`](DynamicLightsNode.md) — Batches analytic scene lights into a single node graph.
+- [`EdgeSplitModifier`](EdgeSplitModifier.md) — Modifies a geometry by splitting faces at sharp edges.
+- [`ExposureHueModule`](ExposureHueModule.md) — An exposure, brightness, and hue module.
+- [`ExposureHueParams`](ExposureHueParams.md) — Parameters for ExposureHueModule.
+- [`ExposureModule`](ExposureModule.md) — An exposure module.
+- [`ExposureParams`](ExposureParams.md) — Parameters for ExposureModule.
+- [`Extension`](Extension.md) — A tab that can serialize its state and reacts to layout changes.
+- [`Face`](Face.md) — A face of a convex hull half-edge structure.
+- [`Flow`](Flow.md) — Moves a cloned object along one or more spline curves.
+- [`ForestGenerator`](ForestGenerator.md) — A procedural forest generator that instances tree canopies over a terrain.
+- [`GPUComputationRenderer`](GPUComputationRenderer.md) — CPU-side controller for GPU ping-pong computation variables.
+- [`GeometryCompressionUtils`](GeometryCompressionUtils.md) — Utilities for packing geometry attributes into compact integer encodings.
+- [`Graph`](Graph.md) — A native model for the inspector line graph.
+- [`GraphPoint`](GraphPoint.md) — A graph point.
+- [`GridHelper`](GridHelper.md) — An object to define two-dimensional grids of lines.
+- [`GroundedSkybox`](GroundedSkybox.md) — A ground-projected skybox.
+- [`GroundedSkyboxError`](GroundedSkyboxError.md) — enum GroundedSkyboxError
+- [`Gyroscope`](Gyroscope.md) — An object that takes its position from the scene hierarchy but uses its local rotation as world rotation.
+- [`HSVColor`](HSVColor.md) — A hue, saturation, and value color value.
+- [`HTMLMesh`](HTMLMesh.md) — Renders a native platform view onto a textured plane mesh.
+- [`HalfEdge`](HalfEdge.md) — A directed half-edge linking a vertex to its face.
+- [`HemisphereLightHelper`](HemisphereLightHelper.md) — A helper that creates a visual aid consisting of a spherical mesh for a
+- [`HueModule`](HueModule.md) — A hue shift module.
+- [`HueParams`](HueParams.md) — Parameters for HueModule.
+- [`HydrantGenerator`](HydrantGenerator.md) — Generates instanced fire hydrants from merged cylinder and sphere parts.
+- [`ImportedCubeInfo`](ImportedCubeInfo.md) — An imported 3D LUT cube definition.
+- [`ImportedCubeModule`](ImportedCubeModule.md) — An imported 3D LUT cube module.
+- [`ImportedCubeParams`](ImportedCubeParams.md) — Parameters for ImportedCubeModule.
+- [`Inspector`](Inspector.md) — The full inspector with profiler tabs, console forwarding, and parameters.
+- [`InspectorBase`](InspectorBase.md) — Base class for inspectors that receive renderer frame callbacks.
+- [`InspectorCanvasTarget`](InspectorCanvasTarget.md) — A canvas target model used by the Viewer tab.
+- [`InspectorClassList`](InspectorClassList.md) — A list of CSS class names for an inspector element.
+- [`InspectorColorValue`](InspectorColorValue.md) — A color value representation.
+- [`InspectorCycle`](InspectorCycle.md) — A timed display refresh cycle.
+- [`InspectorDisplayCycle`](InspectorDisplayCycle.md) — The refresh cycles for the inspector overlays.
+- [`InspectorElement`](InspectorElement.md) — A native view node for the inspector interface.
+- [`InspectorEvent`](InspectorEvent.md) — An event delivered to an inspector element.
+- [`InspectorExtension`](InspectorExtension.md) — A registered extension entry.
+- [`InspectorExtensionDescriptor`](InspectorExtensionDescriptor.md) — An extension description shown in the Settings tab.
+- [`InspectorFrame`](InspectorFrame.md) — One frame recorded by the renderer inspector.
+- [`InspectorInfoIcon`](InspectorInfoIcon.md) — A native info icon with an interactive tooltip.
+- [`InspectorMemoryInfo`](InspectorMemoryInfo.md) — Memory counters reported by a renderer.
+- [`InspectorNodeFrame`](InspectorNodeFrame.md) — The node frame values observed from a renderer.
+- [`InspectorOptions`](InspectorOptions.md) — Options for the inspector.
+- [`InspectorRendererSource`](InspectorRendererSource.md) — The renderer operations that the inspector observes.
+- [`InspectorStackTrace`](InspectorStackTrace.md) — A captured stack trace attached to a console message.
+- [`InspectorStatsContainer`](InspectorStatsContainer.md) — A node that holds child statistics.
+- [`InspectorStatsData`](InspectorStatsData.md) — Aggregated timing data for a call identifier.
+- [`InspectorStyleDeclaration`](InspectorStyleDeclaration.md) — Inline style properties for an inspector element.
+- [`InspectorTabBase`](InspectorTabBase.md) — The shared base class for tabs that wrap an inspector tab model.
+- [`InspectorTabController`](InspectorTabController.md) — A tab wrapper that receives inspector lifecycle calls.
+- [`InspectorTimestampQuery`](InspectorTimestampQuery.md) — A timestamp query category.
+- [`InspectorValueSpan`](InspectorValueSpan.md) — A native equivalent of an inspector value span holding display text.
+- [`InspectorWindowEvents`](InspectorWindowEvents.md) — Window resize notifications that inspector tabs observe.
+- [`InstancedFlow`](InstancedFlow.md) — Instanced flow moving many instances along curves.
+- [`InstancedMeshGenerator`](InstancedMeshGenerator.md) — Base class for generators that merge parts into one instanced mesh.
+- [`InteractionManager`](InteractionManager.md) — Projects registered object transforms into viewport matrices for HTML overlay alignment.
+- [`InteractiveGroup`](InteractiveGroup.md) — Groups interactive child objects and raycasts pointer events against them.
+- [`Item`](Item.md) — A hierarchical inspector list item.
+- [`LDrawUtils`](LDrawUtils.md) — Utilities for merging LDraw models by material.
+- [`LUT3DStyle`](LUT3DStyle.md) — The style definitions for the color grading interface.
+- [`LUTParameters`](LUTParameters.md) — A type alias for the grading parameter set.
+- [`Lensflare`](Lensflare.md) — A camera-space lens flare composed of additive flare elements.
+- [`LensflareElement`](LensflareElement.md) — A single flare element used by lens flare effects.
+- [`LensflareMesh`](LensflareMesh.md) — A lens flare mesh variant with the Three.js LensflareMesh type name.
+- [`LightMapper`](LightMapper.md) — Accumulates irradiance samples into an offscreen lightmap texture.
+- [`LightProbeGenerator`](LightProbeGenerator.md) — Generates spherical-harmonic light probes from cube environments.
+- [`LightProbeGeneratorError`](LightProbeGeneratorError.md) — enum LightProbeGeneratorError
+- [`LightProbeGrid`](LightProbeGrid.md) — A uniform volumetric grid of light probes.
+- [`LightProbeGridHelper`](LightProbeGridHelper.md) — Visualizes light probe cells as instanced spheres.
+- [`LightProbeGridHelperWebGL`](LightProbeGridHelperWebGL.md) — Visualizes a light-probe grid with spheres shaded by L2 spherical harmonics.
+- [`LightProbeGridNode`](LightProbeGridNode.md) — A native light-probe grid node wrapper that exposes grid irradiance sampling.
+- [`LightProbeGridUtils`](LightProbeGridUtils.md) — Helpers for replacing sun lights with directional lights during light probing.
+- [`LightProbeGridWebGL`](LightProbeGridWebGL.md) — A volumetric grid of L2 spherical-harmonic irradiance probes.
+- [`LightProbeGridWebGLError`](LightProbeGridWebGLError.md) — Errors thrown by LightProbeGridWebGL baking.
+- [`LightProbeHelper`](LightProbeHelper.md) — Renders a sphere that visualizes the irradiance of a light probe.
+- [`Lighting`](Lighting.md) — Base class for scene lighting strategies.
+- [`LightingNode`](LightingNode.md) — A lightweight native node produced by lighting strategies.
+- [`Line2`](Line2.md) — A connected polyline rendered as fat line segments.
+- [`LineGeometry`](LineGeometry.md) — A chain of vertices forming a polyline for wide-line rendering.
+- [`LineMaterial`](LineMaterial.md) — Material parameters for fat lines.
+- [`LineSegments2`](LineSegments2.md) — A mesh that renders line segments as screen-space or world-space quads.
+- [`LineSegmentsGeometry`](LineSegmentsGeometry.md) — A series of vertex pairs forming line segments for wide-line rendering.
+- [`List`](List.md) — A table-like inspector list.
+- [`MarchingCubes`](MarchingCubes.md) — A marching-cubes metaball surface mesh.
+- [`Memory`](Memory.md) — The Memory tab with renderer resource counters and a graph.
+- [`MeshletAttributeLayout`](MeshletAttributeLayout.md) — Layout of a cached vertex attribute in the meshlet vertex buffer.
+- [`MeshletBatch`](MeshletBatch.md) — A batch of objects sharing clusters and a material.
+- [`MeshletBatchInstance`](MeshletBatchInstance.md) — One object instance stored by a meshlet batch.
+- [`MeshletCluster`](MeshletCluster.md) — One meshlet cluster with bounds and backface cone data.
+- [`MeshletClusterSet`](MeshletClusterSet.md) — Clustered triangles and levels of detail for one geometry.
+- [`MeshletClusterizer`](MeshletClusterizer.md) — Builds meshlet clusters and simplified levels of detail from triangles.
+- [`MeshletCulling`](MeshletCulling.md) — The shared state of the batches in one render list.
+- [`MeshletCullingCapacity`](MeshletCullingCapacity.md) — The capacity of a meshlet culling pass.
+- [`MeshletDrawMaterial`](MeshletDrawMaterial.md) — A node material that reads live properties from a source material.
+- [`MeshletDrawingPipeline`](MeshletDrawingPipeline.md) — A drawing pipeline that clusters meshes into meshlets, culls them, and draws them.
+- [`MeshletGeometryData`](MeshletGeometryData.md) — Chunked meshlet buffers and accessors.
+- [`MeshletGeometryError`](MeshletGeometryError.md) — Errors thrown while creating meshlet geometry data.
+- [`MeshletGeometryUtils`](MeshletGeometryUtils.md) — Meshlet geometry generation helpers.
+- [`MeshletHZBComputeNode`](MeshletHZBComputeNode.md) — Descriptor of one hierarchical depth compute dispatch.
+- [`MeshletHZBLevel`](MeshletHZBLevel.md) — One level of the hierarchical depth buffer.
+- [`MeshletLevel`](MeshletLevel.md) — One simplified level of detail of a clustered geometry.
+- [`MeshletOcclusion`](MeshletOcclusion.md) — Occlusion data of a view: depth target, scene, and hierarchical depth levels.
+- [`MeshletPipelineError`](MeshletPipelineError.md) — Errors thrown by the meshlet pipeline helpers.
+- [`MeshletPipelineInfo`](MeshletPipelineInfo.md) — The rendered counters of a meshlet pipeline.
+- [`MeshletRenderResult`](MeshletRenderResult.md) — A CPU-readable render result with color and depth.
+- [`MeshletTriangle`](MeshletTriangle.md) — A triangle with three local vertex indices.
+- [`Module`](Module.md) — The base class for color grading card modules.
+- [`MorphBlendMesh`](MorphBlendMesh.md) — An animated mesh that can play several morph target animations at once.
+- [`NRRDLoader`](NRRDLoader.md) — Loads NRRD medical volume files into Volume objects.
+- [`NRRDLoaderError`](NRRDLoaderError.md) — Errors thrown by NRRDLoader.
+- [`ObjectStats`](ObjectStats.md) — Timing statistics for one render or compute call.
+- [`Octree`](Octree.md) — Spatial octree for triangle meshes.
+- [`OctreeCollision`](OctreeCollision.md) — struct OctreeCollision
+- [`OctreeHelper`](OctreeHelper.md) — Visualizes an Octree as yellow wireframe boxes.
+- [`OctreeRayResult`](OctreeRayResult.md) — struct OctreeRayResult
+- [`OutlineEffect`](OutlineEffect.md) — Renders a scene with optional outline overdraw.
+- [`OutputModule`](OutputModule.md) — An output file name module.
+- [`OutputParams`](OutputParams.md) — Parameters for OutputModule.
+- [`ParameterEditor`](ParameterEditor.md) — A bound parameter editor returned by a parameters group.
+- [`ParameterRecord`](ParameterRecord.md) — One registered parameter row.
+- [`Parameters`](Parameters.md) — The Parameters tab with inspector parameter groups.
+- [`ParametersGroup`](ParametersGroup.md) — A collapsible group of parameters.
+- [`ParametersOptions`](ParametersOptions.md) — Options for the Parameters tab.
+- [`ParsedCube`](ParsedCube.md) — The result of parsing an Adobe .CUBE file.
+- [`Performance`](Performance.md) — The Performance tab with call timing rows and graphs.
+- [`PersonGenerator`](PersonGenerator.md) — Generates instanced city pedestrians in walk and stand poses.
+- [`PlaneHelper`](PlaneHelper.md) — A helper object to visualize an instance of Plane.
+- [`PointLightHelper`](PointLightHelper.md) — A helper object consisting of a spherical mesh for visualizing a PointLight.
+- [`PolarGridHelper`](PolarGridHelper.md) — An object to define polar grids.
+- [`PositionalAudioHelper`](PositionalAudioHelper.md) — Displays the directional cone of a positional audio source.
+- [`Profiler`](Profiler.md) — The profiler panel with tabs, resizing, detachment, and layout storage.
+- [`ProfilerEvent`](ProfilerEvent.md) — An event from the profiler panel.
+- [`ProfilerInspectorHost`](ProfilerInspectorHost.md) — A host object that provides a script nonce.
+- [`ProfilerOptions`](ProfilerOptions.md) — Options for the profiler.
+- [`ProgressiveLightMap`](ProgressiveLightMap.md) — Accumulates a progressive lightmap over semi-static scene objects.
+- [`Projector`](Projector.md) — A legacy scene projector that flattens visible scene objects into renderable faces, lines, and sprites.
+- [`RGBColor`](RGBColor.md) — A linear red, green, and blue color value.
+- [`RapierHelper`](RapierHelper.md) — Displays collider outlines supplied by a physics debug renderer.
+- [`RectAreaLightHelper`](RectAreaLightHelper.md) — A helper object to visualize a RectAreaLight.
+- [`RectAreaLightTexturesLib`](RectAreaLightTexturesLib.md) — Provides the linear transform cosine (LTC) lookup textures used by rect area lights.
+- [`RectAreaLightUniformsLib`](RectAreaLightUniformsLib.md) — Initializes shared LTC textures for rect area light materials.
+- [`Reflector`](Reflector.md) — A flat reflective surface that renders a mirrored view of the scene.
+- [`ReflectorForSSRPass`](ReflectorForSSRPass.md) — A reflector variant that exposes its reflection pass for screen-space reflection chains.
+- [`ReflectorShader`](ReflectorShader.md) — The default reflection projection shader for Reflector.
+- [`Refractor`](Refractor.md) — A flat refractive surface that renders the scene through a clipped virtual camera.
+- [`RefractorShader`](RefractorShader.md) — The default refraction projection shader for Refractor.
+- [`RenderStats`](RenderStats.md) — Statistics for one scene render.
+- [`RenderableFace`](RenderableFace.md) — A projected triangle face.
+- [`RenderableLine`](RenderableLine.md) — A projected line segment.
+- [`RenderableObject`](RenderableObject.md) — A projected object entry used by the legacy projector.
+- [`RenderableSprite`](RenderableSprite.md) — A projected sprite entry.
+- [`RenderableVertex`](RenderableVertex.md) — A projected vertex position with world and screen coordinates.
+- [`RendererInspector`](RendererInspector.md) — Inspects renderer frames, calls, timestamps, and memory data.
+- [`RendererModule`](RendererModule.md) — A renderer tone mapping module.
+- [`RendererParams`](RendererParams.md) — Parameters for RendererModule.
+- [`RollerCoasterGeometry`](RollerCoasterGeometry.md) — Procedural roller coaster track geometry.
+- [`RollerCoasterLiftersGeometry`](RollerCoasterLiftersGeometry.md) — Procedural roller coaster support lifter geometry.
+- [`RollerCoasterShadowGeometry`](RollerCoasterShadowGeometry.md) — Procedural roller coaster shadow geometry.
+- [`RoomEnvironment`](RoomEnvironment.md) — A scene that contains a basic room setup for image-based lighting.
+- [`SVGElement`](SVGElement.md) — A lightweight SVG element tree produced by SVGRenderer and used by SVGObject.
+- [`SVGObject`](SVGObject.md) — A scene object whose custom SVG node is inserted by SVGRenderer.
+- [`SVGRenderer`](SVGRenderer.md) — Renders a scene to an SVG element tree.
+- [`SatVibranceModule`](SatVibranceModule.md) — A combined saturation and vibrance module.
+- [`SatVibranceParams`](SatVibranceParams.md) — Parameters for SatVibranceModule.
+- [`SaturationModule`](SaturationModule.md) — A saturation module.
+- [`SaturationParams`](SaturationParams.md) — Parameters for SaturationModule.
+- [`SceneOptimizer`](SceneOptimizer.md) — Converts individual scene meshes into BatchedMesh or InstancedMesh instances.
+- [`SceneOptimizerError`](SceneOptimizerError.md) — Errors produced by SceneOptimizer.
+- [`SceneUtils`](SceneUtils.md) — Helper functions for scene graph and instanced mesh utilities.
+- [`Sculptor`](Sculptor.md) — A brush-based mesh sculptor with programmatic ray and pointer strokes.
+- [`SculptorMesh`](SculptorMesh.md) — A mutable sculpting mesh storing vertex, normal, triangle, and face arrays.
+- [`SculptorTools`](SculptorTools.md) — Sculpting tools operating on SculptorMesh vertex arrays.
+- [`SculptorUtils`](SculptorUtils.md) — Geometry and intersection helpers used by sculpting tools.
+- [`SelectionBox`](SelectionBox.md) — Selects objects in a scene using a screen-space selection box.
+- [`SelectionHelper`](SelectionHelper.md) — Tracks a rectangular selection gesture over a renderer viewport.
+- [`Settings`](Settings.md) — The Settings tab with renderer options, overdraw, storage, and extensions.
+- [`ShadowMapViewer`](ShadowMapViewer.md) — Displays a shadow map as a screen-space HUD panel.
+- [`SidewalkGenerator`](SidewalkGenerator.md) — Generates instanced sidewalk slabs and curb rings from extruded rounded rectangles.
+- [`SimplifyModifier`](SimplifyModifier.md) — Simplifies indexed or non-indexed geometry by collapsing edges.
+- [`SimplifyModifierError`](SimplifyModifierError.md) — Errors thrown by SimplifyModifier.
+- [`SkeletonHelper`](SkeletonHelper.md) — A helper object to assist with visualizing a Skeleton.
+- [`SkeletonUtils`](SkeletonUtils.md) — Utilities for cloning and retargeting skinned meshes and skeletons.
+- [`SkyGeometry`](SkyGeometry.md) — Procedural sky quad geometry.
+- [`SkyscraperGenerator`](SkyscraperGenerator.md) — A procedural masonry skyscraper generator.
+- [`SpotLightHelper`](SpotLightHelper.md) — A cone-shaped helper object for visualizing a SpotLight.
+- [`StereoEffect`](StereoEffect.md) — Renders a scene stereoscopically with a left and right eye camera.
+- [`StreetTreeGenerator`](StreetTreeGenerator.md) — Generates instanced street trees with trunks, branches, foliage clumps, and grates.
+- [`StreetlightGenerator`](StreetlightGenerator.md) — Generates instanced streetlights from merged base, pole, arm, head, and lens parts.
+- [`Style`](Style.md) — The style tokens and stylesheet for the inspector interface.
+- [`SunLightNode`](SunLightNode.md) — Light-node bridge for sun lights with cascaded shadow setup.
+- [`SunShadowNode`](SunShadowNode.md) — Cascaded sun shadow node with TSL cascade-blend shader emission.
+- [`TSLGraphLoader`](TSLGraphLoader.md) — Loads and parses TSL graph JSON files and stores graph data persistently.
+- [`TSLGraphLoaderApplier`](TSLGraphLoaderApplier.md) — Applies parsed TSL graph functions to scene materials.
+- [`TSLGraphLoaderError`](TSLGraphLoaderError.md) — An error raised while parsing or loading a TSL graph.
+- [`TSLGraphMaterialFunction`](TSLGraphMaterialFunction.md) — A function that applies one parsed TSL graph to a node material.
+- [`Tab`](Tab.md) — A tab in the profiler panel.
+- [`TabOptions`](TabOptions.md) — Options for an inspector tab.
+- [`TerrainGenerator`](TerrainGenerator.md) — A procedural fractal terrain generator with thermal erosion and height sampling.
+- [`TessellateModifier`](TessellateModifier.md) — Modifies a geometry by breaking edges longer than a maximum length.
+- [`TextureHelper`](TextureHelper.md) — Displays a texture as a debug plane or box.
+- [`TextureHelperGPU`](TextureHelperGPU.md) — Displays a texture as a debug plane or box with a node-compatible API.
+- [`TileCreasedNormalsPlugin`](TileCreasedNormalsPlugin.md) — Computes creased vertex normals for scene tile geometries asynchronously.
+- [`TileShadowBounds`](TileShadowBounds.md) — The orthographic bounds of the source shadow camera.
+- [`TileShadowCoordNodes`](TileShadowCoordNodes.md) — Node data for a tiled shadow coordinate lookup.
+- [`TileShadowEntry`](TileShadowEntry.md) — A tile light, shadow and camera entry.
+- [`TileShadowNode`](TileShadowNode.md) — Splits one light shadow map into multiple tiles.
+- [`TileShadowNodeConfig`](TileShadowNodeConfig.md) — Configuration options for TileShadowNode.
+- [`TileShadowNodeHelper`](TileShadowNodeHelper.md) — Visual debug helper for TileShadowNode.
+- [`TileShadowNodeHelperError`](TileShadowNodeHelperError.md) — Errors raised by TileShadowNodeHelper.
+- [`TileShadowNodeOptions`](TileShadowNodeOptions.md) — Construction options for TileShadowNode.
+- [`TileShadowRenderItem`](TileShadowRenderItem.md) — A render item for one tiled shadow pass.
+- [`TileShadowTile`](TileShadowTile.md) — A tile subdivision of a shadow map.
+- [`Timeline`](Timeline.md) — The Timeline tab with recording, a frame graph, and JSON export.
+- [`TimelineCall`](TimelineCall.md) — One recorded call in a timeline frame.
+- [`TimelineFrame`](TimelineFrame.md) — One recorded timeline frame.
+- [`TrafficlightGenerator`](TrafficlightGenerator.md) — Generates instanced traffic lights with colored lens discs.
+- [`TrashcanGenerator`](TrashcanGenerator.md) — Generates instanced trash cans with merged drum, rim, foot, bag, and mound parts.
+- [`TreeGenerator`](TreeGenerator.md) — A procedural tree mesh generator using tapered tube branches.
+- [`TreeMaterialParameters`](TreeMaterialParameters.md) — Bark material parameters for generated trees.
+- [`TreesGeometry`](TreesGeometry.md) — Procedural tree billboard geometry positioned by raycasting a landscape.
+- [`TubePainter`](TubePainter.md) — Paints tube-like meshes along a sequence of points.
+- [`UVsDebug`](UVsDebug.md) — Renders a geometry UV layout into a debug image.
+- [`UnwrapUVsChart`](UnwrapUVsChart.md) — A packed atlas chart rectangle.
+- [`UnwrapUVsMesh`](UnwrapUVsMesh.md) — Per-mesh unwrap mapping information.
+- [`UnwrapUVsOptions`](UnwrapUVsOptions.md) — Options controlling the native UV unwrap pass.
+- [`UnwrapUVsResult`](UnwrapUVsResult.md) — The result of an unwrap pass.
+- [`UnwrapUVsWarnings`](UnwrapUVsWarnings.md) — Counters for unwrap issues.
+- [`VXGIConeSample`](VXGIConeSample.md) — The gathered radiance, accumulated occlusion, and distance-weighted AO of a cone.
+- [`VXGIConeTracer`](VXGIConeTracer.md) — Traces a cone through a voxel volume.
+- [`VXGIConeTracerOptions`](VXGIConeTracerOptions.md) — Options for createConeTracer.
+- [`VXGIGatherResult`](VXGIGatherResult.md) — The mean radiance and ambient occlusion of a cone gather.
+- [`VXGIIrradianceOptions`](VXGIIrradianceOptions.md) — Options for vxgiIrradiance.
+- [`VXGIIrradianceSampler`](VXGIIrradianceSampler.md) — A world-space diffuse irradiance sampler for a prepared voxel volume.
+- [`VXGINode`](VXGINode.md) — Voxel-based global illumination with approximate voxel cone tracing.
+- [`VXGIPassTextureNode`](VXGIPassTextureNode.md) — A pass texture node that samples the CPU voxel GI result.
+- [`VXGISample`](VXGISample.md) — One evaluated GI and AO sample.
+- [`VXGISceneCollectionOptions`](VXGISceneCollectionOptions.md) — Options for collectSceneTriangles.
+- [`VXGISolidVoxelOptions`](VXGISolidVoxelOptions.md) — Options for computeSolidVoxels.
+- [`VXGITexture3D`](VXGITexture3D.md) — A CPU 3D texture with a full float mip chain and trilinear sampling.
+- [`VXGITriangleCollection`](VXGITriangleCollection.md) — The flat world-space triangle records and triangle count.
+- [`VXGIVolume`](VXGIVolume.md) — Holds the voxel representation of a scene for voxel cone tracing.
+- [`Value`](Value.md) — The base class for inspector value controls.
+- [`ValueButton`](ValueButton.md) — A button control.
+- [`ValueButtonOptions`](ValueButtonOptions.md) — Options for a button control.
+- [`ValueCheckbox`](ValueCheckbox.md) — A checkbox value control.
+- [`ValueCheckboxOptions`](ValueCheckboxOptions.md) — Options for a checkbox control.
+- [`ValueColor`](ValueColor.md) — A color picker control.
+- [`ValueColorOptions`](ValueColorOptions.md) — Options for a color control.
+- [`ValueNumber`](ValueNumber.md) — A numeric input with clamping and vertical drag support.
+- [`ValueNumberOptions`](ValueNumberOptions.md) — Options for a number value control.
+- [`ValueSelect`](ValueSelect.md) — A select dropdown control.
+- [`ValueSelectConfiguration`](ValueSelectConfiguration.md) — Options for a select control.
+- [`ValueSelectOptions`](ValueSelectOptions.md) — Options for select options.
+- [`ValueSlider`](ValueSlider.md) — A slider control paired with a numeric input.
+- [`ValueSliderOptions`](ValueSliderOptions.md) — Options for a slider control.
+- [`ValueString`](ValueString.md) — A text input control.
+- [`ValueStringOptions`](ValueStringOptions.md) — Options for a string control.
+- [`VertexList`](VertexList.md) — A doubly linked list of convex hull vertex nodes.
+- [`VertexNode`](VertexNode.md) — A vertex node in a convex hull doubly linked list.
+- [`VertexNormalsHelper`](VertexNormalsHelper.md) — A helper object that visualizes vertex normals of a mesh.
+- [`VertexTangentsHelper`](VertexTangentsHelper.md) — A helper object that visualizes vertex tangents of a mesh.
+- [`VibranceModule`](VibranceModule.md) — A vibrance module.
+- [`VibranceParams`](VibranceParams.md) — Parameters for VibranceModule.
+- [`ViewHelper`](ViewHelper.md) — A small orientation gizmo showing the X, Y, and Z axes.
+- [`Viewer`](Viewer.md) — The Viewer tab with node thumbnails, fullscreen view, and split mode.
+- [`ViewerCanvasData`](ViewerCanvasData.md) — The display data for one viewer node.
+- [`VisibilityBufferDrawingPipeline`](VisibilityBufferDrawingPipeline.md) — A meshlet drawing pipeline with a hybrid visibility-buffer rasterizer.
+- [`VisibilityBufferRenderResult`](VisibilityBufferRenderResult.md) — The result of a visibility-buffer render.
+- [`VisibilityBufferView`](VisibilityBufferView.md) — The visibility buffer of a view.
+- [`Volume`](Volume.md) — Holds a 3D volume of scalar voxel data.
+- [`VolumeError`](VolumeError.md) — enum VolumeError
+- [`VolumeSlice`](VolumeSlice.md) — Holds a slice extracted from a volume.
+- [`Water`](Water.md) — A reflective water surface with animated normal distortion and Fresnel mixing.
+- [`Water2`](Water2.md) — A dual reflection and refraction water surface with flowing normal maps.
+- [`WhiteBalanceModule`](WhiteBalanceModule.md) — A white balance module.
+- [`WhiteBalanceParams`](WhiteBalanceParams.md) — Parameters for WhiteBalanceModule.
+- [`Wireframe`](Wireframe.md) — A fat wireframe mesh generated from a source geometry.
+- [`WireframeGeometry2`](WireframeGeometry2.md) — A line segments geometry built from a wireframe geometry for wide-line rendering.
+
+## Top-level Declarations
+
+- `ATLAS_PADDING` (let) — Padding texels at each boundary of every light probe atlas sub-volume.
+- `DEFAULT_PIPELINE_ORDER` (let) — The default module pipeline order.
+- `LUT_PRESETS` (let) — The built-in color grading presets keyed by display name.
+- `TRIANGLE_STRIDE` (let) — Number of floats in one voxel triangle record.
+- `applyColorTransform` (func) — Applies the parameter pipeline to one RGB color.
+- `applyColorTransform` (func) — Applies the parameter pipeline to an RGB color value.
+- `buildingPalette` (let) — The building palette used by generated skyscrapers.
+- `cacheAttributes` (func) — A cached attribute lookup that evaluates each key at most once.
+- `clusteredLights` (func) — Creates a clustered lights node.
+- `collectSceneTriangles` (func) — Collects world-space triangle records for the voxel volume.
+- `collectSceneTriangles` (func) — Collects world-space triangle records from a name-keyed options dictionary.
+- `collectSceneTriangles` (func) — Collects world-space triangle records for the voxel volume.
+- `computeSceneBounds` (func) — Computes the world-space bounding box of all voxelizable meshes in a scene.
+- `computeSceneBounds` (func) — Computes the world-space bounding box of all voxelizable meshes in a scene.
+- `computeSceneBounds` (func) — Computes the world-space bounding box of all voxelizable meshes in a scene.
+- `computeSolidVoxels` (func) — Marks sub-voxels inside closed meshes so cones starting inside them are blocked.
+- `computeSolidVoxels` (func) — Marks sub-voxels inside closed meshes and returns one byte per voxel.
+- `computeSolidVoxels` (func) — Marks sub-voxels inside closed meshes from a name-keyed options dictionary.
+- `createAlphaDepthMaterial` (func) — Creates a depth-only node material for alpha-tested draws.
+- `createBuildingMaterial` (func) — Creates a standard building material for city blocks.
+- `createConeTracer` (func) — Creates a cone tracing function for a voxel volume.
+- `createConeTracer` (func) — Creates a cone tracing function for a voxel volume.
+- `createDebugMaterial` (func) — Creates an unlit node material that colors each cluster of each object differently.
+- `createDebugMaterial` (func) — Creates an unlit node material that hashes cluster and instance nodes in the shader.
+- `createDefaultParams` (func) — Returns neutral grading parameters.
+- `createDrawMaterial` (func) — Creates a node material that draws the merged objects of a batch.
+- `createForestMaterial` (func) — Creates the standard foliage material used by generated forests.
+- `createInstances` (func) — Creates a reusable instanced mesh with power-of-two capacity.
+- `createOcclusion` (func) — Creates the occlusion data of a view.
+- `createRoadMaterial` (func) — Creates a standard road surface material for city blocks.
+- `createSkyscraperMaterial` (func) — Creates the standard masonry material for generated skyscrapers.
+- `createText` (func) — Creates a textured text plane for XR scenes.
+- `createTreeMaterial` (func) — Creates the standard bark material used by generated trees.
+- `createValueSpan` (func) — Creates an empty inspector value span.
+- `debugHashColor` (func) — Computes the bright debug color of a cluster and instance pair.
+- `dynamicLights` (func) — Creates a batched dynamic lights node.
+- `evaluateSpline` (func) — Evaluates a monotone cubic Hermite spline at a normalized input value.
+- `exportCubeFormat` (func) — Exports an RGBA Float32 LUT buffer in Adobe .CUBE format.
+- `exportCubeFormat` (func) — Exports grading parameters in Adobe .CUBE format.
+- `exportLUTCanvas` (func) — Exports an RGBA Float32 LUT buffer as a 2D LUT image.
+- `exportLUTCanvas` (func) — Exports grading parameters as a 2D LUT image.
+- `formatBytes` (func) — Formats a byte count using binary size units.
+- `gather` (func) — Traces stratified cosine-weighted cones around a normal and averages them.
+- `gather` (func) — Traces stratified cosine-weighted cones around a normal and averages them.
+- `generate3DLUTData` (func) — Generates an RGBA Float32 3D LUT buffer.
+- `getItem` (func) — Returns the stored inspector state for an identifier.
+- `getText` (func) — Returns the text content of an inspector element.
+- `hsvToRgb` (func) — Converts HSV values to RGB.
+- `hsvToRgb` (func) — Converts an HSV color value to RGB.
+- `info` (func) — Adds an info icon to a value span and returns the icon.
+- `info` (func) — Adds an info icon to an inspector element and returns the icon.
+- `intersectVolume` (func) — A ray intersection with the bounds of a volume.
+- `intersectVolume` (func) — A ray intersection with the bounds of a volume.
+- `isSupportedMaterial` (func) — Returns whether the material can be drawn by the meshlet pipeline.
+- `lightProbeGridIrradiance` (func) — Evaluates the irradiance of a baked LightProbeGrid at a world position and normal.
+- `parseCubeFormat` (func) — Parses an Adobe .CUBE file into a sample grid.
+- `pickBuildingColor` (func) — Picks a building color from the palette using a seed.
+- `rgbToHsv` (func) — Converts RGB values to HSV.
+- `rgbToHsv` (func) — Converts an RGB color value to HSV.
+- `sample3DLUT` (func) — Samples an imported 3D LUT with trilinear interpolation.
+- `sampleDirectional` (func) — Samples the directional radiance blocks along the three color components.
+- `sampleDirectional` (func) — Samples the directional radiance blocks along the three color components.
+- `setItem` (func) — Stores or removes inspector state for an identifier.
+- `setText` (func) — Sets the text content of an inspector element when it changes.
+- `splitCamelCase` (func) — Inserts spaces before capital letters that follow lowercase letters or digits.
+- `splitPath` (func) — Splits a slash-separated path into a trimmed directory path and name.
+- `sunShadow` (func) — Creates a sun shadow node for a sun light.
+- `unwrapUVs` (func) — Generates a packed atlas UV attribute for meshes under a root object.
+- `updateInstances` (func) — Updates instance transforms, visibility, and bounds for a placement list.
+- `vxgi` (func) — Creates a voxel GI node.
+- `vxgi` (func) — Creates a voxel GI node.
+- `vxgiIrradiance` (func) — Creates a world-space diffuse irradiance sampler for a prepared voxel volume.
+- `vxgiIrradiance` (func) — Creates a world-space diffuse irradiance sampler for a prepared voxel volume.
+- `vxgiIrradiance` (func) — Creates a world-space diffuse irradiance sampler for a prepared voxel volume.

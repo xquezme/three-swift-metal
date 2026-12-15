@@ -1,0 +1,48 @@
+name: Feature request
+title: "[Feature]: "
+description: Propose new work, an API addition, or a parity improvement for ThreeSwift.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and why is it hard or impossible today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the desired behavior or Swift API. Note whether this is an idiomatic Swift convenience or a class-for-class surface change.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Three.js reference (optional)
+      description: Link to an Three.js documentation page, source file, or test, if one applies.
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Renderer / Metal
+        - Scene graph / objects
+        - Geometries / curves
+        - Materials / shaders / nodes
+        - Loaders / exporters
+        - Math / core
+        - Animation / controls / audio
+        - Documentation / tooling
+        - Other
+    validations:
+      required: false

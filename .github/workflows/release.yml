@@ -1,0 +1,87 @@
+name: release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing release tag to publish (vX.Y.Z)
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository_owner == 'xquezme' && github.actor == 'xquezme'
+    runs-on: macos-26
+    permissions:
+      contents: write
+    steps:
+      - name: Verify release owner
+        run: |
+          set -euo pipefail
+          if [ "$GITHUB_ACTOR" != "xquezme" ] || [ "$GITHUB_REPOSITORY_OWNER" != "xquezme" ]; then
+            echo "Releases are restricted to @xquezme." >&2
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref }}
+      - name: Install Homebrew tools
+        run: brew install swift-format xcbeautify
+      - name: Show Xcode version
+        run: xcodebuild -version
+      - name: Resolve release tag and version
+        id: release
+        run: |
+          set -euo pipefail
+          tag="${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}"
+          if [[ ! "$tag" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.]+)?$ ]]; then
+            echo "Invalid release tag: $tag" >&2
+            exit 1
+          fi
+          version="${tag#v}"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "prerelease=$([[ "$version" == *-* ]] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+      - name: Verify tag points to main
+        run: |
+          set -euo pipefail
+          git fetch origin main --quiet
+          tag="${{ steps.release.outputs.tag }}"
+          if ! git merge-base --is-ancestor "${tag}^{commit}" origin/main; then
+            echo "Release tag ${tag} must point to a commit on main." >&2
+            exit 1
+          fi
+      - name: Verify release
+        run: |
+          make check
+          make apple-platforms
+          make docs-api-check
+      - name: Extract release notes
+        run: swift Scripts/release-notes.swift "${{ steps.release.outputs.version }}" > release-notes.md
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag }}
+          VERSION: ${{ steps.release.outputs.version }}
+          PRERELEASE: ${{ steps.release.outputs.prerelease }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; leaving it unchanged."
+            exit 0
+          fi
+          if [ "$PRERELEASE" = "true" ]; then
+            gh release create "$TAG" --verify-tag --title "ThreeSwift $VERSION" --notes-file release-notes.md --prerelease
+          else
+            gh release create "$TAG" --verify-tag --title "ThreeSwift $VERSION" --notes-file release-notes.md
+          fi

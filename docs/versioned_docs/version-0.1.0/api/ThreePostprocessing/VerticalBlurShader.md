@@ -1,0 +1,97 @@
+---
+title: "VerticalBlurShader"
+sidebar_label: "VerticalBlurShader"
+description: "Applies a separable vertical blur kernel."
+---
+
+```swift title="Declaration"
+public struct VerticalBlurShader: Sendable
+```
+
+Applies a separable vertical blur kernel.
+
+```js
+const pass = new ShaderPass( VerticalBlurShader );
+```
+
+```swift
+let pass = ShaderPass(shader: .verticalBlur)
+```
+
+## Initializers
+
+### init
+
+```swift title="Declaration"
+public init(
+    name: String = "VerticalBlurShader",
+    uniforms: [String: Uniform]? = nil,
+    vertexShader: String = VerticalBlurShader.defaultVertexShader,
+    fragmentShader: String = VerticalBlurShader.defaultFragmentShader
+)
+```
+
+Creates the shader definition.
+
+## Properties
+
+### name
+
+```swift title="Declaration"
+public var name: String
+```
+
+The shader name.
+
+### uniforms
+
+```swift title="Declaration"
+public var uniforms: [String: Uniform]
+```
+
+The shader uniforms: `tDiffuse` and `v`.
+
+### vertexShader
+
+```swift title="Declaration"
+public var vertexShader: String
+```
+
+The vertex shader source.
+
+### fragmentShader
+
+```swift title="Declaration"
+public var fragmentShader: String
+```
+
+The fragment shader source.
+
+### defaultVertexShader
+
+```swift title="Declaration"
+public static let defaultVertexShader = """
+varying vec2 vUv;
+```
+
+The default vertex shader source.
+
+### defaultFragmentShader
+
+```swift title="Declaration"
+public static let defaultFragmentShader = """
+uniform sampler2D tDiffuse;
+```
+
+The default fragment shader source.
+
+### shader
+
+```swift title="Declaration"
+public var shader: ShaderPass.Shader
+```
+
+The shader definition wrapped for `ShaderPass`.
+
+Defined in `Sources/ThreePostprocessing/VerticalBlurShader.swift` and module `ThreePostprocessing`.
+

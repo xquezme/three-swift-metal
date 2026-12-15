@@ -1,0 +1,4765 @@
+{
+  "docsSidebar": [
+    {
+      "type": "doc",
+      "id": "index",
+      "label": "Overview"
+    },
+    {
+      "type": "category",
+      "label": "Guides",
+      "link": {
+        "type": "generated-index",
+        "title": "Guides",
+        "description": "Install ThreeSwift, translate a Three.js scene, and learn how the package is put together.",
+        "slug": "/guides"
+      },
+      "items": [
+        {
+          "type": "doc",
+          "id": "guides/getting-started",
+          "label": "Getting Started"
+        },
+        {
+          "type": "doc",
+          "id": "guides/migration-guide",
+          "label": "Migration Guide"
+        },
+        {
+          "type": "doc",
+          "id": "guides/architecture",
+          "label": "Architecture"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Add-ons",
+      "link": {
+        "type": "doc",
+        "id": "addons/index"
+      },
+      "items": [
+        {
+          "type": "doc",
+          "id": "addons/loaders",
+          "label": "Loaders"
+        },
+        {
+          "type": "doc",
+          "id": "addons/postprocessing",
+          "label": "Post-processing"
+        },
+        {
+          "type": "doc",
+          "id": "addons/controls",
+          "label": "Controls"
+        },
+        {
+          "type": "doc",
+          "id": "addons/swiftui",
+          "label": "SwiftUI"
+        },
+        {
+          "type": "doc",
+          "id": "addons/objective-c",
+          "label": "Objective-C"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "Modules",
+      "link": {
+        "type": "doc",
+        "id": "modules/index"
+      },
+      "items": [
+        {
+          "type": "doc",
+          "id": "modules/ThreeMath",
+          "label": "ThreeMath"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeCore",
+          "label": "ThreeCore"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeTextures",
+          "label": "ThreeTextures"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeMaterials",
+          "label": "ThreeMaterials"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeNodes",
+          "label": "ThreeNodes"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeCurves",
+          "label": "ThreeCurves"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeGeometries",
+          "label": "ThreeGeometries"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeObjects",
+          "label": "ThreeObjects"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeAnimation",
+          "label": "ThreeAnimation"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeAudio",
+          "label": "ThreeAudio"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeHelpers",
+          "label": "ThreeHelpers"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeControls",
+          "label": "ThreeControls"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeRenderMetal",
+          "label": "ThreeRenderMetal"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreePostprocessing",
+          "label": "ThreePostprocessing"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeLoaders",
+          "label": "ThreeLoaders"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeExporters",
+          "label": "ThreeExporters"
+        },
+        {
+          "type": "doc",
+          "id": "modules/ThreeDSL",
+          "label": "ThreeDSL"
+        }
+      ]
+    },
+    {
+      "type": "category",
+      "label": "API Reference",
+      "link": {
+        "type": "doc",
+        "id": "api/index"
+      },
+      "items": [
+        {
+          "type": "category",
+          "label": "ThreeMath",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeMath/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ArrayCameraSource",
+              "label": "ArrayCameraSource"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Box2",
+              "label": "Box2"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Box3",
+              "label": "Box3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/BufferAttributeReadable",
+              "label": "BufferAttributeReadable"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/CameraMatrixSource",
+              "label": "CameraMatrixSource"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Capsule",
+              "label": "Capsule"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Color",
+              "label": "Color"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ColorConverter",
+              "label": "ColorConverter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ColorManagement",
+              "label": "ColorManagement"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ColorMapKeywords",
+              "label": "ColorMapKeywords"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ColorMapStop",
+              "label": "ColorMapStop"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ColorSpace",
+              "label": "ColorSpace"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ColorSpaceDefinition",
+              "label": "ColorSpaceDefinition"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ColorTransfer",
+              "label": "ColorTransfer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ColorUtils",
+              "label": "ColorUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/CoordinateSystem",
+              "label": "CoordinateSystem"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/CubicInterpolant",
+              "label": "CubicInterpolant"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Cylindrical",
+              "label": "Cylindrical"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/DataUtils",
+              "label": "DataUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/DiscreteInterpolant",
+              "label": "DiscreteInterpolant"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Euler",
+              "label": "Euler"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/EulerOrder",
+              "label": "EulerOrder"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Frustum",
+              "label": "Frustum"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/FrustumArray",
+              "label": "FrustumArray"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/ImprovedNoise",
+              "label": "ImprovedNoise"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Interpolant",
+              "label": "Interpolant"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/InterpolantEnding",
+              "label": "InterpolantEnding"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/InterpolantSettings",
+              "label": "InterpolantSettings"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Line3",
+              "label": "Line3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/LinearInterpolant",
+              "label": "LinearInterpolant"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Lut",
+              "label": "Lut"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/MathUtils",
+              "label": "MathUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Matrix2",
+              "label": "Matrix2"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Matrix3",
+              "label": "Matrix3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Matrix4",
+              "label": "Matrix4"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/OBB",
+              "label": "OBB"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Object3DBoundsSource",
+              "label": "Object3DBoundsSource"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Plane",
+              "label": "Plane"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Quaternion",
+              "label": "Quaternion"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/QuaternionLinearInterpolant",
+              "label": "QuaternionLinearInterpolant"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Ray",
+              "label": "Ray"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Sphere",
+              "label": "Sphere"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Spherical",
+              "label": "Spherical"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/SphericalHarmonics3",
+              "label": "SphericalHarmonics3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/SpriteFrustumSource",
+              "label": "SpriteFrustumSource"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Triangle",
+              "label": "Triangle"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Vector2",
+              "label": "Vector2"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Vector3",
+              "label": "Vector3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMath/Vector4",
+              "label": "Vector4"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeCore",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeCore/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/AbortController",
+              "label": "AbortController"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/AbortSignal",
+              "label": "AbortSignal"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/BufferAttribute",
+              "label": "BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Cache",
+              "label": "Cache"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Clock",
+              "label": "Clock"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/ConsoleFunction",
+              "label": "ConsoleFunction"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Controls",
+              "label": "Controls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Event",
+              "label": "Event"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/EventDispatcher",
+              "label": "EventDispatcher"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/EventListener",
+              "label": "EventListener"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Float16BufferAttribute",
+              "label": "Float16BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Float32BufferAttribute",
+              "label": "Float32BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/GLBufferAttribute",
+              "label": "GLBufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/InstancedBufferAttribute",
+              "label": "InstancedBufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/InstancedInterleavedBuffer",
+              "label": "InstancedInterleavedBuffer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Int16BufferAttribute",
+              "label": "Int16BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Int32BufferAttribute",
+              "label": "Int32BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Int8BufferAttribute",
+              "label": "Int8BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/InterleavedBuffer",
+              "label": "InterleavedBuffer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/InterleavedBufferAttribute",
+              "label": "InterleavedBufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Layers",
+              "label": "Layers"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Loader",
+              "label": "Loader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/LoadingManager",
+              "label": "LoadingManager"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/MOUSE",
+              "label": "MOUSE"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Object3D",
+              "label": "Object3D"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/RaycastFace",
+              "label": "RaycastFace"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Raycaster",
+              "label": "Raycaster"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/RaycasterCamera",
+              "label": "RaycasterCamera"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/RaycasterXRController",
+              "label": "RaycasterXRController"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/RenderTarget",
+              "label": "RenderTarget"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/RenderTarget3D",
+              "label": "RenderTarget3D"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/RenderTargetTexture",
+              "label": "RenderTargetTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/SortUtils",
+              "label": "SortUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/TOUCH",
+              "label": "TOUCH"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/TextureDataType",
+              "label": "TextureDataType"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/TextureFilter",
+              "label": "TextureFilter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/TextureFormat",
+              "label": "TextureFormat"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/TextureMapping",
+              "label": "TextureMapping"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/TextureWrapping",
+              "label": "TextureWrapping"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Timer",
+              "label": "Timer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/TypedArray",
+              "label": "TypedArray"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/TypedArrayBuffer",
+              "label": "TypedArrayBuffer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Uint16BufferAttribute",
+              "label": "Uint16BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Uint32BufferAttribute",
+              "label": "Uint32BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Uint8BufferAttribute",
+              "label": "Uint8BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Uint8ClampedBufferAttribute",
+              "label": "Uint8ClampedBufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Uniform",
+              "label": "Uniform"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/UniformValue",
+              "label": "UniformValue"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/UniformsGroup",
+              "label": "UniformsGroup"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/UniformsLib",
+              "label": "UniformsLib"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/UniformsUtils",
+              "label": "UniformsUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/UpdateRange",
+              "label": "UpdateRange"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/Usage",
+              "label": "Usage"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/WebGL3DRenderTarget",
+              "label": "WebGL3DRenderTarget"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/WebGLArrayRenderTarget",
+              "label": "WebGLArrayRenderTarget"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCore/WebGLRenderTarget",
+              "label": "WebGLRenderTarget"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeTextures",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeTextures/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/CGContextCanvas",
+              "label": "CGContextCanvas"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/Canvas2D",
+              "label": "Canvas2D"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/CanvasTexture",
+              "label": "CanvasTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/CompressedArrayTexture",
+              "label": "CompressedArrayTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/CompressedCubeTexture",
+              "label": "CompressedCubeTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/CompressedTexture",
+              "label": "CompressedTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/CubeDepthTexture",
+              "label": "CubeDepthTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/CubeTexture",
+              "label": "CubeTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/Data3DTexture",
+              "label": "Data3DTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/DataArrayTexture",
+              "label": "DataArrayTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/DataTexture",
+              "label": "DataTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/DepthCompareFunction",
+              "label": "DepthCompareFunction"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/DepthTexture",
+              "label": "DepthTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/ExternalTexture",
+              "label": "ExternalTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/FlakesTexture",
+              "label": "FlakesTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/FramebufferTexture",
+              "label": "FramebufferTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/HTMLTexture",
+              "label": "HTMLTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/ImageDimensions",
+              "label": "ImageDimensions"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/ImageSource",
+              "label": "ImageSource"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/ImageUtils",
+              "label": "ImageUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/Source",
+              "label": "Source"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/Texture",
+              "label": "Texture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/TextureMipmap",
+              "label": "TextureMipmap"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/TextureSource",
+              "label": "TextureSource"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/TextureUtils",
+              "label": "TextureUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/TextureUtilsError",
+              "label": "TextureUtilsError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/VideoFrameSource",
+              "label": "VideoFrameSource"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/VideoFrameTexture",
+              "label": "VideoFrameTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeTextures/VideoTexture",
+              "label": "VideoTexture"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeMaterials",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeMaterials/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/BlendEquation",
+              "label": "BlendEquation"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/BlendFactor",
+              "label": "BlendFactor"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/Blending",
+              "label": "Blending"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/CombineOperation",
+              "label": "CombineOperation"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/CullFace",
+              "label": "CullFace"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/DepthFunc",
+              "label": "DepthFunc"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/DepthPacking",
+              "label": "DepthPacking"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/GLSLVersion",
+              "label": "GLSLVersion"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/LineBasicMaterial",
+              "label": "LineBasicMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/LineDashedMaterial",
+              "label": "LineDashedMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/Material",
+              "label": "Material"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MaterialColorConvertible",
+              "label": "MaterialColorConvertible"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/Materials",
+              "label": "Materials"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshBasicMaterial",
+              "label": "MeshBasicMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshDepthMaterial",
+              "label": "MeshDepthMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshDistanceMaterial",
+              "label": "MeshDistanceMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshLambertMaterial",
+              "label": "MeshLambertMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshMatcapMaterial",
+              "label": "MeshMatcapMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshNormalMaterial",
+              "label": "MeshNormalMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshPhongMaterial",
+              "label": "MeshPhongMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshPhysicalMaterial",
+              "label": "MeshPhysicalMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshStandardMaterial",
+              "label": "MeshStandardMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/MeshToonMaterial",
+              "label": "MeshToonMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/NormalMapType",
+              "label": "NormalMapType"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/PointsMaterial",
+              "label": "PointsMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/Precision",
+              "label": "Precision"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/RawShaderMaterial",
+              "label": "RawShaderMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/ShaderMaterial",
+              "label": "ShaderMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/ShaderSource",
+              "label": "ShaderSource"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/ShadowMaterial",
+              "label": "ShadowMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/Side",
+              "label": "Side"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/SpriteMaterial",
+              "label": "SpriteMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/StencilFunc",
+              "label": "StencilFunc"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeMaterials/StencilOp",
+              "label": "StencilOp"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeNodes",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeNodes/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/AssignNode",
+              "label": "AssignNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/AttributeNode",
+              "label": "AttributeNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/BoolNode",
+              "label": "BoolNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/BypassNode",
+              "label": "BypassNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/CameraNode",
+              "label": "CameraNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/CodeNode",
+              "label": "CodeNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/ColorNode",
+              "label": "ColorNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/ConditionalNode",
+              "label": "ConditionalNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/ConstNode",
+              "label": "ConstNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/ContextNode",
+              "label": "ContextNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/ConvertNode",
+              "label": "ConvertNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/DiscardNode",
+              "label": "DiscardNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/ExpressionNode",
+              "label": "ExpressionNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/FloatNode",
+              "label": "FloatNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/FrontFacingNode",
+              "label": "FrontFacingNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/FunctionCallNode",
+              "label": "FunctionCallNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/FunctionNode",
+              "label": "FunctionNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/IfNode",
+              "label": "IfNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/InputNode",
+              "label": "InputNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/IntNode",
+              "label": "IntNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/LoopNode",
+              "label": "LoopNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/MathNode",
+              "label": "MathNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/Matrix3Node",
+              "label": "Matrix3Node"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/Matrix4Node",
+              "label": "Matrix4Node"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/MemberNode",
+              "label": "MemberNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/MeshBasicNodeMaterial",
+              "label": "MeshBasicNodeMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/ModelNode",
+              "label": "ModelNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/Node",
+              "label": "Node"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeAccess",
+              "label": "NodeAccess"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeAttribute",
+              "label": "NodeAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeBuildStage",
+              "label": "NodeBuildStage"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeBuilder",
+              "label": "NodeBuilder"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeBuiltinUniforms",
+              "label": "NodeBuiltinUniforms"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeCache",
+              "label": "NodeCache"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeCode",
+              "label": "NodeCode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeError",
+              "label": "NodeError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeFrame",
+              "label": "NodeFrame"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeFunction",
+              "label": "NodeFunction"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeFunctionInput",
+              "label": "NodeFunctionInput"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeMaterial",
+              "label": "NodeMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeParser",
+              "label": "NodeParser"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeShaderProgram",
+              "label": "NodeShaderProgram"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeShaderStage",
+              "label": "NodeShaderStage"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeTextureBinding",
+              "label": "NodeTextureBinding"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeType",
+              "label": "NodeType"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeUniform",
+              "label": "NodeUniform"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeUniformBinding",
+              "label": "NodeUniformBinding"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeUniformField",
+              "label": "NodeUniformField"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeUniformLayout",
+              "label": "NodeUniformLayout"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeUpdateType",
+              "label": "NodeUpdateType"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeVar",
+              "label": "NodeVar"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NodeVarying",
+              "label": "NodeVarying"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/NormalNode",
+              "label": "NormalNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/OperatorNode",
+              "label": "OperatorNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/OutputStructNode",
+              "label": "OutputStructNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/ParameterNode",
+              "label": "ParameterNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/PositionNode",
+              "label": "PositionNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/PropertyNode",
+              "label": "PropertyNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/SplitNode",
+              "label": "SplitNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/StackNode",
+              "label": "StackNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/StructNode",
+              "label": "StructNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/StructType",
+              "label": "StructType"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/StructTypeNode",
+              "label": "StructTypeNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/SubBuildNode",
+              "label": "SubBuildNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/TSL",
+              "label": "TSL"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/TempNode",
+              "label": "TempNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/TextureNode",
+              "label": "TextureNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/UIntNode",
+              "label": "UIntNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/UVNode",
+              "label": "UVNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/UniformGroupNode",
+              "label": "UniformGroupNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/UniformGroups",
+              "label": "UniformGroups"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/UniformNode",
+              "label": "UniformNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/VarNode",
+              "label": "VarNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/VaryingNode",
+              "label": "VaryingNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/Vector2Node",
+              "label": "Vector2Node"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/Vector3Node",
+              "label": "Vector3Node"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/Vector4Node",
+              "label": "Vector4Node"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeNodes/VertexColorNode",
+              "label": "VertexColorNode"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeCurves",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeCurves/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/ArcCurve",
+              "label": "ArcCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/CatmullRomCurve3",
+              "label": "CatmullRomCurve3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/CinquefoilKnot",
+              "label": "CinquefoilKnot"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/CubicBezierCurve",
+              "label": "CubicBezierCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/CubicBezierCurve3",
+              "label": "CubicBezierCurve3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/Curve",
+              "label": "Curve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/CurvePath",
+              "label": "CurvePath"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/CurvePoint",
+              "label": "CurvePoint"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/Curves",
+              "label": "Curves"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/DecoratedTorusKnot4a",
+              "label": "DecoratedTorusKnot4a"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/DecoratedTorusKnot4b",
+              "label": "DecoratedTorusKnot4b"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/DecoratedTorusKnot5a",
+              "label": "DecoratedTorusKnot5a"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/DecoratedTorusKnot5c",
+              "label": "DecoratedTorusKnot5c"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/EllipseCurve",
+              "label": "EllipseCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/FigureEightPolynomialKnot",
+              "label": "FigureEightPolynomialKnot"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/FrenetFrames",
+              "label": "FrenetFrames"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/GrannyKnot",
+              "label": "GrannyKnot"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/HeartCurve",
+              "label": "HeartCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/HelixCurve",
+              "label": "HelixCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/Interpolations",
+              "label": "Interpolations"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/KnotCurve",
+              "label": "KnotCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/LineCurve",
+              "label": "LineCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/LineCurve3",
+              "label": "LineCurve3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/NURBSCurve",
+              "label": "NURBSCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/NURBSSurface",
+              "label": "NURBSSurface"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/NURBSUtils",
+              "label": "NURBSUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/NURBSVolume",
+              "label": "NURBSVolume"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/Path",
+              "label": "Path"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/QuadraticBezierCurve",
+              "label": "QuadraticBezierCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/QuadraticBezierCurve3",
+              "label": "QuadraticBezierCurve3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/Shape",
+              "label": "Shape"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/ShapePath",
+              "label": "ShapePath"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/SplineCurve",
+              "label": "SplineCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/TorusKnot",
+              "label": "TorusKnot"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/TrefoilKnot",
+              "label": "TrefoilKnot"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/TrefoilPolynomialKnot",
+              "label": "TrefoilPolynomialKnot"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCurves/VivianiCurve",
+              "label": "VivianiCurve"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeGeometries",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeGeometries/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/BoxGeometry",
+              "label": "BoxGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/BoxLineGeometry",
+              "label": "BoxLineGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/BufferGeometry",
+              "label": "BufferGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/CapsuleGeometry",
+              "label": "CapsuleGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/CircleGeometry",
+              "label": "CircleGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/ConeGeometry",
+              "label": "ConeGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/CylinderGeometry",
+              "label": "CylinderGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/DodecahedronGeometry",
+              "label": "DodecahedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/DrawRange",
+              "label": "DrawRange"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/Earcut",
+              "label": "Earcut"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/EdgesGeometry",
+              "label": "EdgesGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/ExtrudeGeometry",
+              "label": "ExtrudeGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/GeometryAttribute",
+              "label": "GeometryAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/GeometryGroup",
+              "label": "GeometryGroup"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/GeometryUtils",
+              "label": "GeometryUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/IcosahedronGeometry",
+              "label": "IcosahedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/InstancedBufferGeometry",
+              "label": "InstancedBufferGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/LatheGeometry",
+              "label": "LatheGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/OctahedronGeometry",
+              "label": "OctahedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/ParametricFunctions",
+              "label": "ParametricFunctions"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/ParametricGeometry",
+              "label": "ParametricGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/PlaneGeometry",
+              "label": "PlaneGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/PolyhedronGeometry",
+              "label": "PolyhedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/RingGeometry",
+              "label": "RingGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/RoundedBoxGeometry",
+              "label": "RoundedBoxGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/ShapeGeometry",
+              "label": "ShapeGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/ShapeUtils",
+              "label": "ShapeUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/SphereGeometry",
+              "label": "SphereGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/TetrahedronGeometry",
+              "label": "TetrahedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/TorusGeometry",
+              "label": "TorusGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/TorusKnotGeometry",
+              "label": "TorusKnotGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/TubeGeometry",
+              "label": "TubeGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/WireframeGeometry",
+              "label": "WireframeGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeGeometries/WorldUVGenerator",
+              "label": "WorldUVGenerator"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeObjects",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeObjects/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/AmbientLight",
+              "label": "AmbientLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/ArrayCamera",
+              "label": "ArrayCamera"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/BatchedMesh",
+              "label": "BatchedMesh"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/BatchedMeshError",
+              "label": "BatchedMeshError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/BindMode",
+              "label": "BindMode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Bone",
+              "label": "Bone"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Camera",
+              "label": "Camera"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/CameraUtils",
+              "label": "CameraUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/CameraView",
+              "label": "CameraView"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/ClippingGroup",
+              "label": "ClippingGroup"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/ColorEnvironment",
+              "label": "ColorEnvironment"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/CubeCamera",
+              "label": "CubeCamera"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/DirectionalLight",
+              "label": "DirectionalLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/DirectionalLightShadow",
+              "label": "DirectionalLightShadow"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Fog",
+              "label": "Fog"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/FogExp2",
+              "label": "FogExp2"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/GaussianSplat",
+              "label": "GaussianSplat"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Group",
+              "label": "Group"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/HemisphereLight",
+              "label": "HemisphereLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/InstancedMesh",
+              "label": "InstancedMesh"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/LOD",
+              "label": "LOD"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Light",
+              "label": "Light"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/LightProbe",
+              "label": "LightProbe"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/LightShadow",
+              "label": "LightShadow"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Line",
+              "label": "Line"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/LineLoop",
+              "label": "LineLoop"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/LineSegments",
+              "label": "LineSegments"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Mesh",
+              "label": "Mesh"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/MeshSurfaceSampler",
+              "label": "MeshSurfaceSampler"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/OrthographicCamera",
+              "label": "OrthographicCamera"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/PerspectiveCamera",
+              "label": "PerspectiveCamera"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/PointLight",
+              "label": "PointLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/PointLightShadow",
+              "label": "PointLightShadow"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Points",
+              "label": "Points"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/RectAreaLight",
+              "label": "RectAreaLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Scene",
+              "label": "Scene"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/SceneBackground",
+              "label": "SceneBackground"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/SceneFog",
+              "label": "SceneFog"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/ShadowMesh",
+              "label": "ShadowMesh"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Skeleton",
+              "label": "Skeleton"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/SkinnedMesh",
+              "label": "SkinnedMesh"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/SpotLight",
+              "label": "SpotLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/SpotLightShadow",
+              "label": "SpotLightShadow"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/Sprite",
+              "label": "Sprite"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/StereoCamera",
+              "label": "StereoCamera"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/WebXRController",
+              "label": "WebXRController"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/WebXRControllerSpace",
+              "label": "WebXRControllerSpace"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/WebXRInputSource",
+              "label": "WebXRInputSource"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/WebXRInputState",
+              "label": "WebXRInputState"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjects/WebXRPose",
+              "label": "WebXRPose"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeAnimation",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeAnimation/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/AnimationAction",
+              "label": "AnimationAction"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/AnimationBlendMode",
+              "label": "AnimationBlendMode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/AnimationClip",
+              "label": "AnimationClip"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/AnimationClipCreator",
+              "label": "AnimationClipCreator"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/AnimationError",
+              "label": "AnimationError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/AnimationMixer",
+              "label": "AnimationMixer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/AnimationObjectGroup",
+              "label": "AnimationObjectGroup"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/AnimationRoot",
+              "label": "AnimationRoot"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/AnimationUtils",
+              "label": "AnimationUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/BezierInterpolant",
+              "label": "BezierInterpolant"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/BooleanKeyframeTrack",
+              "label": "BooleanKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/ColorKeyframeTrack",
+              "label": "ColorKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/InterpolationMode",
+              "label": "InterpolationMode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/KeyframeTrack",
+              "label": "KeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/KeyframeTrackSettings",
+              "label": "KeyframeTrackSettings"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/LoopMode",
+              "label": "LoopMode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/MorphAnimMesh",
+              "label": "MorphAnimMesh"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/NumberKeyframeTrack",
+              "label": "NumberKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/PropertyBinding",
+              "label": "PropertyBinding"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/PropertyBindingList",
+              "label": "PropertyBindingList"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/PropertyBindingTarget",
+              "label": "PropertyBindingTarget"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/PropertyMixer",
+              "label": "PropertyMixer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/QuaternionKeyframeTrack",
+              "label": "QuaternionKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/StringKeyframeTrack",
+              "label": "StringKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAnimation/VectorKeyframeTrack",
+              "label": "VectorKeyframeTrack"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeAudio",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeAudio/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeAudio/AnalyserNode",
+              "label": "AnalyserNode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAudio/Audio",
+              "label": "Audio"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAudio/AudioAnalyser",
+              "label": "AudioAnalyser"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAudio/AudioContext",
+              "label": "AudioContext"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAudio/AudioContextError",
+              "label": "AudioContextError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAudio/AudioDistanceModel",
+              "label": "AudioDistanceModel"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAudio/AudioListener",
+              "label": "AudioListener"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAudio/AudioSourceType",
+              "label": "AudioSourceType"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeAudio/PositionalAudio",
+              "label": "PositionalAudio"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeHelpers",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeHelpers/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/ArrowHelper",
+              "label": "ArrowHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/AxesHelper",
+              "label": "AxesHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/Box3Helper",
+              "label": "Box3Helper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/BoxHelper",
+              "label": "BoxHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/CameraHelper",
+              "label": "CameraHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/DirectionalLightHelper",
+              "label": "DirectionalLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/GridHelper",
+              "label": "GridHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/HemisphereLightHelper",
+              "label": "HemisphereLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/PlaneHelper",
+              "label": "PlaneHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/PointLightHelper",
+              "label": "PointLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/PolarGridHelper",
+              "label": "PolarGridHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/PositionalAudioHelper",
+              "label": "PositionalAudioHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/RectAreaLightHelper",
+              "label": "RectAreaLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/SkeletonHelper",
+              "label": "SkeletonHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/SpotLightHelper",
+              "label": "SpotLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/VertexNormalsHelper",
+              "label": "VertexNormalsHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeHelpers/VertexTangentsHelper",
+              "label": "VertexTangentsHelper"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeControls",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeControls/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ArcballControls",
+              "label": "ArcballControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ArcballMouseAction",
+              "label": "ArcballMouseAction"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ControlsHost",
+              "label": "ControlsHost"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ControlsKeyEvent",
+              "label": "ControlsKeyEvent"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ControlsMouseAction",
+              "label": "ControlsMouseAction"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ControlsPointerEvent",
+              "label": "ControlsPointerEvent"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ControlsPointerType",
+              "label": "ControlsPointerType"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ControlsRect",
+              "label": "ControlsRect"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ControlsTouchAction",
+              "label": "ControlsTouchAction"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ControlsWheelDeltaMode",
+              "label": "ControlsWheelDeltaMode"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/ControlsWheelEvent",
+              "label": "ControlsWheelEvent"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/DragControls",
+              "label": "DragControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/FirstPersonControls",
+              "label": "FirstPersonControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/FlyControls",
+              "label": "FlyControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/MapControls",
+              "label": "MapControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/OrbitControls",
+              "label": "OrbitControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/PointerLockControls",
+              "label": "PointerLockControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/TrackballControls",
+              "label": "TrackballControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeControls/TransformControls",
+              "label": "TransformControls"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeRenderMetal",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeRenderMetal/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/CAMetalLayerCanvas",
+              "label": "CAMetalLayerCanvas"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/ClippingContext",
+              "label": "ClippingContext"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MTKViewCanvas",
+              "label": "MTKViewCanvas"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalAppLifecycle",
+              "label": "MetalAppLifecycle"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalBinaryArchiveError",
+              "label": "MetalBinaryArchiveError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalCanvas",
+              "label": "MetalCanvas"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalCaptureError",
+              "label": "MetalCaptureError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalCubeRenderTarget",
+              "label": "MetalCubeRenderTarget"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalDeviceCapabilities",
+              "label": "MetalDeviceCapabilities"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalDisplayTraits",
+              "label": "MetalDisplayTraits"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalFrameCapture",
+              "label": "MetalFrameCapture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalFrameMetrics",
+              "label": "MetalFrameMetrics"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalFrameMetricsRecorder",
+              "label": "MetalFrameMetricsRecorder"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalGestureEvent",
+              "label": "MetalGestureEvent"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalGestureKind",
+              "label": "MetalGestureKind"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalHeapAllocator",
+              "label": "MetalHeapAllocator"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalKeyEvent",
+              "label": "MetalKeyEvent"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalModifiers",
+              "label": "MetalModifiers"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalPipelineArchive",
+              "label": "MetalPipelineArchive"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalPoint",
+              "label": "MetalPoint"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalPointerButton",
+              "label": "MetalPointerButton"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalPointerEvent",
+              "label": "MetalPointerEvent"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalRayTracingError",
+              "label": "MetalRayTracingError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalRayTracingHit",
+              "label": "MetalRayTracingHit"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalRayTracingInstance",
+              "label": "MetalRayTracingInstance"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalRayTracingRay",
+              "label": "MetalRayTracingRay"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalRayTracingScene",
+              "label": "MetalRayTracingScene"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalReadback",
+              "label": "MetalReadback"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalRenderError",
+              "label": "MetalRenderError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalRenderHost",
+              "label": "MetalRenderHost"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalRenderTarget",
+              "label": "MetalRenderTarget"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalRenderer",
+              "label": "MetalRenderer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalScrollEvent",
+              "label": "MetalScrollEvent"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalView",
+              "label": "MetalView"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/MetalViewEvent",
+              "label": "MetalViewEvent"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/OffscreenMetalCanvas",
+              "label": "OffscreenMetalCanvas"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/PMREMGenerator",
+              "label": "PMREMGenerator"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/PlatformMetalView",
+              "label": "PlatformMetalView"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/ShaderChunk",
+              "label": "ShaderChunk"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/ShaderLib",
+              "label": "ShaderLib"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/ShadowMapConfig",
+              "label": "ShadowMapConfig"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/ShadowMapType",
+              "label": "ShadowMapType"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/ToneMapping",
+              "label": "ToneMapping"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/WebGLCubeRenderTarget",
+              "label": "WebGLCubeRenderTarget"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeRenderMetal/WebGLUtils",
+              "label": "WebGLUtils"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeShaderTranspiler",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeShaderTranspiler/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeShaderTranspiler/ShaderAttribute",
+              "label": "ShaderAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeShaderTranspiler/ShaderSampler",
+              "label": "ShaderSampler"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeShaderTranspiler/ShaderStage",
+              "label": "ShaderStage"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeShaderTranspiler/ShaderTranspiler",
+              "label": "ShaderTranspiler"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeShaderTranspiler/ShaderTranspilerError",
+              "label": "ShaderTranspilerError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeShaderTranspiler/ShaderUniform",
+              "label": "ShaderUniform"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeShaderTranspiler/ShaderValueType",
+              "label": "ShaderValueType"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeShaderTranspiler/ShaderVarying",
+              "label": "ShaderVarying"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeShaderTranspiler/TranspiledShader",
+              "label": "TranspiledShader"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreePostprocessing",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreePostprocessing/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/ACESFilmicToneMappingShader",
+              "label": "ACESFilmicToneMappingShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/AfterimagePass",
+              "label": "AfterimagePass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/AfterimageShader",
+              "label": "AfterimageShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/BasicShader",
+              "label": "BasicShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/BleachBypassShader",
+              "label": "BleachBypassShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/BlendShader",
+              "label": "BlendShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/BloomPass",
+              "label": "BloomPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/BlurShaderUtils",
+              "label": "BlurShaderUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/BokehPass",
+              "label": "BokehPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/BokehShader",
+              "label": "BokehShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/BrightnessContrastShader",
+              "label": "BrightnessContrastShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/ClearPass",
+              "label": "ClearPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/ColorCorrectionPass",
+              "label": "ColorCorrectionPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/ColorCorrectionShader",
+              "label": "ColorCorrectionShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/ColorifyShader",
+              "label": "ColorifyShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/ConvolutionShader",
+              "label": "ConvolutionShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/CopyShader",
+              "label": "CopyShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/DOFMipMapShader",
+              "label": "DOFMipMapShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/DepthLimitedBlurShader",
+              "label": "DepthLimitedBlurShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/DigitalGlitch",
+              "label": "DigitalGlitch"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/DotScreenPass",
+              "label": "DotScreenPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/DotScreenShader",
+              "label": "DotScreenShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/EffectComposer",
+              "label": "EffectComposer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/ExposureShader",
+              "label": "ExposureShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/FXAAPass",
+              "label": "FXAAPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/FXAAShader",
+              "label": "FXAAShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/FilmPass",
+              "label": "FilmPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/FilmShader",
+              "label": "FilmShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/FocusShader",
+              "label": "FocusShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/FreiChenShader",
+              "label": "FreiChenShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/FullScreenQuad",
+              "label": "FullScreenQuad"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/GammaCorrectionPass",
+              "label": "GammaCorrectionPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/GammaCorrectionShader",
+              "label": "GammaCorrectionShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/HalftonePass",
+              "label": "HalftonePass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/HalftoneShader",
+              "label": "HalftoneShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/HorizontalBlurShader",
+              "label": "HorizontalBlurShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/HorizontalTiltShiftShader",
+              "label": "HorizontalTiltShiftShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/HueSaturationShader",
+              "label": "HueSaturationShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/KaleidoShader",
+              "label": "KaleidoShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/LuminosityHighPassShader",
+              "label": "LuminosityHighPassShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/LuminosityShader",
+              "label": "LuminosityShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/MirrorShader",
+              "label": "MirrorShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/NormalMapShader",
+              "label": "NormalMapShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/OutputPass",
+              "label": "OutputPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/OutputShader",
+              "label": "OutputShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/Pass",
+              "label": "Pass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/PixelationPass",
+              "label": "PixelationPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/RGBShiftPass",
+              "label": "RGBShiftPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/RGBShiftShader",
+              "label": "RGBShiftShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/RenderPass",
+              "label": "RenderPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/SavePass",
+              "label": "SavePass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/SepiaShader",
+              "label": "SepiaShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/ShaderPass",
+              "label": "ShaderPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/SobelOperatorShader",
+              "label": "SobelOperatorShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/SobelPass",
+              "label": "SobelPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/TechnicolorPass",
+              "label": "TechnicolorPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/TechnicolorShader",
+              "label": "TechnicolorShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/TexturePass",
+              "label": "TexturePass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/TiltShiftPass",
+              "label": "TiltShiftPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/TriangleBlurShader",
+              "label": "TriangleBlurShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/UnpackDepthRGBAShader",
+              "label": "UnpackDepthRGBAShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/UnrealBloomPass",
+              "label": "UnrealBloomPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/VerticalBlurShader",
+              "label": "VerticalBlurShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/VerticalTiltShiftShader",
+              "label": "VerticalTiltShiftShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/VignettePass",
+              "label": "VignettePass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/VignetteShader",
+              "label": "VignetteShader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreePostprocessing/WaterRefractionShader",
+              "label": "WaterRefractionShader"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeLoaders",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeLoaders/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/AMFLoader",
+              "label": "AMFLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/AnimationLoader",
+              "label": "AnimationLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/AudioLoader",
+              "label": "AudioLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/BufferGeometryLoader",
+              "label": "BufferGeometryLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/ColladaLoader",
+              "label": "ColladaLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/ColladaResult",
+              "label": "ColladaResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/CompressedTextureLoader",
+              "label": "CompressedTextureLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/CubeTextureLoader",
+              "label": "CubeTextureLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/DDSLoader",
+              "label": "DDSLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/DRACOLoader",
+              "label": "DRACOLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/DRACOLoaderError",
+              "label": "DRACOLoaderError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/DataTextureLoader",
+              "label": "DataTextureLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/EXRHeader",
+              "label": "EXRHeader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/EXRLoader",
+              "label": "EXRLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/FBXLoader",
+              "label": "FBXLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/FileLoader",
+              "label": "FileLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/GCodeLoader",
+              "label": "GCodeLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/GLTF",
+              "label": "GLTF"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/GLTFError",
+              "label": "GLTFError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/GLTFGaussianSplatLoaderExtension",
+              "label": "GLTFGaussianSplatLoaderExtension"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/GLTFLoader",
+              "label": "GLTFLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/GLTFLoaderExtension",
+              "label": "GLTFLoaderExtension"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/GLTFParser",
+              "label": "GLTFParser"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/GaussianSplatPLYLoader",
+              "label": "GaussianSplatPLYLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/GaussianSplatUtils",
+              "label": "GaussianSplatUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/HDRLoader",
+              "label": "HDRLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/ImageBitmapLoader",
+              "label": "ImageBitmapLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/ImageBitmapOptions",
+              "label": "ImageBitmapOptions"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/ImageLoader",
+              "label": "ImageLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/KTX2Loader",
+              "label": "KTX2Loader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/KTX2LoaderError",
+              "label": "KTX2LoaderError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/KTXLoader",
+              "label": "KTXLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/LDrawLoader",
+              "label": "LDrawLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/LUT3dlLoader",
+              "label": "LUT3dlLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/LUT3dlResult",
+              "label": "LUT3dlResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/LUTCubeLoader",
+              "label": "LUTCubeLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/LUTCubeResult",
+              "label": "LUTCubeResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/LoaderError",
+              "label": "LoaderError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/LoaderUtils",
+              "label": "LoaderUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/MD2Loader",
+              "label": "MD2Loader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/MDDLoader",
+              "label": "MDDLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/MDDLoaderResult",
+              "label": "MDDLoaderResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/MTLLoader",
+              "label": "MTLLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/MaterialCreator",
+              "label": "MaterialCreator"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/MaterialLoader",
+              "label": "MaterialLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/MeshoptDecoder",
+              "label": "MeshoptDecoder"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/MeshoptDecoderError",
+              "label": "MeshoptDecoderError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/OBJLoader",
+              "label": "OBJLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/ObjectLoader",
+              "label": "ObjectLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/PCDLoader",
+              "label": "PCDLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/PDBLoader",
+              "label": "PDBLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/PDBLoaderResult",
+              "label": "PDBLoaderResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/PLYLoader",
+              "label": "PLYLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/PVRLoader",
+              "label": "PVRLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/PackedSphericalHarmonicsBand",
+              "label": "PackedSphericalHarmonicsBand"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/RGBELoader",
+              "label": "RGBELoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/SPLATLoader",
+              "label": "SPLATLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/STLLoader",
+              "label": "STLLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/SVGLoader",
+              "label": "SVGLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/SVGResult",
+              "label": "SVGResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/TDSLoader",
+              "label": "TDSLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/TGALoader",
+              "label": "TGALoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/TIFFLoader",
+              "label": "TIFFLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/TTFFontData",
+              "label": "TTFFontData"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/TTFLoader",
+              "label": "TTFLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/TextureLoader",
+              "label": "TextureLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/ThreeMFLoader",
+              "label": "ThreeMFLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/USDLoader",
+              "label": "USDLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/USDZLoader",
+              "label": "USDZLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/VOXChunk",
+              "label": "VOXChunk"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/VOXLoader",
+              "label": "VOXLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/VOXResult",
+              "label": "VOXResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeLoaders/XYZLoader",
+              "label": "XYZLoader"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeExporters",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeExporters/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/EXRCompression",
+              "label": "EXRCompression"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/EXRExportError",
+              "label": "EXRExportError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/EXRExporter",
+              "label": "EXRExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/GLTFExporter",
+              "label": "GLTFExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/KTX2Exporter",
+              "label": "KTX2Exporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/OBJExporter",
+              "label": "OBJExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/PLYExportResult",
+              "label": "PLYExportResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/PLYExporter",
+              "label": "PLYExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/STLExportResult",
+              "label": "STLExportResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/STLExporter",
+              "label": "STLExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/USDZExportError",
+              "label": "USDZExportError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/USDZExporter",
+              "label": "USDZExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeExporters/USDZTextureUtils",
+              "label": "USDZTextureUtils"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeCodecs",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeCodecs/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/Adler32",
+              "label": "Adler32"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/CRC32",
+              "label": "CRC32"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/CompressionFormat",
+              "label": "CompressionFormat"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/Deflate",
+              "label": "Deflate"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/Inflate",
+              "label": "Inflate"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/InflateError",
+              "label": "InflateError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/KTX2Error",
+              "label": "KTX2Error"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/KTX2File",
+              "label": "KTX2File"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/KTX2Header",
+              "label": "KTX2Header"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/ZipArchive",
+              "label": "ZipArchive"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/ZipEntry",
+              "label": "ZipEntry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/ZipError",
+              "label": "ZipError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/ZipWriteError",
+              "label": "ZipWriteError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeCodecs/ZipWriter",
+              "label": "ZipWriter"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeDSL",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeDSL/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeDSL/MaterialArrayBuilder",
+              "label": "MaterialArrayBuilder"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeDSL/MaterialBuilder",
+              "label": "MaterialBuilder"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeDSL/ObjectBuilder",
+              "label": "ObjectBuilder"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeDSL/SceneBuilder",
+              "label": "SceneBuilder"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeSnapshotTesting",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeSnapshotTesting/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/MetalClearColor",
+              "label": "MetalClearColor"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/MetalOffscreenTarget",
+              "label": "MetalOffscreenTarget"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/MetalSnapshotCapture",
+              "label": "MetalSnapshotCapture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/MetalSnapshotError",
+              "label": "MetalSnapshotError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/SnapshotBitmap",
+              "label": "SnapshotBitmap"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/SnapshotComparator",
+              "label": "SnapshotComparator"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/SnapshotComparison",
+              "label": "SnapshotComparison"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/SnapshotError",
+              "label": "SnapshotError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/SnapshotPNG",
+              "label": "SnapshotPNG"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/SnapshotPNGError",
+              "label": "SnapshotPNGError"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/SnapshotPixel",
+              "label": "SnapshotPixel"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/SnapshotStore",
+              "label": "SnapshotStore"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeSnapshotTesting/SnapshotTolerance",
+              "label": "SnapshotTolerance"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeMacros",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeMacros/index"
+          },
+          "items": []
+        },
+        {
+          "type": "category",
+          "label": "ThreeMacrosPlugin",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeMacrosPlugin/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeMacrosPlugin/ThreeFlagMacro",
+              "label": "ThreeFlagMacro"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeSwift",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeSwift/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeSwift/WebGLRenderer",
+              "label": "WebGLRenderer"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "label": "ThreeObjC",
+          "link": {
+            "type": "doc",
+            "id": "api/ThreeObjC/index"
+          },
+          "items": [
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWAfterimagePass",
+              "label": "TSWAfterimagePass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWAmbientLight",
+              "label": "TSWAmbientLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWAnimationAction",
+              "label": "TSWAnimationAction"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWAnimationClip",
+              "label": "TSWAnimationClip"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWAnimationMixer",
+              "label": "TSWAnimationMixer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWArcCurve",
+              "label": "TSWArcCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWArcballControls",
+              "label": "TSWArcballControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWArrowHelper",
+              "label": "TSWArrowHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWAudio",
+              "label": "TSWAudio"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWAudioAnalyser",
+              "label": "TSWAudioAnalyser"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWAudioListener",
+              "label": "TSWAudioListener"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWAxesHelper",
+              "label": "TSWAxesHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBloomPass",
+              "label": "TSWBloomPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBokehPass",
+              "label": "TSWBokehPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBone",
+              "label": "TSWBone"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBooleanKeyframeTrack",
+              "label": "TSWBooleanKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBox3",
+              "label": "TSWBox3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBox3Helper",
+              "label": "TSWBox3Helper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBoxGeometry",
+              "label": "TSWBoxGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBoxHelper",
+              "label": "TSWBoxHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBoxLineGeometry",
+              "label": "TSWBoxLineGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBufferAttribute",
+              "label": "TSWBufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWBufferGeometry",
+              "label": "TSWBufferGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCameraHelper",
+              "label": "TSWCameraHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCanvas",
+              "label": "TSWCanvas"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCanvasTexture",
+              "label": "TSWCanvasTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCapsuleGeometry",
+              "label": "TSWCapsuleGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCatmullRomCurve3",
+              "label": "TSWCatmullRomCurve3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCircleGeometry",
+              "label": "TSWCircleGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWClearPass",
+              "label": "TSWClearPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWClock",
+              "label": "TSWClock"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWColladaLoader",
+              "label": "TSWColladaLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWColladaResult",
+              "label": "TSWColladaResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWColor",
+              "label": "TSWColor"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWColorCorrectionPass",
+              "label": "TSWColorCorrectionPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWColorKeyframeTrack",
+              "label": "TSWColorKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCompressedTexture",
+              "label": "TSWCompressedTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWConeGeometry",
+              "label": "TSWConeGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWControlsHost",
+              "label": "TSWControlsHost"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCubeTexture",
+              "label": "TSWCubeTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCubicBezierCurve",
+              "label": "TSWCubicBezierCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCubicBezierCurve3",
+              "label": "TSWCubicBezierCurve3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCurve2",
+              "label": "TSWCurve2"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCurve3",
+              "label": "TSWCurve3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWCylinderGeometry",
+              "label": "TSWCylinderGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWDRACOLoader",
+              "label": "TSWDRACOLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWData3DTexture",
+              "label": "TSWData3DTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWDataArrayTexture",
+              "label": "TSWDataArrayTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWDataTexture",
+              "label": "TSWDataTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWDepthTexture",
+              "label": "TSWDepthTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWDirectionalLight",
+              "label": "TSWDirectionalLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWDirectionalLightHelper",
+              "label": "TSWDirectionalLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWDodecahedronGeometry",
+              "label": "TSWDodecahedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWDotScreenPass",
+              "label": "TSWDotScreenPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWDragControls",
+              "label": "TSWDragControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWEXRExporter",
+              "label": "TSWEXRExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWEdgesGeometry",
+              "label": "TSWEdgesGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWEffectComposer",
+              "label": "TSWEffectComposer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWEllipseCurve",
+              "label": "TSWEllipseCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWEuler",
+              "label": "TSWEuler"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWFBXLoader",
+              "label": "TSWFBXLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWFXAAPass",
+              "label": "TSWFXAAPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWFilmPass",
+              "label": "TSWFilmPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWFirstPersonControls",
+              "label": "TSWFirstPersonControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWFlakesTexture",
+              "label": "TSWFlakesTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWFloat32BufferAttribute",
+              "label": "TSWFloat32BufferAttribute"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWFlyControls",
+              "label": "TSWFlyControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWFog",
+              "label": "TSWFog"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWFogExp2",
+              "label": "TSWFogExp2"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWGLTFExporter",
+              "label": "TSWGLTFExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWGLTFLoader",
+              "label": "TSWGLTFLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWGLTFResult",
+              "label": "TSWGLTFResult"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWGammaCorrectionPass",
+              "label": "TSWGammaCorrectionPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWGeometry",
+              "label": "TSWGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWGridHelper",
+              "label": "TSWGridHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWGroup",
+              "label": "TSWGroup"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWHalftonePass",
+              "label": "TSWHalftonePass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWHemisphereLight",
+              "label": "TSWHemisphereLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWHemisphereLightHelper",
+              "label": "TSWHemisphereLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWIcosahedronGeometry",
+              "label": "TSWIcosahedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWInstancedBufferGeometry",
+              "label": "TSWInstancedBufferGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWInstancedMesh",
+              "label": "TSWInstancedMesh"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWKTX2Exporter",
+              "label": "TSWKTX2Exporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWKTX2Loader",
+              "label": "TSWKTX2Loader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWKeyframeTrack",
+              "label": "TSWKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWLOD",
+              "label": "TSWLOD"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWLatheGeometry",
+              "label": "TSWLatheGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWLine",
+              "label": "TSWLine"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWLineBasicMaterial",
+              "label": "TSWLineBasicMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWLineCurve",
+              "label": "TSWLineCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWLineCurve3",
+              "label": "TSWLineCurve3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWLineDashedMaterial",
+              "label": "TSWLineDashedMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWLineLoop",
+              "label": "TSWLineLoop"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWLineSegments",
+              "label": "TSWLineSegments"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMTLLoader",
+              "label": "TSWMTLLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMapControls",
+              "label": "TSWMapControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMaterial",
+              "label": "TSWMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMaterialCreator",
+              "label": "TSWMaterialCreator"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMathUtils",
+              "label": "TSWMathUtils"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMatrix4",
+              "label": "TSWMatrix4"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMesh",
+              "label": "TSWMesh"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshBasicMaterial",
+              "label": "TSWMeshBasicMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshDepthMaterial",
+              "label": "TSWMeshDepthMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshDistanceMaterial",
+              "label": "TSWMeshDistanceMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshLambertMaterial",
+              "label": "TSWMeshLambertMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshMatcapMaterial",
+              "label": "TSWMeshMatcapMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshNormalMaterial",
+              "label": "TSWMeshNormalMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshPhongMaterial",
+              "label": "TSWMeshPhongMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshPhysicalMaterial",
+              "label": "TSWMeshPhysicalMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshStandardMaterial",
+              "label": "TSWMeshStandardMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMeshToonMaterial",
+              "label": "TSWMeshToonMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWMetalHost",
+              "label": "TSWMetalHost"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWNumberKeyframeTrack",
+              "label": "TSWNumberKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWOBJExporter",
+              "label": "TSWOBJExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWOBJLoader",
+              "label": "TSWOBJLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWObject3D",
+              "label": "TSWObject3D"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWObjectControls",
+              "label": "TSWObjectControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWOctahedronGeometry",
+              "label": "TSWOctahedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWOffscreenRenderer",
+              "label": "TSWOffscreenRenderer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWOrbitControls",
+              "label": "TSWOrbitControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWOrthographicCamera",
+              "label": "TSWOrthographicCamera"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWOutputPass",
+              "label": "TSWOutputPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPLYExporter",
+              "label": "TSWPLYExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPLYLoader",
+              "label": "TSWPLYLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPass",
+              "label": "TSWPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPath",
+              "label": "TSWPath"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPerspectiveCamera",
+              "label": "TSWPerspectiveCamera"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPixelationPass",
+              "label": "TSWPixelationPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPlane",
+              "label": "TSWPlane"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPlaneGeometry",
+              "label": "TSWPlaneGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPlaneHelper",
+              "label": "TSWPlaneHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPointLight",
+              "label": "TSWPointLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPointLightHelper",
+              "label": "TSWPointLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPointerLockControls",
+              "label": "TSWPointerLockControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPoints",
+              "label": "TSWPoints"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPointsMaterial",
+              "label": "TSWPointsMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPolarGridHelper",
+              "label": "TSWPolarGridHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPolyhedronGeometry",
+              "label": "TSWPolyhedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWPositionalAudio",
+              "label": "TSWPositionalAudio"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWQuadraticBezierCurve",
+              "label": "TSWQuadraticBezierCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWQuadraticBezierCurve3",
+              "label": "TSWQuadraticBezierCurve3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWQuaternion",
+              "label": "TSWQuaternion"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWQuaternionKeyframeTrack",
+              "label": "TSWQuaternionKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWRGBShiftPass",
+              "label": "TSWRGBShiftPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWRawShaderMaterial",
+              "label": "TSWRawShaderMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWRay",
+              "label": "TSWRay"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWRectAreaLight",
+              "label": "TSWRectAreaLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWRectAreaLightHelper",
+              "label": "TSWRectAreaLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWRenderPass",
+              "label": "TSWRenderPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWRenderer",
+              "label": "TSWRenderer"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWRingGeometry",
+              "label": "TSWRingGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSTLExporter",
+              "label": "TSWSTLExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSTLLoader",
+              "label": "TSWSTLLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWScene",
+              "label": "TSWScene"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWShaderMaterial",
+              "label": "TSWShaderMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWShaderPass",
+              "label": "TSWShaderPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWShadowMaterial",
+              "label": "TSWShadowMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWShape",
+              "label": "TSWShape"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWShapeGeometry",
+              "label": "TSWShapeGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSkeleton",
+              "label": "TSWSkeleton"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSkeletonHelper",
+              "label": "TSWSkeletonHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSobelPass",
+              "label": "TSWSobelPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSphere",
+              "label": "TSWSphere"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSphereGeometry",
+              "label": "TSWSphereGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSplineCurve",
+              "label": "TSWSplineCurve"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSpotLight",
+              "label": "TSWSpotLight"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSpotLightHelper",
+              "label": "TSWSpotLightHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSprite",
+              "label": "TSWSprite"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWSpriteMaterial",
+              "label": "TSWSpriteMaterial"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWStringKeyframeTrack",
+              "label": "TSWStringKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTechnicolorPass",
+              "label": "TSWTechnicolorPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTetrahedronGeometry",
+              "label": "TSWTetrahedronGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTexture",
+              "label": "TSWTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTextureLoader",
+              "label": "TSWTextureLoader"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTexturePass",
+              "label": "TSWTexturePass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTiltShiftPass",
+              "label": "TSWTiltShiftPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTorusGeometry",
+              "label": "TSWTorusGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTorusKnotGeometry",
+              "label": "TSWTorusKnotGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTrackballControls",
+              "label": "TSWTrackballControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTransformControls",
+              "label": "TSWTransformControls"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWTubeGeometry",
+              "label": "TSWTubeGeometry"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWUSDZExporter",
+              "label": "TSWUSDZExporter"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWUniform",
+              "label": "TSWUniform"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWUnrealBloomPass",
+              "label": "TSWUnrealBloomPass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWVector2",
+              "label": "TSWVector2"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWVector3",
+              "label": "TSWVector3"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWVector4",
+              "label": "TSWVector4"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWVectorKeyframeTrack",
+              "label": "TSWVectorKeyframeTrack"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWVertexNormalsHelper",
+              "label": "TSWVertexNormalsHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWVertexTangentsHelper",
+              "label": "TSWVertexTangentsHelper"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWVideoTexture",
+              "label": "TSWVideoTexture"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWVignettePass",
+              "label": "TSWVignettePass"
+            },
+            {
+              "type": "doc",
+              "id": "api/ThreeObjC/TSWWireframeGeometry",
+              "label": "TSWWireframeGeometry"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

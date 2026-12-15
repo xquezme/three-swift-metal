@@ -1,0 +1,203 @@
+---
+title: "ThreeObjC"
+sidebar_label: "ThreeObjC"
+description: "Public API reference for the ThreeObjC module."
+---
+
+Public API reference for `ThreeObjC`. Objective-C bridge for math, scene graph, rendering, loaders, exporters, controls, animation, audio, and postprocessing.
+
+## Types
+
+- [`TSWAfterimagePass`](TSWAfterimagePass.md) — class TSWAfterimagePass
+- [`TSWAmbientLight`](TSWAmbientLight.md) — An Objective-C compatible ambient light.
+- [`TSWAnimationAction`](TSWAnimationAction.md) — class TSWAnimationAction
+- [`TSWAnimationClip`](TSWAnimationClip.md) — class TSWAnimationClip
+- [`TSWAnimationMixer`](TSWAnimationMixer.md) — class TSWAnimationMixer
+- [`TSWArcCurve`](TSWArcCurve.md) — class TSWArcCurve
+- [`TSWArcballControls`](TSWArcballControls.md) — class TSWArcballControls
+- [`TSWArrowHelper`](TSWArrowHelper.md) — class TSWArrowHelper
+- [`TSWAudio`](TSWAudio.md) — class TSWAudio
+- [`TSWAudioAnalyser`](TSWAudioAnalyser.md) — class TSWAudioAnalyser
+- [`TSWAudioListener`](TSWAudioListener.md) — class TSWAudioListener
+- [`TSWAxesHelper`](TSWAxesHelper.md) — class TSWAxesHelper
+- [`TSWBloomPass`](TSWBloomPass.md) — class TSWBloomPass
+- [`TSWBokehPass`](TSWBokehPass.md) — class TSWBokehPass
+- [`TSWBone`](TSWBone.md) — class TSWBone
+- [`TSWBooleanKeyframeTrack`](TSWBooleanKeyframeTrack.md) — class TSWBooleanKeyframeTrack
+- [`TSWBox3`](TSWBox3.md) — class TSWBox3
+- [`TSWBox3Helper`](TSWBox3Helper.md) — class TSWBox3Helper
+- [`TSWBoxGeometry`](TSWBoxGeometry.md) — An Objective-C compatible box geometry.
+- [`TSWBoxHelper`](TSWBoxHelper.md) — class TSWBoxHelper
+- [`TSWBoxLineGeometry`](TSWBoxLineGeometry.md) — class TSWBoxLineGeometry
+- [`TSWBufferAttribute`](TSWBufferAttribute.md) — class TSWBufferAttribute
+- [`TSWBufferGeometry`](TSWBufferGeometry.md) — class TSWBufferGeometry
+- [`TSWCameraHelper`](TSWCameraHelper.md) — class TSWCameraHelper
+- [`TSWCanvas`](TSWCanvas.md) — class TSWCanvas
+- [`TSWCanvasTexture`](TSWCanvasTexture.md) — class TSWCanvasTexture
+- [`TSWCapsuleGeometry`](TSWCapsuleGeometry.md) — class TSWCapsuleGeometry
+- [`TSWCatmullRomCurve3`](TSWCatmullRomCurve3.md) — class TSWCatmullRomCurve3
+- [`TSWCircleGeometry`](TSWCircleGeometry.md) — class TSWCircleGeometry
+- [`TSWClearPass`](TSWClearPass.md) — class TSWClearPass
+- [`TSWClock`](TSWClock.md) — class TSWClock
+- [`TSWColladaLoader`](TSWColladaLoader.md) — class TSWColladaLoader
+- [`TSWColladaResult`](TSWColladaResult.md) — class TSWColladaResult
+- [`TSWColor`](TSWColor.md) — class TSWColor
+- [`TSWColorCorrectionPass`](TSWColorCorrectionPass.md) — class TSWColorCorrectionPass
+- [`TSWColorKeyframeTrack`](TSWColorKeyframeTrack.md) — class TSWColorKeyframeTrack
+- [`TSWCompressedTexture`](TSWCompressedTexture.md) — class TSWCompressedTexture
+- [`TSWConeGeometry`](TSWConeGeometry.md) — class TSWConeGeometry
+- [`TSWControlsHost`](TSWControlsHost.md) — class TSWControlsHost
+- [`TSWCubeTexture`](TSWCubeTexture.md) — class TSWCubeTexture
+- [`TSWCubicBezierCurve`](TSWCubicBezierCurve.md) — class TSWCubicBezierCurve
+- [`TSWCubicBezierCurve3`](TSWCubicBezierCurve3.md) — class TSWCubicBezierCurve3
+- [`TSWCurve2`](TSWCurve2.md) — class TSWCurve2
+- [`TSWCurve3`](TSWCurve3.md) — class TSWCurve3
+- [`TSWCylinderGeometry`](TSWCylinderGeometry.md) — class TSWCylinderGeometry
+- [`TSWDRACOLoader`](TSWDRACOLoader.md) — class TSWDRACOLoader
+- [`TSWData3DTexture`](TSWData3DTexture.md) — class TSWData3DTexture
+- [`TSWDataArrayTexture`](TSWDataArrayTexture.md) — class TSWDataArrayTexture
+- [`TSWDataTexture`](TSWDataTexture.md) — class TSWDataTexture
+- [`TSWDepthTexture`](TSWDepthTexture.md) — class TSWDepthTexture
+- [`TSWDirectionalLight`](TSWDirectionalLight.md) — An Objective-C compatible directional light.
+- [`TSWDirectionalLightHelper`](TSWDirectionalLightHelper.md) — class TSWDirectionalLightHelper
+- [`TSWDodecahedronGeometry`](TSWDodecahedronGeometry.md) — class TSWDodecahedronGeometry
+- [`TSWDotScreenPass`](TSWDotScreenPass.md) — class TSWDotScreenPass
+- [`TSWDragControls`](TSWDragControls.md) — class TSWDragControls
+- [`TSWEXRExporter`](TSWEXRExporter.md) — class TSWEXRExporter
+- [`TSWEdgesGeometry`](TSWEdgesGeometry.md) — class TSWEdgesGeometry
+- [`TSWEffectComposer`](TSWEffectComposer.md) — class TSWEffectComposer
+- [`TSWEllipseCurve`](TSWEllipseCurve.md) — class TSWEllipseCurve
+- [`TSWEuler`](TSWEuler.md) — class TSWEuler
+- [`TSWFBXLoader`](TSWFBXLoader.md) — class TSWFBXLoader
+- [`TSWFXAAPass`](TSWFXAAPass.md) — class TSWFXAAPass
+- [`TSWFilmPass`](TSWFilmPass.md) — class TSWFilmPass
+- [`TSWFirstPersonControls`](TSWFirstPersonControls.md) — class TSWFirstPersonControls
+- [`TSWFlakesTexture`](TSWFlakesTexture.md) — class TSWFlakesTexture
+- [`TSWFloat32BufferAttribute`](TSWFloat32BufferAttribute.md) — class TSWFloat32BufferAttribute
+- [`TSWFlyControls`](TSWFlyControls.md) — class TSWFlyControls
+- [`TSWFog`](TSWFog.md) — class TSWFog
+- [`TSWFogExp2`](TSWFogExp2.md) — class TSWFogExp2
+- [`TSWGLTFExporter`](TSWGLTFExporter.md) — class TSWGLTFExporter
+- [`TSWGLTFLoader`](TSWGLTFLoader.md) — class TSWGLTFLoader
+- [`TSWGLTFResult`](TSWGLTFResult.md) — class TSWGLTFResult
+- [`TSWGammaCorrectionPass`](TSWGammaCorrectionPass.md) — class TSWGammaCorrectionPass
+- [`TSWGeometry`](TSWGeometry.md) — An Objective-C compatible buffer geometry wrapper.
+- [`TSWGridHelper`](TSWGridHelper.md) — class TSWGridHelper
+- [`TSWGroup`](TSWGroup.md) — class TSWGroup
+- [`TSWHalftonePass`](TSWHalftonePass.md) — class TSWHalftonePass
+- [`TSWHemisphereLight`](TSWHemisphereLight.md) — class TSWHemisphereLight
+- [`TSWHemisphereLightHelper`](TSWHemisphereLightHelper.md) — class TSWHemisphereLightHelper
+- [`TSWIcosahedronGeometry`](TSWIcosahedronGeometry.md) — class TSWIcosahedronGeometry
+- [`TSWInstancedBufferGeometry`](TSWInstancedBufferGeometry.md) — class TSWInstancedBufferGeometry
+- [`TSWInstancedMesh`](TSWInstancedMesh.md) — class TSWInstancedMesh
+- [`TSWKTX2Exporter`](TSWKTX2Exporter.md) — class TSWKTX2Exporter
+- [`TSWKTX2Loader`](TSWKTX2Loader.md) — class TSWKTX2Loader
+- [`TSWKeyframeTrack`](TSWKeyframeTrack.md) — class TSWKeyframeTrack
+- [`TSWLOD`](TSWLOD.md) — class TSWLOD
+- [`TSWLatheGeometry`](TSWLatheGeometry.md) — class TSWLatheGeometry
+- [`TSWLine`](TSWLine.md) — class TSWLine
+- [`TSWLineBasicMaterial`](TSWLineBasicMaterial.md) — class TSWLineBasicMaterial
+- [`TSWLineCurve`](TSWLineCurve.md) — class TSWLineCurve
+- [`TSWLineCurve3`](TSWLineCurve3.md) — class TSWLineCurve3
+- [`TSWLineDashedMaterial`](TSWLineDashedMaterial.md) — class TSWLineDashedMaterial
+- [`TSWLineLoop`](TSWLineLoop.md) — class TSWLineLoop
+- [`TSWLineSegments`](TSWLineSegments.md) — class TSWLineSegments
+- [`TSWMTLLoader`](TSWMTLLoader.md) — class TSWMTLLoader
+- [`TSWMapControls`](TSWMapControls.md) — class TSWMapControls
+- [`TSWMaterial`](TSWMaterial.md) — An Objective-C compatible material wrapper.
+- [`TSWMaterialCreator`](TSWMaterialCreator.md) — class TSWMaterialCreator
+- [`TSWMathUtils`](TSWMathUtils.md) — class TSWMathUtils
+- [`TSWMatrix4`](TSWMatrix4.md) — class TSWMatrix4
+- [`TSWMesh`](TSWMesh.md) — An Objective-C compatible mesh.
+- [`TSWMeshBasicMaterial`](TSWMeshBasicMaterial.md) — An Objective-C compatible unlit material.
+- [`TSWMeshDepthMaterial`](TSWMeshDepthMaterial.md) — class TSWMeshDepthMaterial
+- [`TSWMeshDistanceMaterial`](TSWMeshDistanceMaterial.md) — class TSWMeshDistanceMaterial
+- [`TSWMeshLambertMaterial`](TSWMeshLambertMaterial.md) — class TSWMeshLambertMaterial
+- [`TSWMeshMatcapMaterial`](TSWMeshMatcapMaterial.md) — class TSWMeshMatcapMaterial
+- [`TSWMeshNormalMaterial`](TSWMeshNormalMaterial.md) — class TSWMeshNormalMaterial
+- [`TSWMeshPhongMaterial`](TSWMeshPhongMaterial.md) — class TSWMeshPhongMaterial
+- [`TSWMeshPhysicalMaterial`](TSWMeshPhysicalMaterial.md) — class TSWMeshPhysicalMaterial
+- [`TSWMeshStandardMaterial`](TSWMeshStandardMaterial.md) — An Objective-C compatible standard PBR material.
+- [`TSWMeshToonMaterial`](TSWMeshToonMaterial.md) — class TSWMeshToonMaterial
+- [`TSWMetalHost`](TSWMetalHost.md) — An Objective-C compatible live Metal view and render host.
+- [`TSWNumberKeyframeTrack`](TSWNumberKeyframeTrack.md) — class TSWNumberKeyframeTrack
+- [`TSWOBJExporter`](TSWOBJExporter.md) — class TSWOBJExporter
+- [`TSWOBJLoader`](TSWOBJLoader.md) — class TSWOBJLoader
+- [`TSWObject3D`](TSWObject3D.md) — An Objective-C compatible wrapper around a ThreeSwift scene graph object.
+- [`TSWObjectControls`](TSWObjectControls.md) — class TSWObjectControls
+- [`TSWOctahedronGeometry`](TSWOctahedronGeometry.md) — class TSWOctahedronGeometry
+- [`TSWOffscreenRenderer`](TSWOffscreenRenderer.md) — An Objective-C compatible offscreen Metal renderer for snapshots and tests.
+- [`TSWOrbitControls`](TSWOrbitControls.md) — class TSWOrbitControls
+- [`TSWOrthographicCamera`](TSWOrthographicCamera.md) — class TSWOrthographicCamera
+- [`TSWOutputPass`](TSWOutputPass.md) — class TSWOutputPass
+- [`TSWPLYExporter`](TSWPLYExporter.md) — class TSWPLYExporter
+- [`TSWPLYLoader`](TSWPLYLoader.md) — class TSWPLYLoader
+- [`TSWPass`](TSWPass.md) — class TSWPass
+- [`TSWPath`](TSWPath.md) — class TSWPath
+- [`TSWPerspectiveCamera`](TSWPerspectiveCamera.md) — An Objective-C compatible perspective camera.
+- [`TSWPixelationPass`](TSWPixelationPass.md) — class TSWPixelationPass
+- [`TSWPlane`](TSWPlane.md) — class TSWPlane
+- [`TSWPlaneGeometry`](TSWPlaneGeometry.md) — class TSWPlaneGeometry
+- [`TSWPlaneHelper`](TSWPlaneHelper.md) — class TSWPlaneHelper
+- [`TSWPointLight`](TSWPointLight.md) — An Objective-C compatible point light.
+- [`TSWPointLightHelper`](TSWPointLightHelper.md) — class TSWPointLightHelper
+- [`TSWPointerLockControls`](TSWPointerLockControls.md) — class TSWPointerLockControls
+- [`TSWPoints`](TSWPoints.md) — class TSWPoints
+- [`TSWPointsMaterial`](TSWPointsMaterial.md) — class TSWPointsMaterial
+- [`TSWPolarGridHelper`](TSWPolarGridHelper.md) — class TSWPolarGridHelper
+- [`TSWPolyhedronGeometry`](TSWPolyhedronGeometry.md) — class TSWPolyhedronGeometry
+- [`TSWPositionalAudio`](TSWPositionalAudio.md) — class TSWPositionalAudio
+- [`TSWQuadraticBezierCurve`](TSWQuadraticBezierCurve.md) — class TSWQuadraticBezierCurve
+- [`TSWQuadraticBezierCurve3`](TSWQuadraticBezierCurve3.md) — class TSWQuadraticBezierCurve3
+- [`TSWQuaternion`](TSWQuaternion.md) — class TSWQuaternion
+- [`TSWQuaternionKeyframeTrack`](TSWQuaternionKeyframeTrack.md) — class TSWQuaternionKeyframeTrack
+- [`TSWRGBShiftPass`](TSWRGBShiftPass.md) — class TSWRGBShiftPass
+- [`TSWRawShaderMaterial`](TSWRawShaderMaterial.md) — class TSWRawShaderMaterial
+- [`TSWRay`](TSWRay.md) — class TSWRay
+- [`TSWRectAreaLight`](TSWRectAreaLight.md) — class TSWRectAreaLight
+- [`TSWRectAreaLightHelper`](TSWRectAreaLightHelper.md) — class TSWRectAreaLightHelper
+- [`TSWRenderPass`](TSWRenderPass.md) — class TSWRenderPass
+- [`TSWRenderer`](TSWRenderer.md) — class TSWRenderer
+- [`TSWRingGeometry`](TSWRingGeometry.md) — class TSWRingGeometry
+- [`TSWSTLExporter`](TSWSTLExporter.md) — class TSWSTLExporter
+- [`TSWSTLLoader`](TSWSTLLoader.md) — class TSWSTLLoader
+- [`TSWScene`](TSWScene.md) — An Objective-C compatible scene.
+- [`TSWShaderMaterial`](TSWShaderMaterial.md) — class TSWShaderMaterial
+- [`TSWShaderPass`](TSWShaderPass.md) — class TSWShaderPass
+- [`TSWShadowMaterial`](TSWShadowMaterial.md) — class TSWShadowMaterial
+- [`TSWShape`](TSWShape.md) — class TSWShape
+- [`TSWShapeGeometry`](TSWShapeGeometry.md) — class TSWShapeGeometry
+- [`TSWSkeleton`](TSWSkeleton.md) — class TSWSkeleton
+- [`TSWSkeletonHelper`](TSWSkeletonHelper.md) — class TSWSkeletonHelper
+- [`TSWSobelPass`](TSWSobelPass.md) — class TSWSobelPass
+- [`TSWSphere`](TSWSphere.md) — class TSWSphere
+- [`TSWSphereGeometry`](TSWSphereGeometry.md) — An Objective-C compatible sphere geometry.
+- [`TSWSplineCurve`](TSWSplineCurve.md) — class TSWSplineCurve
+- [`TSWSpotLight`](TSWSpotLight.md) — class TSWSpotLight
+- [`TSWSpotLightHelper`](TSWSpotLightHelper.md) — class TSWSpotLightHelper
+- [`TSWSprite`](TSWSprite.md) — class TSWSprite
+- [`TSWSpriteMaterial`](TSWSpriteMaterial.md) — class TSWSpriteMaterial
+- [`TSWStringKeyframeTrack`](TSWStringKeyframeTrack.md) — class TSWStringKeyframeTrack
+- [`TSWTechnicolorPass`](TSWTechnicolorPass.md) — class TSWTechnicolorPass
+- [`TSWTetrahedronGeometry`](TSWTetrahedronGeometry.md) — class TSWTetrahedronGeometry
+- [`TSWTexture`](TSWTexture.md) — class TSWTexture
+- [`TSWTextureLoader`](TSWTextureLoader.md) — class TSWTextureLoader
+- [`TSWTexturePass`](TSWTexturePass.md) — class TSWTexturePass
+- [`TSWTiltShiftPass`](TSWTiltShiftPass.md) — class TSWTiltShiftPass
+- [`TSWTorusGeometry`](TSWTorusGeometry.md) — class TSWTorusGeometry
+- [`TSWTorusKnotGeometry`](TSWTorusKnotGeometry.md) — class TSWTorusKnotGeometry
+- [`TSWTrackballControls`](TSWTrackballControls.md) — class TSWTrackballControls
+- [`TSWTransformControls`](TSWTransformControls.md) — class TSWTransformControls
+- [`TSWTubeGeometry`](TSWTubeGeometry.md) — class TSWTubeGeometry
+- [`TSWUSDZExporter`](TSWUSDZExporter.md) — class TSWUSDZExporter
+- [`TSWUniform`](TSWUniform.md) — class TSWUniform
+- [`TSWUnrealBloomPass`](TSWUnrealBloomPass.md) — class TSWUnrealBloomPass
+- [`TSWVector2`](TSWVector2.md) — class TSWVector2
+- [`TSWVector3`](TSWVector3.md) — class TSWVector3
+- [`TSWVector4`](TSWVector4.md) — class TSWVector4
+- [`TSWVectorKeyframeTrack`](TSWVectorKeyframeTrack.md) — class TSWVectorKeyframeTrack
+- [`TSWVertexNormalsHelper`](TSWVertexNormalsHelper.md) — class TSWVertexNormalsHelper
+- [`TSWVertexTangentsHelper`](TSWVertexTangentsHelper.md) — class TSWVertexTangentsHelper
+- [`TSWVideoTexture`](TSWVideoTexture.md) — class TSWVideoTexture
+- [`TSWVignettePass`](TSWVignettePass.md) — class TSWVignettePass
+- [`TSWWireframeGeometry`](TSWWireframeGeometry.md) — class TSWWireframeGeometry

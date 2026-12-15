@@ -1,0 +1,235 @@
+.hero {
+  padding: clamp(2.5rem, 6vw, 4.5rem) 0 clamp(2.5rem, 5vw, 4rem);
+  background: var(--ifm-background-color);
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.heroIntro {
+  max-width: 800px;
+}
+
+.heroMark {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 1rem;
+}
+
+.title {
+  margin: 0;
+  color: var(--ts-ink);
+  font-size: clamp(2.25rem, 5vw, 3.6rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.06;
+}
+
+.subtitle {
+  max-width: 680px;
+  margin: 1rem 0 0;
+  color: var(--ts-muted);
+  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  line-height: 1.45;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-top: 1.5rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  text-decoration: none;
+}
+
+.primary {
+  background: var(--ts-blue);
+  color: #ffffff;
+}
+
+.primary:hover {
+  background: var(--ts-blue-dark, #005bb5);
+  color: #ffffff;
+}
+
+.secondary {
+  background: var(--ts-card);
+  border-color: var(--ts-hairline);
+  color: var(--ts-ink);
+}
+
+.secondary:hover {
+  border-color: var(--ts-blue);
+  color: var(--ts-blue);
+}
+
+.ghost {
+  color: var(--ts-blue);
+}
+
+.ghost:hover {
+  background: var(--ts-surface);
+}
+
+.startGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.25rem;
+}
+
+.startCard {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  background: var(--ts-surface);
+  border: 1px solid var(--ts-hairline);
+  border-radius: 14px;
+}
+
+.startCard h2 {
+  margin: 0 0 0.9rem;
+  color: var(--ts-ink);
+  font-size: 1.2rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.startCard img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--ts-hairline);
+  border-radius: 10px;
+}
+
+.startCard p {
+  margin: 0.85rem 0 0;
+  color: var(--ts-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.section {
+  padding: clamp(2.5rem, 5vw, 4rem) 0;
+}
+
+.surface {
+  background: var(--ts-surface);
+  border-top: 1px solid var(--ts-hairline);
+  border-bottom: 1px solid var(--ts-hairline);
+}
+
+.sectionHead {
+  max-width: 700px;
+  margin-bottom: 1.5rem;
+}
+
+.sectionHead h2 {
+  margin: 0 0 0.5rem;
+  color: var(--ts-ink);
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.sectionHead p {
+  margin: 0;
+  color: var(--ts-muted);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  padding: 1.25rem;
+  background: var(--ts-card);
+  border: 1px solid var(--ts-hairline);
+  border-radius: 14px;
+}
+
+.card h3,
+.linkCard h3 {
+  margin: 0 0 0.4rem;
+  color: var(--ts-ink);
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+}
+
+.card p,
+.linkCard p {
+  margin: 0;
+  color: var(--ts-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.linkCard {
+  display: block;
+  padding: 1.25rem;
+  background: var(--ts-card);
+  border: 1px solid var(--ts-hairline);
+  border-radius: 14px;
+  text-decoration: none;
+}
+
+.linkCard:hover {
+  border-color: var(--ts-blue);
+  text-decoration: none;
+}
+
+.moreLink {
+  margin: 1.25rem 0 0;
+  font-size: 14px;
+}
+
+.codeCard {
+  max-width: 920px;
+  padding: 1rem;
+  background: var(--ts-card);
+  border: 1px solid var(--ts-hairline);
+  border-radius: 14px;
+}
+
+.codeCard :global(.theme-code-block) {
+  border-radius: 10px;
+}
+
+@media (max-width: 996px) {
+  .cardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .startGrid,
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}

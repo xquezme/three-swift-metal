@@ -1,0 +1,83 @@
+---
+title: "ThreeLoaders"
+sidebar_label: "ThreeLoaders"
+description: "Public API reference for the ThreeLoaders module."
+---
+
+Public API reference for `ThreeLoaders`. Asset loaders for files, textures, audio, geometry, and glTF following the Three.js API.
+
+## Types
+
+- [`AMFLoader`](AMFLoader.md) — Loads AMF (Additive Manufacturing File) models from XML or ZIP-compressed XML.
+- [`AnimationLoader`](AnimationLoader.md) — Loads animation clips from JSON files.
+- [`AudioLoader`](AudioLoader.md) — Loads audio files and decodes them into AVAudioPCMBuffer objects.
+- [`BufferGeometryLoader`](BufferGeometryLoader.md) — Loads BufferGeometry and InstancedBufferGeometry objects from JSON.
+- [`ColladaLoader`](ColladaLoader.md) — Loads Collada .dae documents.
+- [`ColladaResult`](ColladaResult.md) — The result of loading a Collada document.
+- [`CompressedTextureLoader`](CompressedTextureLoader.md) — Abstract base class for loading compressed texture formats.
+- [`CubeTextureLoader`](CubeTextureLoader.md) — Loads a cube texture from six face images.
+- [`DDSLoader`](DDSLoader.md) — A loader for S3TC compressed DDS textures.
+- [`DRACOLoader`](DRACOLoader.md) — A loader for Draco-compressed geometry.
+- [`DRACOLoaderError`](DRACOLoaderError.md) — Errors thrown while decoding Draco-compressed geometry.
+- [`DataTextureLoader`](DataTextureLoader.md) — Abstract base class for loading binary data texture formats.
+- [`EXRHeader`](EXRHeader.md) — Metadata parsed from an OpenEXR file header.
+- [`EXRLoader`](EXRLoader.md) — Loads OpenEXR .exr textures into half-float or float DataTexture data.
+- [`FBXLoader`](FBXLoader.md) — A loader for the FBX format.
+- [`FileLoader`](FileLoader.md) — Loads arbitrary resources from local files or HTTP(S) endpoints.
+- [`GCodeLoader`](GCodeLoader.md) — Loads G-code toolpaths into a Group of line segments.
+- [`GLTF`](GLTF.md) — The result of loading a glTF 2.0 asset.
+- [`GLTFError`](GLTFError.md) — An error raised while parsing a glTF or GLB asset.
+- [`GLTFGaussianSplatLoaderExtension`](GLTFGaussianSplatLoaderExtension.md) — A glTF loader plugin for KHR_gaussian_splatting primitives.
+- [`GLTFLoader`](GLTFLoader.md) — A loader for the glTF 2.0 asset format.
+- [`GLTFLoaderExtension`](GLTFLoaderExtension.md) — The parser used by GLTFLoader to convert glTF JSON and binary data into
+- [`GLTFParser`](GLTFParser.md) — class GLTFParser
+- [`GaussianSplatPLYLoader`](GaussianSplatPLYLoader.md) — A loader for Gaussian splat PLY files, such as those exported by the
+- [`GaussianSplatUtils`](GaussianSplatUtils.md) — Shared helpers for decoding Gaussian splat geometry and covariance data.
+- [`HDRLoader`](HDRLoader.md) — Loads Radiance RGBE .hdr textures.
+- [`ImageBitmapLoader`](ImageBitmapLoader.md) — Loads images asynchronously into ImageSource values.
+- [`ImageBitmapOptions`](ImageBitmapOptions.md) — Options configuring how an image bitmap is decoded.
+- [`ImageLoader`](ImageLoader.md) — Loads images from URLs or local files and decodes them into ImageSource values.
+- [`KTX2Loader`](KTX2Loader.md) — Loads KTX2 textures into CompressedTexture objects.
+- [`KTX2LoaderError`](KTX2LoaderError.md) — Errors thrown while decoding a KTX2 texture.
+- [`KTXLoader`](KTXLoader.md) — A loader for KTX 1 compressed textures.
+- [`LDrawLoader`](LDrawLoader.md) — Loads LDraw models (.ldr, .dat) into a Group.
+- [`LUT3dlLoader`](LUT3dlLoader.md) — Loads 3DL LUT files.
+- [`LUT3dlResult`](LUT3dlResult.md) — Result of parsing a 3DL LUT file.
+- [`LUTCubeLoader`](LUTCubeLoader.md) — Loads Adobe Cube LUT (.cube) files.
+- [`LUTCubeResult`](LUTCubeResult.md) — Result of parsing a .cube 3D LUT file.
+- [`LoaderError`](LoaderError.md) — An error raised while loading or parsing an asset.
+- [`LoaderUtils`](LoaderUtils.md) — Utility functions shared by asset loaders.
+- [`MD2Loader`](MD2Loader.md) — Loads Quake II MD2 animated meshes.
+- [`MDDLoader`](MDDLoader.md) — A loader for the MDD animation format.
+- [`MDDLoaderResult`](MDDLoaderResult.md) — Result of parsing an MDD animation file.
+- [`MTLLoader`](MTLLoader.md) — Loads materials from the Material Template Library (.mtl) format.
+- [`MaterialCreator`](MaterialCreator.md) — Creates MeshPhongMaterial instances from parsed MTL material descriptions.
+- [`MaterialLoader`](MaterialLoader.md) — Loads materials from JSON.
+- [`MeshoptDecoder`](MeshoptDecoder.md) — Decoder for meshoptimizer-compressed glTF buffers.
+- [`MeshoptDecoderError`](MeshoptDecoderError.md) — Errors thrown while decoding meshoptimizer buffers.
+- [`OBJLoader`](OBJLoader.md) — Loads Wavefront OBJ geometry into a Group of meshes, lines, and points.
+- [`ObjectLoader`](ObjectLoader.md) — Loads objects and scenes from the JSON Object/Scene format.
+- [`PCDLoader`](PCDLoader.md) — Loads Point Cloud Data (.pcd) files into Points.
+- [`PDBLoader`](PDBLoader.md) — A loader for Protein Data Bank (PDB) molecular files.
+- [`PDBLoaderResult`](PDBLoaderResult.md) — Parsed atoms, bonds, and geometries for a PDB file.
+- [`PLYLoader`](PLYLoader.md) — Loads PLY geometry from ASCII and binary little- or big-endian files.
+- [`PVRLoader`](PVRLoader.md) — Loads PVRTC compressed textures from PowerVR container files (.pvr).
+- [`PackedSphericalHarmonicsBand`](PackedSphericalHarmonicsBand.md) — Packed high-order spherical harmonics coefficients for Gaussian splats.
+- [`RGBELoader`](RGBELoader.md) — Deprecated alias for HDRLoader.
+- [`SPLATLoader`](SPLATLoader.md) — Loads fixed-width .splat Gaussian splat files into geometry.
+- [`STLLoader`](STLLoader.md) — Loads STL geometry from ASCII or binary files.
+- [`SVGLoader`](SVGLoader.md) — Loads SVG documents into ShapePath arrays, colors, and styles.
+- [`SVGResult`](SVGResult.md) — The parsed result of an SVG document.
+- [`TDSLoader`](TDSLoader.md) — Loads 3DS models, materials, textures, and mesh transforms.
+- [`TGALoader`](TGALoader.md) — Loads TGA textures into RGBA8 DataTexture data.
+- [`TIFFLoader`](TIFFLoader.md) — A loader for TIFF texture data.
+- [`TTFFontData`](TTFFontData.md) — The typeface data produced by TTFLoader.
+- [`TTFLoader`](TTFLoader.md) — Loads TrueType fonts (.ttf) and converts them into typeface data.
+- [`TextureLoader`](TextureLoader.md) — Loads textures from image URLs or local files.
+- [`ThreeMFLoader`](ThreeMFLoader.md) — Loads 3D Manufacturing Format (.3mf) archives into a Group.
+- [`USDLoader`](USDLoader.md) — Loads USD, USDA, and USDZ assets.
+- [`USDZLoader`](USDZLoader.md) — Deprecated alias for USDLoader.
+- [`VOXChunk`](VOXChunk.md) — A MagicaVoxel model chunk.
+- [`VOXLoader`](VOXLoader.md) — Loads MagicaVoxel .vox models, palettes, and scene graphs.
+- [`VOXResult`](VOXResult.md) — The result of parsing a MagicaVoxel file.
+- [`XYZLoader`](XYZLoader.md) — A loader for XYZ point cloud files.

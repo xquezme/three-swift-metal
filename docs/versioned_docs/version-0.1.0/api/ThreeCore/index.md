@@ -1,0 +1,140 @@
+---
+title: "ThreeCore"
+sidebar_label: "ThreeCore"
+description: "Public API reference for the ThreeCore module."
+---
+
+Public API reference for `ThreeCore`. Core primitives, scene-graph base classes, buffer attributes, render targets, and loader base types.
+
+## Types
+
+- [`AbortController`](AbortController.md) — A controller that can abort loader requests.
+- [`AbortSignal`](AbortSignal.md) — A cancellation signal for loader requests.
+- [`BufferAttribute`](BufferAttribute.md) — Stores typed array data for a geometry attribute, such as vertex positions,
+- [`Cache`](Cache.md) — A global caching system used by loaders.
+- [`Clock`](Clock.md) — A clock that tracks elapsed time and frame deltas in seconds.
+- [`ConsoleFunction`](ConsoleFunction.md) — A custom console sink receiving a method name and a formatted message.
+- [`Controls`](Controls.md) — Abstract base class for controls.
+- [`Event`](Event.md) — An event dispatched through EventDispatcher.
+- [`EventDispatcher`](EventDispatcher.md) — Base class for dispatching events on objects.
+- [`EventListener`](EventListener.md) — A listener registered with an EventDispatcher.
+- [`Float16BufferAttribute`](Float16BufferAttribute.md) — Convenience attribute backed by 16-bit half-float storage encoded as UInt16.
+- [`Float32BufferAttribute`](Float32BufferAttribute.md) — Convenience attribute backed by 32-bit float storage.
+- [`GLBufferAttribute`](GLBufferAttribute.md) — A buffer attribute with externally managed GPU buffer state.
+- [`InstancedBufferAttribute`](InstancedBufferAttribute.md) — An instanced version of a buffer attribute.
+- [`InstancedInterleavedBuffer`](InstancedInterleavedBuffer.md) — An instanced version of an interleaved buffer.
+- [`Int16BufferAttribute`](Int16BufferAttribute.md) — Convenience attribute backed by 16-bit signed integer storage.
+- [`Int32BufferAttribute`](Int32BufferAttribute.md) — Convenience attribute backed by 32-bit signed integer storage.
+- [`Int8BufferAttribute`](Int8BufferAttribute.md) — Convenience attribute backed by 8-bit signed integer storage.
+- [`InterleavedBuffer`](InterleavedBuffer.md) — A buffer that packs multiple attributes into a single shared array.
+- [`InterleavedBufferAttribute`](InterleavedBufferAttribute.md) — An attribute view into an InterleavedBuffer.
+- [`Layers`](Layers.md) — A layers object assigns an object to one or more of 32 layers numbered
+- [`Loader`](Loader.md) — Abstract base class for asset loaders.
+- [`LoadingManager`](LoadingManager.md) — Tracks loaded and pending resources for loaders.
+- [`MOUSE`](MOUSE.md) — Mouse button and action identifiers mirroring the Three.js MOUSE constants.
+- [`Object3D`](Object3D.md) — The base class for most objects in a 3D scene.
+- [`RaycastFace`](RaycastFace.md) — A face payload attached to a raycast intersection.
+- [`Raycaster`](Raycaster.md) — A helper for raycasting against scene objects.
+- [`RaycasterCamera`](RaycasterCamera.md) — A camera usable by Raycaster.setFromCamera(_:_:).
+- [`RaycasterXRController`](RaycasterXRController.md) — A controller usable by Raycaster.setFromXRController(_:).
+- [`RenderTarget`](RenderTarget.md) — A buffer where the GPU draws pixels for an offscreen render pass.
+- [`RenderTarget3D`](RenderTarget3D.md) — A 3D render target backed by 3D textures.
+- [`RenderTargetTexture`](RenderTargetTexture.md) — A lightweight texture descriptor owned by a RenderTarget.
+- [`SortUtils`](SortUtils.md) — Unsigned 32-bit radix sort helpers.
+- [`TOUCH`](TOUCH.md) — Touch action identifiers mirroring the Three.js TOUCH constants.
+- [`TextureDataType`](TextureDataType.md) — The data type of texel components.
+- [`TextureFilter`](TextureFilter.md) — The texture magnification and minification filter.
+- [`TextureFormat`](TextureFormat.md) — The pixel format of texture data.
+- [`TextureMapping`](TextureMapping.md) — The mapping applied when sampling a texture.
+- [`TextureWrapping`](TextureWrapping.md) — The texture coordinate wrapping mode.
+- [`Timer`](Timer.md) — A timer with explicit update and query methods.
+- [`TypedArray`](TypedArray.md) — A typed numeric array used by buffer attributes and interleaved buffers.
+- [`TypedArrayBuffer`](TypedArrayBuffer.md) — Shared byte storage backing one or more TypedArray views.
+- [`Uint16BufferAttribute`](Uint16BufferAttribute.md) — Convenience attribute backed by 16-bit unsigned integer storage.
+- [`Uint32BufferAttribute`](Uint32BufferAttribute.md) — Convenience attribute backed by 32-bit unsigned integer storage.
+- [`Uint8BufferAttribute`](Uint8BufferAttribute.md) — Convenience attribute backed by 8-bit unsigned integer storage.
+- [`Uint8ClampedBufferAttribute`](Uint8ClampedBufferAttribute.md) — Convenience attribute backed by 8-bit clamped unsigned integer storage.
+- [`Uniform`](Uniform.md) — A global shader uniform value.
+- [`UniformValue`](UniformValue.md) — A value that can be cloned when a Uniform is cloned.
+- [`UniformsGroup`](UniformsGroup.md) — A group of uniforms that the renderer processes as a single uniform block.
+- [`UniformsLib`](UniformsLib.md) — Shared uniform definitions used by Three.js built-in shader programs.
+- [`UniformsUtils`](UniformsUtils.md) — Utilities for cloning and merging shader uniform definitions.
+- [`UpdateRange`](UpdateRange.md) — A range of components to update on the GPU.
+- [`Usage`](Usage.md) — The intended usage pattern of a GPU data store.
+- [`WebGL3DRenderTarget`](WebGL3DRenderTarget.md) — Compatibility alias for 3D render targets created by the WebGL renderer in Three.js.
+- [`WebGLArrayRenderTarget`](WebGLArrayRenderTarget.md) — A render target backed by array texture storage.
+- [`WebGLRenderTarget`](WebGLRenderTarget.md) — Compatibility alias for render targets created by the WebGL renderer in Three.js.
+
+## Top-level Declarations
+
+- `AlphaFormat` (let) — Alpha-only texture format.
+- `ByteType` (let) — Signed 8-bit integer component type.
+- `ClampToEdgeWrapping` (let) — Clamps texture coordinates to the edge of the texture.
+- `CubeReflectionMapping` (let) — Cube reflection mapping.
+- `CubeRefractionMapping` (let) — Cube refraction mapping.
+- `DefaultLoadingManager` (let) — The global default loading manager.
+- `DepthFormat` (let) — Depth-only texture format.
+- `DepthStencilFormat` (let) — Combined depth/stencil texture format.
+- `DynamicCopyUsage` (let) — The data is set often and copied many times.
+- `DynamicDrawUsage` (let) — The data is set often and used many times.
+- `DynamicReadUsage` (let) — The data is set often and read many times.
+- `EquirectangularReflectionMapping` (let) — Equirectangular reflection mapping.
+- `EquirectangularRefractionMapping` (let) — Equirectangular refraction mapping.
+- `FloatType` (let) — 32-bit floating point component type.
+- `HalfFloatType` (let) — 16-bit floating point component type.
+- `IntType` (let) — Signed 32-bit integer component type.
+- `LinearFilter` (let) — The linear texture filter.
+- `LinearMipmapLinearFilter` (let) — The linear filter with linear mipmap filtering.
+- `LinearMipmapNearestFilter` (let) — The linear filter with nearest mipmap filtering.
+- `MirroredRepeatWrapping` (let) — Mirrors and repeats the texture across the coordinate range.
+- `NearestFilter` (let) — The nearest-neighbor texture filter.
+- `NearestMipmapLinearFilter` (let) — The nearest-neighbor filter with linear mipmap filtering.
+- `NearestMipmapNearestFilter` (let) — The nearest-neighbor filter with nearest mipmap filtering.
+- `R11_EAC_Format` (let) — R11 EAC texture format.
+- `RG11_EAC_Format` (let) — RG11 EAC texture format.
+- `RGBAFormat` (let) — Four-channel RGBA texture format.
+- `RGBAIntegerFormat` (let) — Four-channel integer RGBA texture format.
+- `RGBA_ETC2_EAC_Format` (let) — RGBA ETC2 EAC texture format.
+- `RGBA_PVRTC_2BPPV1_Format` (let) — RGBA PVRTC 2-bit-per-pixel texture format.
+- `RGBA_PVRTC_4BPPV1_Format` (let) — RGBA PVRTC 4-bit-per-pixel texture format.
+- `RGBA_S3TC_DXT3_Format` (let) — RGBA S3TC DXT3 texture format.
+- `RGBA_S3TC_DXT5_Format` (let) — RGBA S3TC DXT5 texture format.
+- `RGBFormat` (let) — Three-channel red/green/blue texture format.
+- `RGBIntegerFormat` (let) — Three-channel integer texture format.
+- `RGB_BPTC_SIGNED_Format` (let) — RGB BPTC signed float texture format.
+- `RGB_BPTC_UNSIGNED_Format` (let) — RGB BPTC unsigned float texture format.
+- `RGB_ETC1_Format` (let) — RGB ETC1 texture format.
+- `RGB_ETC2_Format` (let) — RGB ETC2 texture format.
+- `RGB_PVRTC_2BPPV1_Format` (let) — RGB PVRTC 2-bit-per-pixel texture format.
+- `RGB_PVRTC_4BPPV1_Format` (let) — RGB PVRTC 4-bit-per-pixel texture format.
+- `RGB_S3TC_DXT1_Format` (let) — RGB S3TC DXT1 texture format.
+- `RGFormat` (let) — Two-channel red/green texture format.
+- `RGIntegerFormat` (let) — Two-channel integer red/green texture format.
+- `RedFormat` (let) — Red-only texture format.
+- `RedIntegerFormat` (let) — Red integer texture format.
+- `RepeatWrapping` (let) — Repeats the texture across the coordinate range.
+- `ShortType` (let) — Signed 16-bit integer component type.
+- `StaticCopyUsage` (let) — The data is set once and copied many times.
+- `StaticDrawUsage` (let) — The data is set once and used many times.
+- `StaticReadUsage` (let) — The data is set once and read many times.
+- `StreamCopyUsage` (let) — The data is set once and copied a few times.
+- `StreamDrawUsage` (let) — The data is set once and used a few times.
+- `StreamReadUsage` (let) — The data is set once and read a few times.
+- `UVMapping` (let) — Default UV mapping.
+- `UnsignedByteType` (let) — Unsigned 8-bit integer component type.
+- `UnsignedInt101111Type` (let) — Packed 1/10/11/11 unsigned integer type.
+- `UnsignedInt248Type` (let) — Packed 24-bit unsigned integer type.
+- `UnsignedInt5999Type` (let) — Packed 5/9/9 unsigned integer type.
+- `UnsignedIntType` (let) — Unsigned 32-bit integer component type.
+- `UnsignedShort4444Type` (let) — Packed 4/4/4/4 unsigned short type.
+- `UnsignedShort5551Type` (let) — Packed 5/5/5/1 unsigned short type.
+- `UnsignedShortType` (let) — Unsigned 16-bit integer component type.
+- `arrayMax` (func) — Returns the largest value in a numeric array, or negative infinity when empty.
+- `arrayMin` (func) — Returns the smallest value in a numeric array, or positive infinity when empty.
+- `error` (func) — Writes an error through the configured console function.
+- `getConsoleFunction` (func) — Returns the custom console function, if one is installed.
+- `getTypedArray` (func) — Creates a typed array for a JavaScript constructor name and backing byte buffer.
+- `log` (func) — Writes a log message through the configured console function.
+- `setConsoleFunction` (func) — Installs a custom console function used by log, warn, error, and warnOnce.
+- `warn` (func) — Writes a warning through the configured console function.
+- `warnOnce` (func) — Writes a warning once per unique message.

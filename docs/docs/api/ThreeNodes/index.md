@@ -1,0 +1,654 @@
+---
+title: "ThreeNodes"
+sidebar_label: "ThreeNodes"
+description: "Public API reference for the ThreeNodes module."
+---
+
+Public API reference for `ThreeNodes`. Node graph, TSL authoring, and node materials following the Three.js node system API.
+
+## Types
+
+- [`AnaglyphAlgorithm`](AnaglyphAlgorithm.md) — Anaglyph algorithm types for stereo anaglyph display.
+- [`AnaglyphColorMode`](AnaglyphColorMode.md) — Anaglyph color modes for stereo anaglyph display.
+- [`ArrayElementNode`](ArrayElementNode.md) — Accesses one element of an array-like node.
+- [`ArrayNode`](ArrayNode.md) — Represents a shader array of node values.
+- [`AssignNode`](AssignNode.md) — Assigns a source node value to a target node.
+- [`AtomicFunctionNode`](AtomicFunctionNode.md) — Represents an atomic operation on a storage or workgroup buffer element.
+- [`AttributeNode`](AttributeNode.md) — A named vertex attribute consumed by the node graph.
+- [`BarrierNode`](BarrierNode.md) — Represents a compute control barrier.
+- [`BitcastNode`](BitcastNode.md) — Reinterprets the bit representation of a value as another type.
+- [`BitcountNode`](BitcountNode.md) — Counts the bits of an integer value.
+- [`BoolNode`](BoolNode.md) — A node holding a boolean constant.
+- [`BufferAttributeNode`](BufferAttributeNode.md) — A vertex attribute node that supplies geometry attribute data during a node build.
+- [`BypassNode`](BypassNode.md) — A node that carries out a side-effect node before evaluating another.
+- [`CameraNode`](CameraNode.md) — Reads camera properties and matrices.
+- [`CodeNode`](CodeNode.md) — A node holding native code registered with the shader.
+- [`ColorNode`](ColorNode.md) — A node holding a color constant.
+- [`Compatibility`](Compatibility.md) — Compatibility capabilities queried through WebGLNodesHandler.hasCompatibility(_:).
+- [`ComputeBindingDescription`](ComputeBindingDescription.md) — A storage buffer or texture binding used by a compute program.
+- [`ComputeBuiltinNode`](ComputeBuiltinNode.md) — A compute-scope builtin value exposed by the current dispatch.
+- [`ComputeCPUExecutor`](ComputeCPUExecutor.md) — CPU reference interpreter for compute node graphs.
+- [`ComputeNode`](ComputeNode.md) — Represents a compute shader node.
+- [`ComputeNodeError`](ComputeNodeError.md) — Errors raised while building or executing a compute node.
+- [`ConditionalNode`](ConditionalNode.md) — Selects one of two values based on a condition.
+- [`ConstNode`](ConstNode.md) — A constant value embedded directly into generated shader code.
+- [`ContextNode`](ContextNode.md) — Overrides builder context while evaluating a wrapped node.
+- [`ConvertNode`](ConvertNode.md) — Converts a node to another node type.
+- [`DiscardNode`](DiscardNode.md) — Discards the current fragment.
+- [`ExpressionNode`](ExpressionNode.md) — Emits a raw shader expression from generated code.
+- [`FloatNode`](FloatNode.md) — A node holding a single-precision float constant.
+- [`FrontFacingNode`](FrontFacingNode.md) — Reads whether the current fragment is front-facing.
+- [`FunctionCallNode`](FunctionCallNode.md) — Invokes a FunctionNode.
+- [`FunctionNode`](FunctionNode.md) — A user-defined shader function built from nodes.
+- [`IfNode`](IfNode.md) — Generates an if/else statement block.
+- [`IndexNode`](IndexNode.md) — Index values exposed by the shader stage.
+- [`InputNode`](InputNode.md) — Base class for nodes that hold a Swift input value.
+- [`IntNode`](IntNode.md) — A node holding an integer constant.
+- [`LoopNode`](LoopNode.md) — Generates a for loop statement.
+- [`MaterialReferenceNode`](MaterialReferenceNode.md) — References a material property as a uniform value.
+- [`MathNode`](MathNode.md) — Applies a built-in shader math function to nodes.
+- [`Matrix3Node`](Matrix3Node.md) — A 3x3 matrix constant node.
+- [`Matrix4Node`](Matrix4Node.md) — A 4x4 matrix constant node.
+- [`MemberNode`](MemberNode.md) — Accesses a named member of a structure node.
+- [`MeshBasicNodeMaterial`](MeshBasicNodeMaterial.md) — A node material that renders an unlit diffuse color with optional texture map.
+- [`ModelNode`](ModelNode.md) — Reads model matrices and derived values.
+- [`Node`](Node.md) — Base class for all nodes in a node graph.
+- [`NodeAccess`](NodeAccess.md) — Storage access qualifiers, reserved for compute and storage nodes.
+- [`NodeAttribute`](NodeAttribute.md) — Describes a vertex attribute consumed by a shader.
+- [`NodeBuildStage`](NodeBuildStage.md) — The build stage currently processed by a node builder.
+- [`NodeBuilder`](NodeBuilder.md) — Base node builder that lowers a node graph into Metal Shading Language.
+- [`NodeBuiltinUniforms`](NodeBuiltinUniforms.md) — Built-in matrix and camera values supplied by the renderer.
+- [`NodeCache`](NodeCache.md) — Internal cache for data associated with nodes during a build.
+- [`NodeCode`](NodeCode.md) — Injected native shader code registered with a node builder.
+- [`NodeComputeProgram`](NodeComputeProgram.md) — The generated Metal shader program for a compute node.
+- [`NodeComputeStorageBufferBinding`](NodeComputeStorageBufferBinding.md) — A storage buffer binding in a generated compute program.
+- [`NodeComputeStorageTextureBinding`](NodeComputeStorageTextureBinding.md) — A storage texture binding in a generated compute program.
+- [`NodeError`](NodeError.md) — Errors raised while building a node graph.
+- [`NodeFrame`](NodeFrame.md) — Tracks frame timing and update scheduling for node graphs.
+- [`NodeFunction`](NodeFunction.md) — Base class for native node functions.
+- [`NodeFunctionInput`](NodeFunctionInput.md) — Describes an input of a node function.
+- [`NodeLibrary`](NodeLibrary.md) — Maps standard material and tone-mapping types to node implementations.
+- [`NodeMaterial`](NodeMaterial.md) — A material whose shading is authored as a node graph.
+- [`NodeMaterialInstance`](NodeMaterialInstance.md) — A material instance that reuses the shader of a node material with its own properties.
+- [`NodeMaterialInstanceError`](NodeMaterialInstanceError.md) — An error raised by NodeMaterialInstance.
+- [`NodeMaterialObserver`](NodeMaterialObserver.md) — Monitors node material and render state for render object refreshes.
+- [`NodeParser`](NodeParser.md) — Parses node function source into a NodeFunction.
+- [`NodeShaderProgram`](NodeShaderProgram.md) — The generated Metal shader program for a node material.
+- [`NodeShaderStage`](NodeShaderStage.md) — Possible shader stages for node builds.
+- [`NodeTextureBinding`](NodeTextureBinding.md) — A texture and sampler binding produced by a node build.
+- [`NodeType`](NodeType.md) — Data type names used by the node system.
+- [`NodeUniform`](NodeUniform.md) — A uniform value registered by a node builder.
+- [`NodeUniformBinding`](NodeUniformBinding.md) — A uniform field binding produced by a node build.
+- [`NodeUniformField`](NodeUniformField.md) — A field in the generated Metal uniform structure.
+- [`NodeUniformLayout`](NodeUniformLayout.md) — Layout of a generated Metal uniform structure.
+- [`NodeUpdateType`](NodeUpdateType.md) — Update timing for a node's update callbacks.
+- [`NodeVar`](NodeVar.md) — Describes a generated shader variable.
+- [`NodeVarying`](NodeVarying.md) — Describes an interpolated varying passed between stages.
+- [`NodeViewportFramebufferProvider`](NodeViewportFramebufferProvider.md) — The viewport framebuffer surface used by viewport texture nodes.
+- [`NormalNode`](NormalNode.md) — Reads the object normal in different coordinate spaces.
+- [`OperatorNode`](OperatorNode.md) — Applies a binary or unary language operator to nodes.
+- [`OutputStructNode`](OutputStructNode.md) — Packs multiple fragment outputs into an output structure.
+- [`PackFloatNode`](PackFloatNode.md) — Packs floating-point components of a vector into an unsigned 32-bit integer.
+- [`ParameterNode`](ParameterNode.md) — A placeholder variable supplied as a function parameter.
+- [`PositionNode`](PositionNode.md) — Reads the object position in different coordinate spaces.
+- [`PropertyNode`](PropertyNode.md) — A named property variable shared across the node graph.
+- [`RaymarchingBoxNode`](RaymarchingBoxNode.md) — A node graph that raymarches a unit box volume.
+- [`RaymarchingBoxSample`](RaymarchingBoxSample.md) — Step data passed to a RaymarchingBox(steps:_:) callback.
+- [`RotateNode`](RotateNode.md) — Applies a 2D or 3D rotation to a position node.
+- [`SplitNode`](SplitNode.md) — Extracts one or more components from a vector node.
+- [`StackNode`](StackNode.md) — Manages an ordered list of statement nodes.
+- [`StorageArrayElementNode`](StorageArrayElementNode.md) — Accesses one element of a storage buffer node.
+- [`StorageBufferAttribute`](StorageBufferAttribute.md) — Backing data for a storage buffer node.
+- [`StorageBufferNode`](StorageBufferNode.md) — A storage buffer used by compute nodes.
+- [`StorageTexture`](StorageTexture.md) — A texture that a compute shader reads or writes.
+- [`StorageTextureNode`](StorageTextureNode.md) — A texture node that loads from or stores to a storage texture.
+- [`StructNode`](StructNode.md) — Constructs a value of a generated structure type.
+- [`StructType`](StructType.md) — Describes a generated structure type.
+- [`StructTypeNode`](StructTypeNode.md) — Describes a structure layout used by StructNode.
+- [`SubBuildNode`](SubBuildNode.md) — Names a sub-build region for debugging and caching boundaries.
+- [`SubgroupFunctionNode`](SubgroupFunctionNode.md) — Represents a subgroup or warp intrinsic.
+- [`TSL`](TSL.md) — Named TSL constants.
+- [`TempNode`](TempNode.md) — Base class for nodes that generate a default value when nothing else is set.
+- [`TextureNode`](TextureNode.md) — Samples a two-dimensional texture.
+- [`UIntNode`](UIntNode.md) — A node holding an unsigned integer constant.
+- [`UVNode`](UVNode.md) — Reads the primary texture coordinate attribute.
+- [`UniformGroupNode`](UniformGroupNode.md) — A group of uniform nodes that share update timing.
+- [`UniformGroups`](UniformGroups.md) — Shared uniform group definitions.
+- [`UniformNode`](UniformNode.md) — A uniform node whose value is packed into the material constant buffer.
+- [`UnpackFloatNode`](UnpackFloatNode.md) — Unpacks floating-point components of a vector from an unsigned 32-bit integer.
+- [`VarNode`](VarNode.md) — A node that declares its wrapped node in a shader variable.
+- [`VaryingNode`](VaryingNode.md) — A node whose value is interpolated between the vertex and fragment stages.
+- [`Vector2Node`](Vector2Node.md) — A two-component vector node built from a constant or component nodes.
+- [`Vector3Node`](Vector3Node.md) — A three-component vector node built from a constant or component nodes.
+- [`Vector4Node`](Vector4Node.md) — A four-component vector node built from a constant or component nodes.
+- [`VertexColorNode`](VertexColorNode.md) — An attribute node that reads the vertex color attribute.
+- [`ViewportDepthTextureNode`](ViewportDepthTextureNode.md) — A depth texture node that samples the depth of the current viewport.
+- [`ViewportTextureNode`](ViewportTextureNode.md) — A texture node that samples the contents of the current viewport.
+- [`WebGLNodeBufferAttribute`](WebGLNodeBufferAttribute.md) — An attribute added to a geometry by a node build.
+- [`WebGLNodeBuilderContext`](WebGLNodeBuilderContext.md) — Builder context callbacks used by node materials.
+- [`WebGLNodeBuilderUniform`](WebGLNodeBuilderUniform.md) — A uniform entry produced by a native node build.
+- [`WebGLNodeBuilderUniformGroup`](WebGLNodeBuilderUniformGroup.md) — A grouped uniform block produced by a node build.
+- [`WebGLNodeBuilderUniforms`](WebGLNodeBuilderUniforms.md) — Stage-separated uniforms collected by a node builder.
+- [`WebGLNodeCachedProgram`](WebGLNodeCachedProgram.md) — A cached native node program entry.
+- [`WebGLNodeEnvironmentNode`](WebGLNodeEnvironmentNode.md) — An environment texture node selected from the scene environment.
+- [`WebGLNodeFogNode`](WebGLNodeFogNode.md) — Fog metadata extracted from a scene fog object.
+- [`WebGLNodeLightInfo`](WebGLNodeLightInfo.md) — A light description extracted from an Object3D light.
+- [`WebGLNodeLightsNode`](WebGLNodeLightsNode.md) — A native lights node that packs visible lights into uniform nodes and shading expressions.
+- [`WebGLNodeMaterialOutputNode`](WebGLNodeMaterialOutputNode.md) — The material output node that composes fog, output callback, tone mapping, and color space.
+- [`WebGLNodeMaterialProperties`](WebGLNodeMaterialProperties.md) — Native material properties populated by WebGLNodesHandler.onUpdateProgram(material:program:materialProperties:).
+- [`WebGLNodeOutputNode`](WebGLNodeOutputNode.md) — A node that applies tone mapping and output color-space conversion in native MSL.
+- [`WebGLNodePMREMNode`](WebGLNodePMREMNode.md) — A native PMREM environment node state managed by the renderer.
+- [`WebGLNodeProgram`](WebGLNodeProgram.md) — A native node program wrapper identified by a unique ID and cache key.
+- [`WebGLNodeRenderFrame`](WebGLNodeRenderFrame.md) — A render frame recorded by WebGLNodesHandler.renderStart(scene:camera:targetScene:).
+- [`WebGLNodeRendererAdapter`](WebGLNodeRendererAdapter.md) — A native renderer adapter used by WebGLNodesHandler.
+- [`WebGLNodeSceneContext`](WebGLNodeSceneContext.md) — Reusable scene nodes for fog, environment, and lights.
+- [`WebGLNodeShaderParameters`](WebGLNodeShaderParameters.md) — Native shader parameters populated by WebGLNodesHandler.updateShaderParameters(builder:parameters:).
+- [`WebGLNodeShadowNode`](WebGLNodeShadowNode.md) — A native shadow node state managed by the renderer shadow pass.
+- [`WebGLNodeValueNode`](WebGLNodeValueNode.md) — A node value backed by an already-generated MSL snippet.
+- [`WebGLNodesHandler`](WebGLNodesHandler.md) — A compatibility adapter that builds and updates native node materials for the Metal renderer.
+- [`WebGLNodesRenderer`](WebGLNodesRenderer.md) — The renderer surface used by WebGLNodesHandler.
+- [`WoodNodeMaterial`](WoodNodeMaterial.md) — A procedural node material with selectable wood genus and finish.
+- [`WoodPreset`](WoodPreset.md) — Typed parameters returned by GetWoodPreset.
+- [`WorkgroupInfoElementNode`](WorkgroupInfoElementNode.md) — Accesses one element of a workgroup array node.
+- [`WorkgroupInfoNode`](WorkgroupInfoNode.md) — A workgroup-scoped shared array used by compute nodes.
+
+## Top-level Declarations
+
+- `BRDF_EON` (func) — Evaluates the EON energy-preserving rough diffuse BRDF.
+- `BRDF_GGX` (func) — Evaluates the GGX specular BRDF.
+- `BRDF_Lambert` (func) — Evaluates the Lambertian diffuse BRDF.
+- `D_GGX` (func) — Evaluates the GGX normal distribution function.
+- `D_GGX_Anisotropic` (func) — Evaluates the anisotropic GGX normal distribution function.
+- `D_GTR` (let) — Generalized Trowbridge-Reitz normal distribution.
+- `ENV_RAY_LENGTH` (let) — Sentinel ray length used for environment misses.
+- `ENV_RAY_LENGTH_THRESHOLD` (let) — Classification threshold for ENV_RAY_LENGTH.
+- `EON_DirectionalAlbedo` (func) — Returns the directional albedo of the EON diffuse BRDF.
+- `F_Schlick` (func) — Evaluates the Epic optimized Schlick Fresnel approximation.
+- `F_Schlick` (let) — Schlick Fresnel reflectance.
+- `Finishes` (let) — Available procedural wood finishes.
+- `Fn` (func) — Creates a node function.
+- `Fn` (func) — Creates a node function without inputs.
+- `Fn` (func) — Creates an automatically named node function.
+- `Fn` (func) — Creates an automatically named node function without inputs.
+- `GeometryTerm` (let) — Combined Smith geometry term.
+- `GetWoodPreset` (func) — Returns a wood preset for a genus and finish.
+- `If` (func) — Creates an if statement node.
+- `If` (func) — Creates an if statement node with an else block.
+- `LTC_Evaluate` (func) — Evaluates a polygonal area light with linearly transformed cosines.
+- `LTC_Evaluate_Volume` (func) — Evaluates a polygonal area light for volumetric lighting.
+- `LTC_Uv` (func) — Computes the LUT coordinates for a linearly transformed cosine lookup.
+- `Loop` (func) — Creates a count-based loop node.
+- `Loop` (func) — Creates a count-based loop node with a custom index name.
+- `Loop` (func) — Creates a range-based loop node.
+- `Loop` (func) — Creates a while-style loop node.
+- `RaymarchingBox` (func) — Performs raymarching in a unit box with a per-step callback.
+- `RaymarchingBox` (func) — Performs raymarching in a unit box with a fixed step count.
+- `Schlick_to_F0` (func) — Inverts the classic Schlick Fresnel approximation to recover f0.
+- `SmithG` (let) — Smith G1 geometric shadowing term.
+- `V_GGX_SmithCorrelated` (func) — Evaluates the Smith-correlated GGX visibility term.
+- `V_GGX_SmithCorrelated_Anisotropic` (func) — Evaluates the anisotropic Smith-correlated GGX visibility term.
+- `WoodGenuses` (let) — Available procedural wood genera.
+- `abs` (func) — Returns the absolute value.
+- `acesFilmicToneMapping` (func) — Applies ACES filmic tone mapping with exposure.
+- `acos` (func) — Returns the arc cosine.
+- `acosh` (func) — Returns the inverse hyperbolic cosine.
+- `afterImage` (func) — Combines a current frame texture node with a previous frame texture node for an after-image trail.
+- `agxToneMapping` (func) — Applies AgX tone mapping with exposure.
+- `all` (func) — Tests whether all components are true.
+- `anaglyphPass` (func) — Combines left and right texture nodes using anaglyph color matrices.
+- `any` (func) — Tests whether any component is true.
+- `array` (func) — Creates an array node from element values.
+- `array` (func) — Creates an array node with a type and element count.
+- `asin` (func) — Returns the arc sine.
+- `asinh` (func) — Returns the inverse hyperbolic sine.
+- `atan` (func) — Returns the arc tangent.
+- `atan` (func) — Returns the two-argument arc tangent.
+- `atanh` (func) — Returns the inverse hyperbolic tangent.
+- `atomicAdd` (func) — Adds to an atomic buffer element.
+- `atomicAnd` (func) — Stores the bitwise and of an atomic element and a value.
+- `atomicFunc` (func) — Creates an atomic operation node.
+- `atomicLoad` (func) — Loads an atomic value from a buffer element.
+- `atomicMax` (func) — Stores the maximum of an atomic element and a value.
+- `atomicMin` (func) — Stores the minimum of an atomic element and a value.
+- `atomicOr` (func) — Stores the bitwise or of an atomic element and a value.
+- `atomicStore` (func) — Stores an atomic value in a buffer element.
+- `atomicSub` (func) — Subtracts from an atomic buffer element.
+- `atomicXor` (func) — Stores the bitwise xor of an atomic element and a value.
+- `attribute` (func) — Creates a vertex attribute node.
+- `attributeArray` (func) — Creates a storage buffer node for an element count and type.
+- `barrelMask` (func) — Returns 1 inside the 0...1 UV range and 0 outside it.
+- `barrelUV` (func) — Creates barrel-distorted UV coordinates for CRT display effects.
+- `bayer16` (func) — Samples a generated 16x16 Bayer matrix texture at the supplied UV.
+- `bayerDither` (func) — Applies a 4x4 Bayer dither offset to a color node.
+- `bilateralBlur` (func) — Applies one separable bilateral blur pass to a texture node.
+- `bindAnalyticNoise` (func) — Returns a function that samples texture-free analytic R2 noise.
+- `bitNot` (func) — Returns the bitwise complement of a node.
+- `bitcast` (func) — Reinterprets the bits of a value in a new type.
+- `bleach` (func) — Applies a bleach bypass color effect to a color node.
+- `blendBurn` (func) — Darkens a base color using a blend color with a color-burn blend mode.
+- `blendColor` (func) — Composites two RGBA colors with normal alpha blending.
+- `blendDodge` (func) — Lightens a base color using a blend color with a color-dodge blend mode.
+- `blendOverlay` (func) — Increases contrast using a blend color with an overlay blend mode.
+- `blendScreen` (func) — Lightens a base color using a blend color with a screen blend mode.
+- `bool` (func) — Returns a boolean node.
+- `bool` (func) — Converts a node to boolean.
+- `bool` (func) — Returns a false boolean node.
+- `boxBlur` (func) — Applies a single-pass box blur to a texture node.
+- `bumpNormal` (func) — Builds a screen-space bump normal from a world-space height field.
+- `bvec2` (func) — Creates a bvec2 node from boolean components.
+- `bvec2` (func) — Creates a bvec2 node from boolean nodes.
+- `bvec2` (func) — Broadcasts a boolean node to bvec2.
+- `bvec2` (func) — Broadcasts a boolean scalar to bvec2.
+- `bvec2` (func) — Returns a zero bvec2 node.
+- `bvec3` (func) — Creates a bvec3 node from boolean components.
+- `bvec3` (func) — Creates a bvec3 node from boolean nodes.
+- `bvec3` (func) — Broadcasts a boolean node to bvec3.
+- `bvec3` (func) — Broadcasts a boolean scalar to bvec3.
+- `bvec3` (func) — Returns a zero bvec3 node.
+- `bvec4` (func) — Creates a bvec4 node from boolean components.
+- `bvec4` (func) — Creates a bvec4 node from boolean nodes.
+- `bvec4` (func) — Broadcasts a boolean node to bvec4.
+- `bvec4` (func) — Broadcasts a boolean scalar to bvec4.
+- `bvec4` (func) — Returns a zero bvec4 node.
+- `cameraNormalMatrix` (func) — Creates a node for the camera normal matrix.
+- `cameraPosition` (func) — Creates a node for the camera world position.
+- `cameraProjectionMatrix` (func) — Creates a node for the camera projection matrix.
+- `cameraViewMatrix` (func) — Creates a node for the camera view matrix.
+- `cbrt` (func) — Returns the cube root with sign handling for negative values.
+- `cdl` (func) — Applies a Color Decision List (CDL) grade to an RGBA color.
+- `ceil` (func) — Returns the ceiling of a value.
+- `checker` (func) — Creates a 2x2 checkerboard pattern from UV coordinates.
+- `chromaticAberration` (func) — Applies chromatic aberration by sampling red, green, and blue channels at scaled UVs.
+- `cineonToneMapping` (func) — Applies Cineon tone mapping with exposure.
+- `circle` (func) — Returns a radial gradient from center (white) to edges (black).
+- `clamp` (func) — Clamps a value between bounds.
+- `clamp` (func) — Clamps a value between scalar bounds.
+- `clipAABB` (let) — Optimized AABB clipping for temporal anti-aliasing.
+- `color` (func) — Creates a color node from a hexadecimal sRGB color.
+- `color` (func) — Creates a color node from a color value.
+- `color` (func) — Creates a color node from linear RGB components.
+- `color` (func) — Converts a node to color.
+- `colorBleeding` (func) — Applies horizontal CRT color bleeding to a texture node.
+- `colorSpaceToWorking` (func) — Converts a color node from a source color space to the working color space.
+- `compute` (func) — Creates a compute node from a body node, dispatch count, and workgroup size.
+- `compute` (func) — Creates a compute node from a body node, explicit dispatch size, and workgroup size.
+- `computeHaltonOffsets` (func) — Computes Halton(2, 3) jitter offsets.
+- `computeKernel` (func) — Creates a compute kernel node from a body node and workgroup size.
+- `cond` (func) — Selects between two nodes based on a condition.
+- `convert` (func) — Converts a node to another type.
+- `convertColorSpace` (func) — Converts a color node from one color space to another.
+- `cos` (func) — Returns the cosine.
+- `cosh` (func) — Returns the hyperbolic cosine.
+- `countLeadingZeros` (func) — Counts consecutive zero bits from the most significant bit.
+- `countOneBits` (func) — Counts set bits in an integer value.
+- `countTrailingZeros` (func) — Counts consecutive zero bits from the least significant bit.
+- `cross` (func) — Returns the cross product.
+- `curlNoise` (let) — 3D curl noise vector.
+- `dFdx` (func) — Returns the derivative in screen x.
+- `dFdy` (func) — Returns the derivative in screen y.
+- `decrement` (func) — Returns the pre-mutation value of a variable node after decrementing it.
+- `decrementBefore` (func) — Returns the post-mutation value of a variable node after decrementing it.
+- `defaultBuildStages` (let) — Default build stages in execution order.
+- `defaultShaderStages` (let) — Default shader stages in execution order.
+- `degrees` (func) — Converts radians to degrees.
+- `denoise` (func) — Applies a 16-tap bilateral denoise to a texture node using luminance, depth, and normal weights.
+- `depthAwareBlend` (func) — Performs a depth-aware blend between a base scene and a secondary effect.
+- `depthAwareBlur` (func) — Applies one separable, depth-aware blur pass to a texture node.
+- `determinant` (func) — Returns the determinant of a matrix.
+- `difference` (func) — Returns the absolute difference between two values.
+- `directPointLight` (func) — Computes the direction and attenuated color of a point light.
+- `discard` (func) — Discards the current fragment.
+- `distance` (func) — Returns the distance between two points.
+- `dof` (func) — Applies a depth-based disc blur to a color texture node.
+- `dot` (func) — Returns the dot product.
+- `dot4I8Packed` (func) — Computes the dot product of four signed 8-bit components packed into each input.
+- `dot4U8Packed` (func) — Computes the dot product of four unsigned 8-bit components packed into each input.
+- `dotScreen` (func) — Applies a dot-screen halftone pattern to a color node.
+- `drawIndex` (let) — The draw call index builtin.
+- `equirectDirPdf` (let) — Solid-angle PDF of a direction under equirectangular mapping.
+- `equirectDirection` (func) — Computes a direction vector from equirectangular UV coordinates.
+- `equirectUV` (func) — Computes equirectangular UV coordinates from a direction vector.
+- `equirectUvToDir` (let) — Equirectangular UV to direction conversion.
+- `exp` (func) — Returns e raised to the power of the input.
+- `exp2` (func) — Returns 2 raised to the power of the input.
+- `faceForward` (func) — Faces a vector toward a reference.
+- `film` (func) — Applies a procedural film grain effect to a color node.
+- `flickerReduction` (let) — Blends current and history color with luminance-weighted flicker reduction.
+- `float` (func) — Converts a value or node to a float node.
+- `float` (func) — Converts a value or node to a float node.
+- `float` (func) — Converts a value or node to a float node.
+- `float` (func) — Converts a node to float.
+- `float` (func) — Returns a zero float node.
+- `floatBitsToInt` (func) — Reinterprets float bits as a signed integer.
+- `floatBitsToUint` (func) — Reinterprets float bits as an unsigned integer.
+- `floor` (func) — Returns the floor of a value.
+- `fract` (func) — Returns the fractional part of a value.
+- `frameGroup` (func) — Returns the shared frame uniform group.
+- `frontFacing` (func) — Creates a node that reports whether the fragment is front-facing.
+- `fsr1` (func) — Applies a sharpened spatial upscale filter to a texture node.
+- `fwidth` (func) — Returns the derivative width.
+- `fxaa` (func) — Applies a luminance-edge FXAA-style anti-aliasing filter to a texture node.
+- `gain` (func) — Remaps the unit interval with a gain shape controlled by k.
+- `gaussianBlur` (func) — Applies one separable Gaussian blur pass to a texture node.
+- `getAlignmentFromType` (func) — Returns the alignment requirement in four-byte elements.
+- `getBitonicDisperseIndices` (let) — Returns the indices compared in a bitonic disperse operation.
+- `getBitonicFlipIndices` (let) — Returns the indices compared in a bitonic flip operation.
+- `getComponentType` (func) — Returns the scalar component type for a node type.
+- `getDistanceAttenuation` (func) — Returns the distance falloff of a point or spot light.
+- `getGroundProjectedNormal` (let) — Projects a world position onto a ground-clipped sphere for environment cube sampling.
+- `getLengthFromType` (func) — Returns the number of scalar components for a node type.
+- `getMemoryLengthFromType` (func) — Returns the MSL-style memory length in four-byte elements.
+- `getScreenPosition` (func) — Computes a screen-space UV position from a view-space position.
+- `getScreenPositionFromClip` (func) — Converts a clip-space position into a screen-space UV position.
+- `getShIrradianceAt` (func) — Evaluates spherical harmonics irradiance for a unit normal.
+- `getSpecularDominantFactor` (let) — Specular dominant factor for parallax-corrected ray length.
+- `getTextureType` (func) — Returns the sampled value type for a texture.
+- `getTypeFromLength` (func) — Returns the node data type for a component count.
+- `getValueFromType` (func) — Creates a default Swift value for a node type.
+- `getValueType` (func) — Infers a node type name from a Swift value.
+- `ggxReflectionSample` (func) — Importance-samples the GGX/VNDF specular lobe.
+- `ggxReflectionStructType` (let) — Structure returned by ggxReflectionSample.
+- `globalId` (let) — The builtin three-dimensional global invocation index.
+- `godrays` (func) — Applies radial god-ray accumulation toward a sun position over a texture node.
+- `grayscale` (func) — Computes the grayscale luminance of an RGB color.
+- `hash` (func) — Computes a stable 53-bit hash from a list of integers.
+- `hash` (func) — Generates a hash value in the range [0, 1] from a seed.
+- `hash2d` (let) — Generates a pseudo-random vec2 from a vec2 coordinate.
+- `hash3d` (let) — Generates a pseudo-random vec3 from a vec3 coordinate.
+- `hashArray` (func) — Computes a stable 53-bit hash from an integer array.
+- `hashBlur` (func) — Applies a random-tap hash blur to a texture node.
+- `hashString` (func) — Computes a stable 53-bit hash from a string.
+- `hue` (func) — Rotates the hue of an RGB color by an angle in radians.
+- `increment` (func) — Returns the pre-mutation value of a variable node after incrementing it.
+- `incrementBefore` (func) — Returns the post-mutation value of a variable node after incrementing it.
+- `instanceIndex` (let) — The instance or compute invocation index builtin.
+- `instancedArray` (func) — Creates an instanced storage buffer node for a compute dispatch.
+- `int` (func) — Converts a value or node to an int node.
+- `int` (func) — Converts a node to int.
+- `int` (func) — Returns a zero int node.
+- `intBitsToFloat` (func) — Reinterprets signed integer bits as a float.
+- `interleavedGradientNoise` (func) — Computes interleaved gradient noise from a 2D position.
+- `inverse` (func) — Returns the inverse of a matrix.
+- `inverseSqrt` (func) — Returns the inverse square root.
+- `invocationLocalIndex` (let) — The workgroup-local invocation index builtin.
+- `invocationSubgroupIndex` (let) — The subgroup-local invocation index builtin.
+- `ivec2` (func) — Creates an ivec2 node from integer components.
+- `ivec2` (func) — Broadcasts an integer node to ivec2.
+- `ivec2` (func) — Broadcasts an integer scalar to ivec2.
+- `ivec3` (func) — Creates an ivec3 node from integer components.
+- `ivec3` (func) — Broadcasts an integer node to ivec3.
+- `ivec3` (func) — Broadcasts an integer scalar to ivec3.
+- `ivec4` (func) — Creates an ivec4 node from integer components.
+- `ivec4` (func) — Broadcasts an integer node to ivec4.
+- `ivec4` (func) — Broadcasts an integer scalar to ivec4.
+- `length` (func) — Returns the vector length.
+- `lengthSq` (func) — Returns the squared vector length.
+- `lensDirt` (func) — Applies a lens dirt effect by multiplying blurred scene color and a dirt texture.
+- `linearToneMapping` (func) — Applies linear tone mapping with exposure.
+- `localId` (let) — The builtin three-dimensional local invocation index.
+- `log` (func) — Returns the natural logarithm.
+- `log2` (func) — Returns the base-2 logarithm.
+- `logarithmicDepthToViewZ` (func) — Converts a logarithmic depth value to a view-space Z value.
+- `luminance` (func) — Computes the luminance of an RGB color.
+- `lut3D` (func) — Applies a 3D lookup table color grading effect to a color node.
+- `mat2` (func) — Creates a mat2 node from a matrix value.
+- `mat3` (func) — Creates a mat3 node from a matrix value.
+- `mat3` (func) — Creates a mat3 node from three column vector nodes.
+- `mat3` (func) — Creates a mat3 node from a node.
+- `mat3` (func) — Returns an identity mat3 node.
+- `mat4` (func) — Creates a mat4 node from a matrix value.
+- `mat4` (func) — Creates a mat4 node from a node.
+- `mat4` (func) — Returns an identity mat4 node.
+- `materialReference` (func) — Creates a material property reference node.
+- `max` (func) — Returns the greater of two values.
+- `max` (func) — Returns the greater of a node and a scalar.
+- `min` (func) — Returns the lesser of two values.
+- `min` (func) — Returns the lesser of a node and a scalar.
+- `misPowerHeuristic` (let) — MIS power heuristic with beta = 2.
+- `mix` (func) — Mixes two values by a factor.
+- `mix` (func) — Mixes two values by a scalar factor.
+- `modelDirection` (func) — Creates a node for the model direction.
+- `modelNormalMatrix` (func) — Creates a node for the model normal matrix.
+- `modelPosition` (func) — Creates a node for the model world position.
+- `modelScale` (func) — Creates a node for the model scale.
+- `modelViewMatrix` (func) — Creates a node for the model view matrix.
+- `modelViewPosition` (func) — Creates a node for the model view position.
+- `modelWorldMatrix` (func) — Creates a node for the model world matrix.
+- `motionBlur` (func) — Applies a multi-sample motion blur to a texture node.
+- `mul` (func) — Multiplies two nodes.
+- `mul` (func) — Multiplies a node by a scalar.
+- `mul` (func) — Multiplies a scalar by a node.
+- `mxHextileComputeBlendWeights` (func) — Computes MaterialX hextile blend weights from luminance and tile weights.
+- `mxHextileCoord` (func) — Computes three rotated/scaled hextile samples, derivatives, and blend weights.
+- `negate` (func) — Returns the negated value.
+- `neutralToneMapping` (func) — Applies neutral tone mapping with exposure.
+- `nodeObject` (func) — Returns a shared constant node for a primitive value.
+- `nodeObject` (func) — Returns a shared constant node for a numeric value.
+- `nodeObject` (func) — Returns a shared constant node for a float value.
+- `nodeObject` (func) — Returns a shared constant node for an unsigned integer value.
+- `nodeObject` (func) — Returns an existing node unchanged.
+- `nodeObjectAssignable` (func) — Returns an assignable constant node with an independent instance.
+- `nodeObjectAssignable` (func) — Returns an assignable constant node with an independent instance.
+- `nodeObjectAssignable` (func) — Returns an assignable constant node with an independent instance.
+- `nodeObjectAssignable` (func) — Returns an assignable constant node with an independent instance.
+- `nodeObjectAssignable` (func) — Returns an assignable node, copying shared constants when needed.
+- `nodeObjectAssignable` (func) — Returns an assignable node, copying shared constants when needed.
+- `normalFlat` (func) — Creates a node for the flat view-space normal derived from derivatives.
+- `normalGeometry` (func) — Creates a node for the geometry normal attribute.
+- `normalLocal` (func) — Creates a node for the local-space normal.
+- `normalView` (func) — Creates a node for the view-space normal.
+- `normalWorld` (func) — Creates a node for the world-space normal.
+- `normalize` (func) — Normalizes a vector.
+- `numWorkgroups` (let) — The builtin number of workgroups in the dispatch.
+- `objectGroup` (func) — Returns the object uniform group.
+- `oitPass` (func) — Composites weighted blended OIT accumulation and revealage textures over a beauty texture.
+- `oneMinus` (func) — Returns one minus the value.
+- `orthographicDepthToViewZ` (func) — Converts an orthographic depth value to a view-space Z value.
+- `oscSawtooth` (func) — Returns a sawtooth wave oscillation from a time value.
+- `oscSine` (func) — Returns a sine wave oscillation from a time value.
+- `oscSquare` (func) — Returns a square wave oscillation from a time value.
+- `oscTriangle` (func) — Returns a triangle wave oscillation from a time value.
+- `outputStruct` (func) — Creates an output struct node.
+- `pack4xI8` (func) — Packs the least significant 8 bits of four signed integers into a uint.
+- `pack4xI8Clamp` (func) — Clamps four signed integers to the signed 8-bit range and packs them into a uint.
+- `pack4xU8` (func) — Packs the least significant 8 bits of four unsigned integers into a uint.
+- `pack4xU8Clamp` (func) — Clamps four unsigned integers to the unsigned 8-bit range and packs them into a uint.
+- `packHalf2x16` (func) — Packs a 2-component vector into half-precision components.
+- `packNormalToRGB` (func) — Packs a normal vector into a color value.
+- `packSnorm2x16` (func) — Packs a normalized signed 2-component vector into 16-bit components.
+- `packSnorm4x8` (func) — Packs a normalized signed 4-component vector into 8-bit components.
+- `packUnorm2x16` (func) — Packs a normalized unsigned 2-component vector into 16-bit components.
+- `packUnorm4x8` (func) — Packs a normalized unsigned 4-component vector into 8-bit components.
+- `parabola` (func) — Remaps the [0, 1] interval to [0, 1] with corners at zero and center at one.
+- `parallaxBarrierPass` (func) — Combines left and right texture nodes using alternating scanline rows for a parallax barrier display.
+- `pcurve` (func) — Remaps the unit interval with independent control of each side of the curve.
+- `permute` (let) — Permutation polynomial used by simplex noise.
+- `perspectiveDepthToViewZ` (func) — Converts a perspective depth value to a view-space Z value.
+- `positionGeometry` (func) — Creates a node for the geometry position attribute.
+- `positionLocal` (func) — Creates a node for the local-space vertex position.
+- `positionView` (func) — Creates a node for the view-space vertex position.
+- `positionViewDirection` (func) — Creates a node for the normalized view-space position direction.
+- `positionWorld` (func) — Creates a node for the world-space vertex position.
+- `positionWorldDirection` (func) — Creates a node for the normalized world-space position direction.
+- `posterize` (func) — Posterizes a value into a smaller number of steps.
+- `pow` (func) — Raises a value to a power.
+- `pow` (func) — Raises a value to a power.
+- `pow2` (func) — Returns a number raised to the power of two.
+- `pow3` (func) — Returns a number raised to the power of three.
+- `pow4` (func) — Returns a number raised to the power of four.
+- `premultipliedGaussianBlur` (func) — Deprecated premultiplied-alpha Gaussian blur wrapper.
+- `premultiplyAlpha` (func) — Scales the RGB channels of a color by its alpha channel.
+- `projectionMatrix` (func) — Creates a node for the projection matrix.
+- `property` (func) — Creates a property node.
+- `radialBlur` (func) — Applies a radial screen-space blur around a center point.
+- `radians` (func) — Converts degrees to radians.
+- `reciprocal` (func) — Returns the reciprocal.
+- `recurrentDenoise` (func) — Applies recurrent denoising by combining a denoised frame with an optional history texture.
+- `reflect` (func) — Reflects a vector about a normal.
+- `refract` (func) — Computes a refraction vector.
+- `refract` (func) — Computes a refraction vector with a scalar ratio.
+- `reinhardToneMapping` (func) — Applies Reinhard tone mapping with exposure.
+- `remap` (func) — Remaps a value from one range into another range.
+- `remapClamp` (func) — Remaps a value from one range into another range and clamps the result.
+- `renderGroup` (func) — Returns the shared render uniform group.
+- `retroPass` (func) — Applies pixelation and color posterization to a texture node.
+- `rgbShift` (func) — Separates and offsets red, green, and blue channels for an RGB shift effect.
+- `rotate` (func) — Applies a rotation to a 2D or 3D position.
+- `rotateUV` (func) — Rotates UV coordinates around a center point in radians.
+- `round` (func) — Returns the rounded value.
+- `sRGBTransferEOTF` (func) — Converts an sRGB color to linear-sRGB.
+- `sRGBTransferOETF` (func) — Converts a linear-sRGB color to sRGB.
+- `sampleCurrentDepth` (func) — Samples the 3x3 neighborhood of a depth texel and returns closest/farthest depth.
+- `samplePreviousDepth` (func) — Samples the previous depth buffer and reprojects it into the current view.
+- `sampler` (func) — Creates a sampler node for a texture.
+- `sampler` (func) — Returns a sampler node for an existing texture node.
+- `saturate` (func) — Clamps a value to the unit range.
+- `saturation` (func) — Super-saturates or desaturates an RGB color.
+- `scanlines` (func) — Applies animated CRT scanlines to a color node.
+- `select` (func) — Selects between two nodes based on a condition.
+- `sepia` (func) — Applies sepia color grading to a color node.
+- `sharedUniformGroup` (func) — Creates a shared uniform group.
+- `sharpen` (func) — Applies contrast-adaptive RCAS sharpening to a texture node.
+- `shiftLeft` (func) — Shifts a node left by a shift amount.
+- `shiftRight` (func) — Shifts a node right by a shift amount.
+- `sign` (func) — Returns the sign of a value.
+- `sin` (func) — Returns the sine.
+- `sinc` (func) — Returns a phase-shifted sinus curve that starts and ends at zero.
+- `sinh` (func) — Returns the hyperbolic sine.
+- `smaa` (func) — Applies a morphological luminance-edge anti-aliasing filter to a texture node.
+- `smoothstep` (func) — Returns a smooth Hermite interpolation between bounds.
+- `snoise` (let) — 3D simplex noise.
+- `snoiseVec3` (let) — 3D simplex noise vector with three independent samples.
+- `sobel` (func) — Applies Sobel edge detection to a texture node and returns gradient magnitude.
+- `softParticles` (func) — Computes a soft-particle opacity node from scene depth and view-space position.
+- `spherizeUV` (func) — Applies a spherical warp to UV coordinates.
+- `split` (func) — Creates a split node extracting vector components.
+- `spritesheetUV` (func) — Computes texture coordinates for an animated sprite sheet.
+- `sqrt` (func) — Returns the square root.
+- `ssgi` (func) — Applies a depth- and normal-aware screen-space global illumination bounce over texture nodes.
+- `sss` (func) — Applies a depth-thickness screen-space subsurface scattering tint over texture nodes.
+- `stack` (func) — Adds a node to the evaluation graph for its side effects and returns it.
+- `step` (func) — Steps between two values.
+- `step` (func) — Steps between a scalar edge and a value.
+- `stereoPass` (func) — Combines left and right texture nodes side by side for a stereoscopic display.
+- `storage` (func) — Creates a storage buffer node with a storage attribute.
+- `storageBarrier` (func) — Synchronizes storage buffer accesses across a workgroup.
+- `storageTexture` (func) — Creates a storage texture node.
+- `storageTexture` (func) — Creates a storage texture node from an existing storage texture node.
+- `structType` (func) — Creates a structure type node.
+- `structValue` (func) — Builds a structure value node.
+- `subgroupAdd` (func) — Reduces a value by addition across a subgroup.
+- `subgroupAll` (func) — Returns true when a predicate is true for every active lane in a subgroup.
+- `subgroupAnd` (func) — Reduces values by bitwise and across a subgroup.
+- `subgroupAny` (func) — Returns true when a predicate is true for any active lane in a subgroup.
+- `subgroupBallot` (func) — Returns a four-word ballot mask of a subgroup predicate.
+- `subgroupBroadcast` (func) — Broadcasts a value from a specific lane in a subgroup.
+- `subgroupBroadcastFirst` (func) — Broadcasts a value from the first active lane in a subgroup.
+- `subgroupElect` (func) — Returns true when the current invocation is the first active lane in its subgroup.
+- `subgroupExclusiveAdd` (func) — Computes an exclusive prefix sum across a subgroup.
+- `subgroupExclusiveMul` (func) — Computes an exclusive prefix product across a subgroup.
+- `subgroupInclusiveAdd` (func) — Computes an inclusive prefix sum across a subgroup.
+- `subgroupInclusiveMul` (func) — Computes an inclusive prefix product across a subgroup.
+- `subgroupIndex` (let) — The subgroup index builtin.
+- `subgroupMax` (func) — Returns the maximum value across a subgroup.
+- `subgroupMin` (func) — Returns the minimum value across a subgroup.
+- `subgroupMul` (func) — Reduces a value by multiplication across a subgroup.
+- `subgroupOr` (func) — Reduces values by bitwise or across a subgroup.
+- `subgroupShuffle` (func) — Reads a value from a specific lane in a subgroup.
+- `subgroupShuffleDown` (func) — Reads a value from a higher lane selected by adding a delta.
+- `subgroupShuffleUp` (func) — Reads a value from a lower lane selected by subtracting a delta.
+- `subgroupShuffleXor` (func) — Reads a value from a lane selected by xoring the current lane with a mask.
+- `subgroupSize` (let) — The builtin subgroup size.
+- `subgroupXor` (func) — Reduces values by bitwise xor across a subgroup.
+- `taaCurrentDepthStructType` (let) — Structure returned by sampleCurrentDepth.
+- `taau` (func) — Applies a temporal anti-aliasing upscale blend between current and history texture nodes.
+- `tan` (func) — Returns the tangent.
+- `tanh` (func) — Returns the hyperbolic tangent.
+- `temporalReproject` (func) — Blends current and history texture frames using a configurable damp factor.
+- `texture` (func) — Creates a texture node sampling a texture with optional coordinates.
+- `texture` (func) — Creates a texture node without a texture value; assign one before rendering.
+- `texture3D` (func) — Creates a 3D texture sampling node.
+- `textureBarrier` (func) — Synchronizes storage texture accesses across a workgroup.
+- `textureStore` (func) — Stores a value into a storage texture.
+- `textureStore` (func) — Stores a value into a storage texture node.
+- `traa` (func) — Applies temporal reprojection anti-aliasing with neighborhood color clamping.
+- `transformDirection` (func) — Transforms a direction by a matrix.
+- `transition` (func) — Creates a transition between two texture nodes with an optional transition mask texture.
+- `transpose` (func) — Transposes a matrix.
+- `trunc` (func) — Returns the truncated value.
+- `uint` (func) — Converts a value or node to an unsigned int node.
+- `uint` (func) — Converts a value to an unsigned int node.
+- `uint` (func) — Converts a node to unsigned int.
+- `uint` (func) — Returns a zero unsigned int node.
+- `uintBitsToFloat` (func) — Reinterprets unsigned integer bits as a float.
+- `uniform` (func) — Creates a uniform node backed by a Swift value.
+- `uniformGroup` (func) — Creates a uniform group.
+- `unpack4xI8` (func) — Unpacks a uint into four sign-extended signed 8-bit components.
+- `unpack4xU8` (func) — Unpacks a uint into four zero-extended unsigned 8-bit components.
+- `unpackHalf2x16` (func) — Unpacks half-precision components into a 2-component vector.
+- `unpackNormal` (func) — Unpacks a tangent-space normal from its X and Y components.
+- `unpackRGBToNormal` (func) — Unpacks a color value into a normal vector.
+- `unpackSnorm2x16` (func) — Unpacks normalized signed 16-bit components into a 2-component vector.
+- `unpackSnorm4x8` (func) — Unpacks normalized signed 8-bit components into a 4-component vector.
+- `unpackUnorm2x16` (func) — Unpacks normalized unsigned 16-bit components into a 2-component vector.
+- `unpackUnorm4x8` (func) — Unpacks normalized unsigned 8-bit components into a 4-component vector.
+- `unpremultiplyAlpha` (func) — Divides the RGB channels of a color by its alpha channel.
+- `uv` (func) — Creates a UV node for a channel.
+- `uvec2` (func) — Creates a uvec2 node from unsigned components.
+- `uvec2` (func) — Creates a uvec2 node from component nodes.
+- `uvec2` (func) — Broadcasts an unsigned integer node to uvec2.
+- `uvec2` (func) — Broadcasts an unsigned integer scalar to uvec2.
+- `uvec3` (func) — Creates a uvec3 node from unsigned components.
+- `uvec3` (func) — Broadcasts an unsigned integer node to uvec3.
+- `uvec3` (func) — Broadcasts an unsigned integer scalar to uvec3.
+- `uvec4` (func) — Creates a uvec4 node from unsigned components.
+- `uvec4` (func) — Broadcasts an unsigned integer node to uvec4.
+- `uvec4` (func) — Broadcasts an unsigned integer scalar to uvec4.
+- `varying` (func) — Creates a varying node.
+- `varyingProperty` (func) — Creates a varying property node.
+- `vec2` (func) — Creates a vec2 node from a value.
+- `vec2` (func) — Creates a vec2 node from scalar components.
+- `vec2` (func) — Creates a vec2 node from component nodes.
+- `vec2` (func) — Creates a vec2 node from a node and a scalar component.
+- `vec2` (func) — Creates a vec2 node from a scalar and a node component.
+- `vec2` (func) — Broadcasts a scalar node to vec2.
+- `vec2` (func) — Returns a zero vec2 node.
+- `vec3` (func) — Creates a vec3 node from a value.
+- `vec3` (func) — Creates a vec3 node from scalar components.
+- `vec3` (func) — Creates a vec3 node from component nodes.
+- `vec3` (func) — Creates a vec3 node from two nodes and a scalar.
+- `vec3` (func) — Creates a vec3 node from a node, a scalar, and a node.
+- `vec3` (func) — Creates a vec3 node from a scalar, a node, and a node.
+- `vec3` (func) — Creates a vec3 node from a node, two scalars.
+- `vec3` (func) — Creates a vec3 node from a scalar, a node, and a scalar.
+- `vec3` (func) — Creates a vec3 node from two scalars and a node.
+- `vec3` (func) — Broadcasts a scalar node to vec3.
+- `vec3` (func) — Returns a zero vec3 node.
+- `vec4` (func) — Creates a vec4 node from a value.
+- `vec4` (func) — Creates a vec4 node from a color.
+- `vec4` (func) — Creates a vec4 node from scalar components.
+- `vec4` (func) — Creates a vec4 node from component nodes.
+- `vec4` (func) — Creates a vec4 node from a vec3 node and a scalar alpha.
+- `vec4` (func) — Creates a vec4 node from a vec3 node and an alpha node.
+- `vec4` (func) — Broadcasts a scalar node to vec4.
+- `vec4` (func) — Returns a zero vec4 node.
+- `vectorComponents` (let) — Vector component suffixes accepted by swizzles.
+- `vertexIndex` (let) — The vertex index builtin.
+- `vibrance` (func) — Selectively enhances the intensity of less saturated RGB colors.
+- `viewMatrix` (func) — Creates a node for the view matrix.
+- `viewZToLogarithmicDepth` (func) — Converts a view-space Z value to a logarithmic depth value.
+- `viewZToOrthographicDepth` (func) — Converts a view-space Z value to an orthographic depth value.
+- `viewZToPerspectiveDepth` (func) — Converts a view-space Z value to a perspective depth value.
+- `viewZToReversedOrthographicDepth` (func) — Converts a view-space Z value to a reversed orthographic depth value.
+- `viewZToReversedPerspectiveDepth` (func) — Converts a view-space Z value to a reversed perspective depth value.
+- `viewportDepthTexture` (func) — Creates a viewport depth texture node.
+- `viewportMipTexture` (func) — Creates a viewport texture node with mipmap generation enabled.
+- `viewportTexture` (func) — Creates a viewport texture node.
+- `vignette` (func) — Applies a radial CRT vignette to a color node.
+- `vogelDiskSample` (func) — Returns a Vogel disk sample point for a sample index and rotation angle.
+- `voronoi2d` (let) — Animated 2D Voronoi noise returning the squared distance to the closest feature point.
+- `voronoi3d` (let) — Animated 3D Voronoi noise returning the squared distance to the closest feature point.
+- `workgroupArray` (func) — Creates a workgroup-scoped shared array.
+- `workgroupBarrier` (func) — Synchronizes all invocations in a workgroup.
+- `workgroupId` (let) — The builtin three-dimensional workgroup index.
+- `workingToColorSpace` (func) — Converts a color node from the working color space to a target color space.

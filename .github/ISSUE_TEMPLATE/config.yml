@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://xquezme.github.io/three-swift/
+    about: Guides, API reference, and the migration guide.
+  - name: Security report
+    url: https://github.com/xquezme/three-swift/security/advisories/new
+    about: Report vulnerabilities privately.

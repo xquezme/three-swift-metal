@@ -1,0 +1,69 @@
+name: Bug report
+title: "[Bug]: "
+description: Report a crash, incorrect rendering, or unexpected behavior in ThreeSwift.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the actual behavior and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: A focused Swift snippet, project, or sample that demonstrates the issue.
+      render: swift
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: ThreeSwift version or commit
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform and OS version
+      placeholder: macOS 26.7, iOS 18.2, ...
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Mac or device and GPU
+      placeholder: e.g. M5 Max, iPhone 17 Pro, iOS Simulator
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Renderer / Metal
+        - Scene graph / objects
+        - Geometries / curves
+        - Materials / shaders / nodes
+        - Loaders / exporters
+        - Math / core
+        - Animation / controls / audio
+        - Documentation / tooling
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots, or snapshots
+      description: Paste relevant errors or attach captures that show the issue.
+    validations:
+      required: false

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xquezme.github.io/three-swift/sitemap.xml

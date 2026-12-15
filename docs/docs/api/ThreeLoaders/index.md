@@ -1,0 +1,302 @@
+---
+title: "ThreeLoaders"
+sidebar_label: "ThreeLoaders"
+description: "Public API reference for the ThreeLoaders module."
+---
+
+Public API reference for `ThreeLoaders`. Asset loaders for files, textures, audio, geometry, and glTF following the Three.js API.
+
+## Types
+
+- [`AMFLoader`](AMFLoader.md) — Loads AMF (Additive Manufacturing File) models from XML or ZIP-compressed XML.
+- [`ARButton`](ARButton.md) — Native equivalent of the WebXR ARButton helper.
+- [`AmmoPhysics`](AmmoPhysics.md) — Native equivalent of the WebXR physics AmmoPhysics simulation.
+- [`AnimationLoader`](AnimationLoader.md) — Loads animation clips from JSON files.
+- [`AudioLoader`](AudioLoader.md) — Loads audio files and decodes them into AVAudioPCMBuffer objects.
+- [`BVHLoader`](BVHLoader.md) — Loads BVH skeleton and animation files.
+- [`BitonicSort`](BitonicSort.md) — A bitonic sorter with a native CPU fallback.
+- [`BufferGeometryLoader`](BufferGeometryLoader.md) — Loads BufferGeometry and InstancedBufferGeometry objects from JSON.
+- [`ColladaAnimation`](ColladaAnimation.md) — A parsed animation.
+- [`ColladaAnimationChannel`](ColladaAnimationChannel.md) — A parsed animation channel target.
+- [`ColladaAnimationClip`](ColladaAnimationClip.md) — A parsed animation clip.
+- [`ColladaAnimationComponent`](ColladaAnimationComponent.md) — One animation channel component with its times and values.
+- [`ColladaAnimationSampler`](ColladaAnimationSampler.md) — A parsed animation sampler.
+- [`ColladaAsset`](ColladaAsset.md) — Collada asset metadata.
+- [`ColladaBindJointAxis`](ColladaBindJointAxis.md) — A parsed bound joint axis.
+- [`ColladaBoneBuild`](ColladaBoneBuild.md) — A bone entry collected while building a skeleton.
+- [`ColladaCamera`](ColladaCamera.md) — A parsed camera.
+- [`ColladaCameraOptics`](ColladaCameraOptics.md) — A parsed camera optics block.
+- [`ColladaCameraParameters`](ColladaCameraParameters.md) — Parsed camera projection parameters.
+- [`ColladaComposer`](ColladaComposer.md) — Converts parsed Collada library data into ThreeSwift scene objects.
+- [`ColladaController`](ColladaController.md) — A parsed controller.
+- [`ColladaControllerBuild`](ColladaControllerBuild.md) — Built controller data.
+- [`ColladaDocument`](ColladaDocument.md) — A parsed Collada document with its library, asset metadata, and XML root.
+- [`ColladaEffect`](ColladaEffect.md) — A parsed effect.
+- [`ColladaEffectExtra`](ColladaEffectExtra.md) — A parsed effect extra block.
+- [`ColladaEffectExtraTechnique`](ColladaEffectExtraTechnique.md) — A parsed effect extra technique.
+- [`ColladaEffectExtraTechniqueBump`](ColladaEffectExtraTechniqueBump.md) — A parsed bump texture block.
+- [`ColladaEffectExtraTechniqueBumpTexture`](ColladaEffectExtraTechniqueBumpTexture.md) — A parsed bump texture reference.
+- [`ColladaEffectParameterTexture`](ColladaEffectParameterTexture.md) — A parsed texture extra block.
+- [`ColladaEffectParameterTextureBox`](ColladaEffectParameterTextureBox.md) — A box that breaks the recursive texture extra reference.
+- [`ColladaEffectParameters`](ColladaEffectParameters.md) — Parsed effect technique parameters.
+- [`ColladaEffectProfileCommon`](ColladaEffectProfileCommon.md) — A parsed profile_COMMON effect definition.
+- [`ColladaEffectSampler`](ColladaEffectSampler.md) — A parsed effect sampler.
+- [`ColladaEffectSurface`](ColladaEffectSurface.md) — A parsed effect surface.
+- [`ColladaEffectTechnique`](ColladaEffectTechnique.md) — A parsed effect technique.
+- [`ColladaEffectTexture`](ColladaEffectTexture.md) — A parsed effect texture reference.
+- [`ColladaEffectTextureTechnique`](ColladaEffectTextureTechnique.md) — Parsed texture transform values.
+- [`ColladaEffectTransparent`](ColladaEffectTransparent.md) — A parsed transparent parameter.
+- [`ColladaGeometry`](ColladaGeometry.md) — A parsed geometry.
+- [`ColladaGeometryBuild`](ColladaGeometryBuild.md) — A built geometry for one primitive type.
+- [`ColladaGeometryPrimitive`](ColladaGeometryPrimitive.md) — A parsed geometry primitive.
+- [`ColladaImage`](ColladaImage.md) — A parsed image.
+- [`ColladaInterpolationInfo`](ColladaInterpolationInfo.md) — Interpolation settings collected from animation channels.
+- [`ColladaJointLimits`](ColladaJointLimits.md) — Joint limits.
+- [`ColladaJoints`](ColladaJoints.md) — Parsed joint inputs.
+- [`ColladaKinematics`](ColladaKinematics.md) — Runtime kinematics state for a composed Collada document.
+- [`ColladaKinematicsAttachment`](ColladaKinematicsAttachment.md) — A parsed kinematics attachment.
+- [`ColladaKinematicsJoint`](ColladaKinematicsJoint.md) — A parsed kinematics joint.
+- [`ColladaKinematicsLink`](ColladaKinematicsLink.md) — A parsed kinematics link.
+- [`ColladaKinematicsModel`](ColladaKinematicsModel.md) — A parsed kinematics model.
+- [`ColladaKinematicsScene`](ColladaKinematicsScene.md) — A parsed kinematics scene.
+- [`ColladaKinematicsTransform`](ColladaKinematicsTransform.md) — A parsed kinematics transform.
+- [`ColladaKinematicsTransformValue`](ColladaKinematicsTransformValue.md) — A kinematics transform value.
+- [`ColladaLibrary`](ColladaLibrary.md) — The parsed Collada libraries.
+- [`ColladaLight`](ColladaLight.md) — A parsed light.
+- [`ColladaLightParameters`](ColladaLightParameters.md) — Parsed light parameters.
+- [`ColladaLoader`](ColladaLoader.md) — Loads Collada .dae documents.
+- [`ColladaMaterial`](ColladaMaterial.md) — A parsed material.
+- [`ColladaMatrixKeyframe`](ColladaMatrixKeyframe.md) — A matrix animation keyframe with optional matrix elements.
+- [`ColladaNodeInstance`](ColladaNodeInstance.md) — A parsed node instance.
+- [`ColladaParser`](ColladaParser.md) — Parses Collada XML documents into intermediate data structures.
+- [`ColladaParserEffectParameter`](ColladaParserEffectParameter.md) — A parsed effect parameter value.
+- [`ColladaParserNode`](ColladaParserNode.md) — A parsed scene node.
+- [`ColladaParserSource`](ColladaParserSource.md) — A parsed source array.
+- [`ColladaPhysicsModel`](ColladaPhysicsModel.md) — A parsed physics model.
+- [`ColladaPhysicsRigidBody`](ColladaPhysicsRigidBody.md) — A parsed physics rigid body.
+- [`ColladaPrimitiveInput`](ColladaPrimitiveInput.md) — A geometry primitive input.
+- [`ColladaResult`](ColladaResult.md) — The result of loading a Collada document.
+- [`ColladaSkin`](ColladaSkin.md) — A parsed skin controller.
+- [`ColladaSkinBuild`](ColladaSkinBuild.md) — Built skin data used by the controller and geometry builder.
+- [`ColladaSkinJoint`](ColladaSkinJoint.md) — A skin joint with its inverse bind matrix.
+- [`ColladaTransformData`](ColladaTransformData.md) — A parsed transform value stored on a node.
+- [`ColladaTransformEntry`](ColladaTransformEntry.md) — A transform list entry used by kinematics.
+- [`ColladaVertexWeightInput`](ColladaVertexWeightInput.md) — A vertex weight input.
+- [`ColladaVertexWeights`](ColladaVertexWeights.md) — Parsed vertex weights.
+- [`ColladaVisualScene`](ColladaVisualScene.md) — A parsed visual scene.
+- [`CompressedTextureLoader`](CompressedTextureLoader.md) — Abstract base class for loading compressed texture formats.
+- [`CountingSort`](CountingSort.md) — A reusable counting sort with a native CPU fallback.
+- [`CubeTextureLoader`](CubeTextureLoader.md) — Loads a cube texture from six face images.
+- [`DDSLoader`](DDSLoader.md) — A loader for S3TC compressed DDS textures.
+- [`DRACOExporter`](DRACOExporter.md) — An exporter to compress geometry with the Draco library.
+- [`DRACOExporterError`](DRACOExporterError.md) — Errors thrown while exporting Draco-compressed geometry.
+- [`DRACOLoader`](DRACOLoader.md) — class DRACOLoader
+- [`DRACOLoaderError`](DRACOLoaderError.md) — Errors thrown while decoding Draco-compressed geometry.
+- [`DataTextureLoader`](DataTextureLoader.md) — Abstract base class for loading binary data texture formats.
+- [`EXRHeader`](EXRHeader.md) — Metadata parsed from an OpenEXR file header.
+- [`EXRLoader`](EXRLoader.md) — Loads OpenEXR .exr textures into half-float or float DataTexture data.
+- [`FBXLoader`](FBXLoader.md) — A loader for the FBX format.
+- [`FileLoader`](FileLoader.md) — Loads arbitrary resources from local files or HTTP(S) endpoints.
+- [`Font`](Font.md) — A typeface loaded from typeface JSON data.
+- [`FontLoader`](FontLoader.md) — Loads typeface JSON files and creates a Font.
+- [`GCodeLoader`](GCodeLoader.md) — Loads G-code toolpaths into a Group of line segments.
+- [`GLTF`](GLTF.md) — The result of loading a glTF 2.0 asset.
+- [`GLTFError`](GLTFError.md) — An error raised while parsing a glTF or GLB asset.
+- [`GLTFGaussianSplatLoaderExtension`](GLTFGaussianSplatLoaderExtension.md) — A glTF loader plugin for KHR_gaussian_splatting primitives.
+- [`GLTFLoader`](GLTFLoader.md) — A loader for the glTF 2.0 asset format.
+- [`GLTFLoaderExtension`](GLTFLoaderExtension.md) — The parser used by GLTFLoader to convert glTF JSON and binary data into
+- [`GLTFParser`](GLTFParser.md) — class GLTFParser
+- [`GPGPUComputeNode`](GPGPUComputeNode.md) — A compute operation executed by the native CPU fallback of a GPGPU sort.
+- [`GaussianSplatPLYLoader`](GaussianSplatPLYLoader.md) — A loader for Gaussian splat PLY files, such as those exported by the
+- [`GaussianSplatUtils`](GaussianSplatUtils.md) — Shared helpers for decoding Gaussian splat geometry and covariance data.
+- [`HDRCubeTextureLoader`](HDRCubeTextureLoader.md) — Loads a cube texture from six Radiance HDR faces.
+- [`HDRLoader`](HDRLoader.md) — Loads Radiance RGBE .hdr textures.
+- [`IESLoader`](IESLoader.md) — Loads photometric IES light profile data as a DataTexture.
+- [`IFFParser`](IFFParser.md) — Parses LightWave IFF data into a LightWave Object tree.
+- [`ImageBitmapLoader`](ImageBitmapLoader.md) — Loads images asynchronously into ImageSource values.
+- [`ImageBitmapOptions`](ImageBitmapOptions.md) — Options configuring how an image bitmap is decoded.
+- [`ImageLoader`](ImageLoader.md) — Loads images from URLs or local files and decodes them into ImageSource values.
+- [`JXLLoader`](JXLLoader.md) — Loads JPEG XL images into linear half-float data textures.
+- [`JXLLoaderError`](JXLLoaderError.md) — Errors thrown by JXLLoader.
+- [`JoltPhysics`](JoltPhysics.md) — Native equivalent of the WebXR physics JoltPhysics simulation.
+- [`KMZLoader`](KMZLoader.md) — Loads KMZ archives that contain a Collada model.
+- [`KMZResult`](KMZResult.md) — Result of loading a KMZ archive.
+- [`KSPLATLoader`](KSPLATLoader.md) — Loads Gaussian Splats3D .ksplat files into Gaussian splat geometry.
+- [`KTX2Loader`](KTX2Loader.md) — Loads KTX2 textures into CompressedTexture objects.
+- [`KTX2LoaderError`](KTX2LoaderError.md) — Errors thrown while decoding a KTX2 texture.
+- [`KTXLoader`](KTXLoader.md) — A loader for KTX 1 compressed textures.
+- [`LDrawLoader`](LDrawLoader.md) — Loads LDraw models (.ldr, .dat) into a Group.
+- [`LUT3dlLoader`](LUT3dlLoader.md) — Loads 3DL LUT files.
+- [`LUT3dlResult`](LUT3dlResult.md) — Result of parsing a 3DL LUT file.
+- [`LUTCubeLoader`](LUTCubeLoader.md) — Loads Adobe Cube LUT (.cube) files.
+- [`LUTCubeResult`](LUTCubeResult.md) — Result of parsing a .cube 3D LUT file.
+- [`LUTImageLoader`](LUTImageLoader.md) — Loads color lookup table images as 3D data textures.
+- [`LUTImageResult`](LUTImageResult.md) — Result of loading a LUT image.
+- [`LWO2Parser`](LWO2Parser.md) — Parses LWO2 block chunks for an IFFParser.
+- [`LWO3Parser`](LWO3Parser.md) — Parses LWO3 block chunks for an IFFParser.
+- [`LWOLoadResult`](LWOLoadResult.md) — The meshes and materials produced by LWOLoader.
+- [`LWOLoader`](LWOLoader.md) — Loads LightWave Object files in LWO2 and LWO3 formats.
+- [`LoaderError`](LoaderError.md) — An error raised while loading or parsing an asset.
+- [`LoaderUtils`](LoaderUtils.md) — Utility functions shared by asset loaders.
+- [`MD2Character`](MD2Character.md) — A playable MD2 character composed of a body mesh and optional weapon meshes.
+- [`MD2CharacterComplex`](MD2CharacterComplex.md) — A controllable MD2 character with speed, orientation, and animation blending state.
+- [`MD2Loader`](MD2Loader.md) — Loads Quake II MD2 animated meshes.
+- [`MDDLoader`](MDDLoader.md) — A loader for the MDD animation format.
+- [`MDDLoaderResult`](MDDLoaderResult.md) — Result of parsing an MDD animation file.
+- [`MTLLoader`](MTLLoader.md) — Loads materials from the Material Template Library (.mtl) format.
+- [`MaterialCreator`](MaterialCreator.md) — Creates MeshPhongMaterial instances from parsed MTL material descriptions.
+- [`MaterialLoader`](MaterialLoader.md) — Loads materials from JSON.
+- [`MaterialXArchive`](MaterialXArchive.md) — Contents of a MaterialX zip archive.
+- [`MaterialXArchiveError`](MaterialXArchiveError.md) — Errors thrown while reading a MaterialX archive.
+- [`MaterialXArchiveResolver`](MaterialXArchiveResolver.md) — Resolves files stored inside a MaterialX archive.
+- [`MaterialXArchiveURIResolver`](MaterialXArchiveURIResolver.md) — Resolves a texture URI through an archive, or returns nil when the URI is not archived.
+- [`MaterialXCompileContext`](MaterialXCompileContext.md) — Shared node compilation context for a MaterialX document.
+- [`MaterialXCompileHandler`](MaterialXCompileHandler.md) — Compiles a MaterialX node category into a TSL node.
+- [`MaterialXDocument`](MaterialXDocument.md) — The parsed MaterialX document graph and its translation state.
+- [`MaterialXGeomPropFunction`](MaterialXGeomPropFunction.md) — Returns the geometric property node for a MaterialX geometric property name.
+- [`MaterialXHextileBlendFunction`](MaterialXHextileBlendFunction.md) — Computes hextile blend weights.
+- [`MaterialXHextileCoordFunction`](MaterialXHextileCoordFunction.md) — Computes three rotated and scaled hextile samples.
+- [`MaterialXInterfaceValidator`](MaterialXInterfaceValidator.md) — Validates the node interfaces of a MaterialX XML tree.
+- [`MaterialXLibraryNode`](MaterialXLibraryNode.md) — A node function registered in the MaterialX node library.
+- [`MaterialXLoader`](MaterialXLoader.md) — A loader for MaterialX documents and .mtlx.zip archives.
+- [`MaterialXLoaderOptions`](MaterialXLoaderOptions.md) — Options passed to MaterialXLoader parsing methods.
+- [`MaterialXLog`](MaterialXLog.md) — Collects MaterialX loader diagnostics.
+- [`MaterialXLogCode`](MaterialXLogCode.md) — Codes emitted by the MaterialX loader diagnostics log.
+- [`MaterialXLogCodes`](MaterialXLogCodes.md) — Standard MaterialX diagnostic codes.
+- [`MaterialXLogEntry`](MaterialXLogEntry.md) — Diagnostic entry collected by MaterialXLog.
+- [`MaterialXMatrixInvertFunction`](MaterialXMatrixInvertFunction.md) — Inverts a constant matrix and returns its values in literal order.
+- [`MaterialXNode`](MaterialXNode.md) — One MaterialX XML node in a parsed document.
+- [`MaterialXNodeConverter`](MaterialXNodeConverter.md) — Converts a TSL node to a MaterialX type.
+- [`MaterialXNodeDef`](MaterialXNodeDef.md) — A MaterialX standard library node definition.
+- [`MaterialXNodeDefInput`](MaterialXNodeDefInput.md) — One input declared by a MaterialX node definition.
+- [`MaterialXNodeDefs`](MaterialXNodeDefs.md) — Registry lookup and nodedef resolution for MaterialX nodes.
+- [`MaterialXNodeLibrary`](MaterialXNodeLibrary.md) — The MaterialX standard node library.
+- [`MaterialXNodeResolver`](MaterialXNodeResolver.md) — Builds a TSL node for a MaterialX node before the built-in node library runs.
+- [`MaterialXParseError`](MaterialXParseError.md) — Errors reported by the MaterialX XML parser helpers.
+- [`MaterialXParseOptions`](MaterialXParseOptions.md) — Options used while parsing a MaterialX document.
+- [`MaterialXParseResult`](MaterialXParseResult.md) — The result of parsing a MaterialX document.
+- [`MaterialXScope`](MaterialXScope.md) — The evaluation scope of one MaterialX node instance.
+- [`MaterialXSurfaceApply`](MaterialXSurfaceApply.md) — A surface mapper function that accepts input names and nodes.
+- [`MaterialXSurfaceMapper`](MaterialXSurfaceMapper.md) — A registered surface category and its mapper.
+- [`MaterialXTexcoordFunction`](MaterialXTexcoordFunction.md) — Returns the texture coordinate node for a UV set index.
+- [`MaterialXTextureAddressModes`](MaterialXTextureAddressModes.md) — Texture addressing modes for the U and V axes.
+- [`MaterialXTransformUVFunction`](MaterialXTransformUVFunction.md) — Combines a UV scale, a UV offset, and a UV node.
+- [`MaterialXUVSpaceFunction`](MaterialXUVSpaceFunction.md) — Maps a UV node into bottom-left UV space.
+- [`MaterialXUtils`](MaterialXUtils.md) — Utility helpers shared by MaterialX node translation.
+- [`MaterialXXMLNode`](MaterialXXMLNode.md) — XML element node consumed by the MaterialX parser helpers.
+- [`MeshoptDecoder`](MeshoptDecoder.md) — Decoder for meshoptimizer-compressed glTF buffers.
+- [`MeshoptDecoderError`](MeshoptDecoderError.md) — Errors thrown while decoding meshoptimizer buffers.
+- [`NativePhysicsBody`](NativePhysicsBody.md) — A rigid body inside a native physics simulation.
+- [`OBJLoader`](OBJLoader.md) — Loads Wavefront OBJ geometry into a Group of meshes, lines, and points.
+- [`ObjectLoader`](ObjectLoader.md) — Loads objects and scenes from the JSON Object/Scene format.
+- [`OculusHandModel`](OculusHandModel.md) — An Oculus-style hand model attached to a WebXR hand controller.
+- [`OculusHandPointerModel`](OculusHandPointerModel.md) — An Oculus-style hand pointer model with a pinch-driven pointer cone and cursor.
+- [`PCDLoader`](PCDLoader.md) — Loads Point Cloud Data (.pcd) files into Points.
+- [`PDBLoader`](PDBLoader.md) — A loader for Protein Data Bank (PDB) molecular files.
+- [`PDBLoaderResult`](PDBLoaderResult.md) — Parsed atoms, bonds, and geometries for a PDB file.
+- [`PLYLoader`](PLYLoader.md) — Loads PLY geometry from ASCII and binary little- or big-endian files.
+- [`PVRLoader`](PVRLoader.md) — Loads PVRTC compressed textures from PowerVR container files (.pvr).
+- [`PackedSphericalHarmonicsBand`](PackedSphericalHarmonicsBand.md) — Packed high-order spherical harmonics coefficients for Gaussian splats.
+- [`RGBELoader`](RGBELoader.md) — Deprecated alias for HDRLoader.
+- [`RapierPhysics`](RapierPhysics.md) — Native equivalent of the WebXR physics RapierPhysics simulation.
+- [`Rhino3dmLoader`](Rhino3dmLoader.md) — A loader for Rhinoceros 3D files and objects.
+- [`SPLATLoader`](SPLATLoader.md) — Loads fixed-width .splat Gaussian splat files into geometry.
+- [`SPZLoader`](SPZLoader.md) — Loads compressed 3D Gaussian splat .spz files into geometry.
+- [`SPZLoaderError`](SPZLoaderError.md) — Errors thrown by SPZLoader.
+- [`STLLoader`](STLLoader.md) — Loads STL geometry from ASCII or binary files.
+- [`SVGLoader`](SVGLoader.md) — Loads SVG documents into ShapePath arrays, colors, and styles.
+- [`SVGResult`](SVGResult.md) — The parsed result of an SVG document.
+- [`SpecType`](SpecType.md) — Spec types shared by the USD parsers and composer.
+- [`TDSLoader`](TDSLoader.md) — Loads 3DS models, materials, textures, and mesh transforms.
+- [`TGALoader`](TGALoader.md) — Loads TGA textures into RGBA8 DataTexture data.
+- [`TIFFLoader`](TIFFLoader.md) — A loader for TIFF texture data.
+- [`TTFFontData`](TTFFontData.md) — The typeface data produced by TTFLoader.
+- [`TTFLoader`](TTFLoader.md) — Loads TrueType fonts (.ttf) and converts them into typeface data.
+- [`TextGeometry`](TextGeometry.md) — Generates text geometry from a typeface.
+- [`TextureLoader`](TextureLoader.md) — Loads textures from image URLs or local files.
+- [`ThreeMFLoader`](ThreeMFLoader.md) — Loads 3D Manufacturing Format (.3mf) archives into a Group.
+- [`USDAFieldValue`](USDAFieldValue.md) — A parsed USDA attribute value.
+- [`USDAObject`](USDAObject.md) — A parsed USDA text node.
+- [`USDAParsedData`](USDAParsedData.md) — Parsed USDA spec data keyed by prim path.
+- [`USDAParser`](USDAParser.md) — Parses ASCII USDA text into text trees and spec data.
+- [`USDASpec`](USDASpec.md) — A single USD spec.
+- [`USDASpecFields`](USDASpecFields.md) — Fields of a USD spec.
+- [`USDATimeSamples`](USDATimeSamples.md) — Time samples for an attribute spec.
+- [`USDCParser`](USDCParser.md) — Parses binary USDC crate data into spec data keyed by prim path.
+- [`USDComposer`](USDComposer.md) — Composes a scene graph from parsed USD data.
+- [`USDLoader`](USDLoader.md) — Loads USD, USDA, and USDZ assets.
+- [`USDZLoader`](USDZLoader.md) — Deprecated alias for USDLoader.
+- [`UltraHDRLoader`](UltraHDRLoader.md) — Loads UltraHDR images into linear half-float or float data textures.
+- [`UltraHDRLoaderError`](UltraHDRLoaderError.md) — Errors thrown by UltraHDRLoader.
+- [`VOXChunk`](VOXChunk.md) — A MagicaVoxel model chunk.
+- [`VOXData3DTexture`](VOXData3DTexture.md) — A deprecated 3D texture wrapper around VOXLoader/buildData3DTexture(_:).
+- [`VOXLoader`](VOXLoader.md) — Loads MagicaVoxel .vox models, palettes, and scene graphs.
+- [`VOXMesh`](VOXMesh.md) — A deprecated mesh wrapper around VOXLoader/buildMesh(_:).
+- [`VOXResult`](VOXResult.md) — The result of parsing a MagicaVoxel file.
+- [`VRButton`](VRButton.md) — Native equivalent of the WebXR VRButton helper.
+- [`VRMLLoader`](VRMLLoader.md) — Loads VRML 2.0 scene geometry into a scene graph group.
+- [`VRMLLoaderError`](VRMLLoaderError.md) — Errors thrown by VRMLLoader.
+- [`VTKLoader`](VTKLoader.md) — Loads legacy ASCII VTK geometry into BufferGeometry.
+- [`VTKLoaderError`](VTKLoaderError.md) — Errors thrown by VTKLoader.
+- [`XMLDocument`](XMLDocument.md) — Minimal XML document used when FoundationXML is unavailable.
+- [`XMLElement`](XMLElement.md) — Minimal XML element used when FoundationXML is unavailable.
+- [`XMLNode`](XMLNode.md) — Minimal XML node used when FoundationXML is unavailable.
+- [`XMLNodeKind`](XMLNodeKind.md) — Node kind values for the native XML node fallback.
+- [`XRButton`](XRButton.md) — Native equivalent of the WebXR XRButton helper.
+- [`XRButtonElement`](XRButtonElement.md) — A native platform button view controlled by the XR button helpers.
+- [`XRButtonSession`](XRButtonSession.md) — A native session controlled by a native XR button.
+- [`XRButtonSessionOffer`](XRButtonSessionOffer.md) — Optional native session offer function.
+- [`XRButtonSessionRequest`](XRButtonSessionRequest.md) — Requests a native XR session for a mode and session options.
+- [`XRControllerModel`](XRControllerModel.md) — A controller model group with motion controller and environment map support.
+- [`XRControllerModelFactory`](XRControllerModelFactory.md) — Loads and manages XR controller models using native loaders.
+- [`XRControllerModelFactoryError`](XRControllerModelFactoryError.md) — Errors created by XRControllerModelFactory.
+- [`XRControllerModelLoader`](XRControllerModelLoader.md) — Loads a controller model object from an asset path.
+- [`XRControllerMotionController`](XRControllerMotionController.md) — Native motion controller state attached to a controller model.
+- [`XRControllerProfileResolver`](XRControllerProfileResolver.md) — Resolves a controller profile name and asset path.
+- [`XREstimatedLight`](XREstimatedLight.md) — Environmental lighting estimated from an XR session.
+- [`XRHandMeshModel`](XRHandMeshModel.md) — Hand model backed by a skinned glTF hand asset.
+- [`XRHandModel`](XRHandModel.md) — A hand model container added to a WebXR hand controller.
+- [`XRHandModelFactory`](XRHandModelFactory.md) — Factory for WebXR hand models.
+- [`XRHandPrimitiveModel`](XRHandPrimitiveModel.md) — One of the primitive hand representations produced by XRHandModelFactory.
+- [`XRPlanes`](XRPlanes.md) — A container that turns detected XR planes into thin box meshes.
+- [`XYZLoader`](XYZLoader.md) — A loader for XYZ point cloud files.
+
+## Top-level Declarations
+
+- `DRACO_GLTF_CONFIG` (let) — A loader for Draco-compressed geometry.
+- `MaterialXSurfaceMappings` (let) — Surface mapper functions keyed by MaterialX surface category.
+- `MtlXLibrary` (var) — The MaterialX standard node library keyed by MaterialX node category.
+- `XRControllerModelDefaultProfile` (let) — The default controller profile name.
+- `XRControllerModelDefaultProfilesPath` (let) — The default remote profile asset path for controller models.
+- `applyDisplacement` (func) — Applies the displacement mapper to a node material.
+- `applyDisplacement` (func) — Applies the displacement mapper for a MaterialX node.
+- `applyGltfPbrSurface` (func) — Applies the gltf_pbr mapper to a node material.
+- `applyGltfPbrSurface` (func) — Applies the gltf_pbr mapper for a MaterialX node.
+- `applyOpenPbrSurface` (func) — Applies the open_pbr_surface mapper to a node material.
+- `applyOpenPbrSurface` (func) — Applies the open_pbr_surface mapper for a MaterialX node.
+- `applyStandardSurface` (func) — Applies the standard_surface mapper to a node material.
+- `applyStandardSurface` (func) — Applies the standard_surface mapper for a MaterialX node.
+- `applySurfaceUnlit` (func) — Applies the surface_unlit mapper to a node material.
+- `applySurfaceUnlit` (func) — Applies the surface_unlit mapper for a MaterialX node.
+- `compileNodeFromRegistry` (func) — Compiles a MaterialX node through the registry, boolean conditionals, and node library.
+- `createArchiveResolver` (func) — Creates a file resolver for an extracted MaterialX archive.
+- `createMaterialXCompileRegistry` (func) — Creates the default MaterialX compile handler registry.
+- `createStrictInterfaceValidator` (func) — Creates a validator that checks MaterialX node inputs against resolved node definitions.
+- `getElementsByTagName` (func) — Returns the direct child nodes of xml matching the given node name.
+- `getNodeDefNames` (func) — Returns the names of standard library MaterialX node definitions for a category.
+- `getSupportedSurfaceCategories` (func) — Returns the supported surface categories in registration order.
+- `getSurfaceMapper` (func) — Returns the surface mapper registered for a category.
+- `isZipBuffer` (func) — Returns whether the buffer starts with a zip signature.
+- `mappedGltfPbrInputs` (let) — Input names applied by the gltf_pbr mapper.
+- `mappedOpenPbrInputs` (let) — Input names applied by the open_pbr_surface mapper.
+- `mappedStandardSurfaceInputs` (let) — Input names applied by the standard_surface mapper.
+- `parseFloats` (func) — Splits whitespace-separated text into floating-point values.
+- `parseId` (func) — Removes the leading prefix character from an identifier reference.
+- `parseInts` (func) — Splits whitespace-separated text into integer values.
+- `parseMaterialXNodeTree` (func) — Parses an XML node and its descendants using MaterialX node callbacks.
+- `parseMaterialXText` (func) — Parses XML text into a MaterialX node tree.
+- `parseStrings` (func) — Splits whitespace-separated text into strings.
+- `readMtlxArchive` (func) — Reads and extracts a .mtlx.zip archive.
+- `resolveNodeDef` (func) — Resolves a MaterialX node definition for an XML node instance.
+- `setupWebGLXRFallback` (func) — Installs the native XR fallback hook for a renderer.
+- `surfaceMapperRegistry` (let) — Surface mapper registry keyed by MaterialX surface category.

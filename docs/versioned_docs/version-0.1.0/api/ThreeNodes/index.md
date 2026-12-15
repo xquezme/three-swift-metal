@@ -1,0 +1,287 @@
+---
+title: "ThreeNodes"
+sidebar_label: "ThreeNodes"
+description: "Public API reference for the ThreeNodes module."
+---
+
+Public API reference for `ThreeNodes`. Node graph, TSL authoring, and node materials following the Three.js node system API.
+
+## Types
+
+- [`AssignNode`](AssignNode.md) — Assigns a source node value to a target node.
+- [`AttributeNode`](AttributeNode.md) — A named vertex attribute consumed by the node graph.
+- [`BoolNode`](BoolNode.md) — A node holding a boolean constant.
+- [`BypassNode`](BypassNode.md) — A node that carries out a side-effect node before evaluating another.
+- [`CameraNode`](CameraNode.md) — Reads camera properties and matrices.
+- [`CodeNode`](CodeNode.md) — A node holding native code registered with the shader.
+- [`ColorNode`](ColorNode.md) — A node holding a color constant.
+- [`ConditionalNode`](ConditionalNode.md) — Selects one of two values based on a condition.
+- [`ConstNode`](ConstNode.md) — A constant value embedded directly into generated shader code.
+- [`ContextNode`](ContextNode.md) — Overrides builder context while evaluating a wrapped node.
+- [`ConvertNode`](ConvertNode.md) — Converts a node to another node type.
+- [`DiscardNode`](DiscardNode.md) — Discards the current fragment.
+- [`ExpressionNode`](ExpressionNode.md) — Emits a raw shader expression from generated code.
+- [`FloatNode`](FloatNode.md) — A node holding a single-precision float constant.
+- [`FrontFacingNode`](FrontFacingNode.md) — Reads whether the current fragment is front-facing.
+- [`FunctionCallNode`](FunctionCallNode.md) — Invokes a FunctionNode.
+- [`FunctionNode`](FunctionNode.md) — A user-defined shader function built from nodes.
+- [`IfNode`](IfNode.md) — Generates an if/else statement block.
+- [`InputNode`](InputNode.md) — Base class for nodes that hold a Swift input value.
+- [`IntNode`](IntNode.md) — A node holding an integer constant.
+- [`LoopNode`](LoopNode.md) — Generates a for loop statement.
+- [`MathNode`](MathNode.md) — Applies a built-in shader math function to nodes.
+- [`Matrix3Node`](Matrix3Node.md) — A 3x3 matrix constant node.
+- [`Matrix4Node`](Matrix4Node.md) — A 4x4 matrix constant node.
+- [`MemberNode`](MemberNode.md) — Accesses a named member of a structure node.
+- [`MeshBasicNodeMaterial`](MeshBasicNodeMaterial.md) — A node material that renders an unlit diffuse color with optional texture map.
+- [`ModelNode`](ModelNode.md) — Reads model matrices and derived values.
+- [`Node`](Node.md) — Base class for all nodes in a node graph.
+- [`NodeAccess`](NodeAccess.md) — Storage access qualifiers, reserved for compute and storage nodes.
+- [`NodeAttribute`](NodeAttribute.md) — Describes a vertex attribute consumed by a shader.
+- [`NodeBuildStage`](NodeBuildStage.md) — The build stage currently processed by a node builder.
+- [`NodeBuilder`](NodeBuilder.md) — Base node builder that lowers a node graph into Metal Shading Language.
+- [`NodeBuiltinUniforms`](NodeBuiltinUniforms.md) — Built-in matrix and camera values supplied by the renderer.
+- [`NodeCache`](NodeCache.md) — Internal cache for data associated with nodes during a build.
+- [`NodeCode`](NodeCode.md) — Injected native shader code registered with a node builder.
+- [`NodeError`](NodeError.md) — Errors raised while building a node graph.
+- [`NodeFrame`](NodeFrame.md) — Tracks frame timing and update scheduling for node graphs.
+- [`NodeFunction`](NodeFunction.md) — Base class for native node functions.
+- [`NodeFunctionInput`](NodeFunctionInput.md) — Describes an input of a node function.
+- [`NodeMaterial`](NodeMaterial.md) — A material whose shading is authored as a node graph.
+- [`NodeParser`](NodeParser.md) — Parses node function source into a NodeFunction.
+- [`NodeShaderProgram`](NodeShaderProgram.md) — The generated Metal shader program for a node material.
+- [`NodeShaderStage`](NodeShaderStage.md) — Possible shader stages for node builds.
+- [`NodeTextureBinding`](NodeTextureBinding.md) — A texture and sampler binding produced by a node build.
+- [`NodeType`](NodeType.md) — Data type names used by the node system.
+- [`NodeUniform`](NodeUniform.md) — A uniform value registered by a node builder.
+- [`NodeUniformBinding`](NodeUniformBinding.md) — A uniform field binding produced by a node build.
+- [`NodeUniformField`](NodeUniformField.md) — A field in the generated Metal uniform structure.
+- [`NodeUniformLayout`](NodeUniformLayout.md) — Layout of a generated Metal uniform structure.
+- [`NodeUpdateType`](NodeUpdateType.md) — Update timing for a node's update callbacks.
+- [`NodeVar`](NodeVar.md) — Describes a generated shader variable.
+- [`NodeVarying`](NodeVarying.md) — Describes an interpolated varying passed between stages.
+- [`NormalNode`](NormalNode.md) — Reads the object normal in different coordinate spaces.
+- [`OperatorNode`](OperatorNode.md) — Applies a binary or unary language operator to nodes.
+- [`OutputStructNode`](OutputStructNode.md) — Packs multiple fragment outputs into an output structure.
+- [`ParameterNode`](ParameterNode.md) — A placeholder variable supplied as a function parameter.
+- [`PositionNode`](PositionNode.md) — Reads the object position in different coordinate spaces.
+- [`PropertyNode`](PropertyNode.md) — A named property variable shared across the node graph.
+- [`SplitNode`](SplitNode.md) — Extracts one or more components from a vector node.
+- [`StackNode`](StackNode.md) — Manages an ordered list of statement nodes.
+- [`StructNode`](StructNode.md) — Constructs a value of a generated structure type.
+- [`StructType`](StructType.md) — Describes a generated structure type.
+- [`StructTypeNode`](StructTypeNode.md) — Describes a structure layout used by StructNode.
+- [`SubBuildNode`](SubBuildNode.md) — Names a sub-build region for debugging and caching boundaries.
+- [`TSL`](TSL.md) — Named TSL constants.
+- [`TempNode`](TempNode.md) — Base class for nodes that generate a default value when nothing else is set.
+- [`TextureNode`](TextureNode.md) — Samples a two-dimensional texture.
+- [`UIntNode`](UIntNode.md) — A node holding an unsigned integer constant.
+- [`UVNode`](UVNode.md) — Reads the primary texture coordinate attribute.
+- [`UniformGroupNode`](UniformGroupNode.md) — A group of uniform nodes that share update timing.
+- [`UniformGroups`](UniformGroups.md) — Shared uniform group definitions.
+- [`UniformNode`](UniformNode.md) — A uniform node whose value is packed into the material constant buffer.
+- [`VarNode`](VarNode.md) — A node that declares its wrapped node in a shader variable.
+- [`VaryingNode`](VaryingNode.md) — A node whose value is interpolated between the vertex and fragment stages.
+- [`Vector2Node`](Vector2Node.md) — A two-component vector node built from a constant or component nodes.
+- [`Vector3Node`](Vector3Node.md) — A three-component vector node built from a constant or component nodes.
+- [`Vector4Node`](Vector4Node.md) — A four-component vector node built from a constant or component nodes.
+- [`VertexColorNode`](VertexColorNode.md) — An attribute node that reads the vertex color attribute.
+
+## Top-level Declarations
+
+- `Fn` (func) — Creates a node function.
+- `Fn` (func) — Creates a node function without inputs.
+- `Fn` (func) — Creates an automatically named node function.
+- `Fn` (func) — Creates an automatically named node function without inputs.
+- `If` (func) — Creates an if statement node.
+- `If` (func) — Creates an if statement node with an else block.
+- `Loop` (func) — Creates a count-based loop node.
+- `Loop` (func) — Creates a count-based loop node with a custom index name.
+- `Loop` (func) — Creates a range-based loop node.
+- `Loop` (func) — Creates a while-style loop node.
+- `abs` (func) — Returns the absolute value.
+- `acos` (func) — Returns the arc cosine.
+- `all` (func) — Tests whether all components are true.
+- `any` (func) — Tests whether any component is true.
+- `asin` (func) — Returns the arc sine.
+- `atan` (func) — Returns the arc tangent.
+- `atan` (func) — Returns the two-argument arc tangent.
+- `attribute` (func) — Creates a vertex attribute node.
+- `bool` (func) — Returns a boolean node.
+- `bool` (func) — Converts a node to boolean.
+- `bool` (func) — Returns a false boolean node.
+- `cameraNormalMatrix` (func) — Creates a node for the camera normal matrix.
+- `cameraPosition` (func) — Creates a node for the camera world position.
+- `cameraProjectionMatrix` (func) — Creates a node for the camera projection matrix.
+- `cameraViewMatrix` (func) — Creates a node for the camera view matrix.
+- `ceil` (func) — Returns the ceiling of a value.
+- `clamp` (func) — Clamps a value between bounds.
+- `clamp` (func) — Clamps a value between scalar bounds.
+- `color` (func) — Creates a color node from a hexadecimal sRGB color.
+- `color` (func) — Creates a color node from a color value.
+- `color` (func) — Creates a color node from linear RGB components.
+- `color` (func) — Converts a node to color.
+- `cond` (func) — Selects between two nodes based on a condition.
+- `convert` (func) — Converts a node to another type.
+- `cos` (func) — Returns the cosine.
+- `cosh` (func) — Returns the hyperbolic cosine.
+- `cross` (func) — Returns the cross product.
+- `dFdx` (func) — Returns the derivative in screen x.
+- `dFdy` (func) — Returns the derivative in screen y.
+- `defaultBuildStages` (let) — Default build stages in execution order.
+- `defaultShaderStages` (let) — Default shader stages in execution order.
+- `degrees` (func) — Converts radians to degrees.
+- `determinant` (func) — Returns the determinant of a matrix.
+- `difference` (func) — Returns the absolute difference between two values.
+- `discard` (func) — Discards the current fragment.
+- `distance` (func) — Returns the distance between two points.
+- `dot` (func) — Returns the dot product.
+- `exp` (func) — Returns e raised to the power of the input.
+- `exp2` (func) — Returns 2 raised to the power of the input.
+- `faceForward` (func) — Faces a vector toward a reference.
+- `float` (func) — Converts a value or node to a float node.
+- `float` (func) — Converts a value or node to a float node.
+- `float` (func) — Converts a value or node to a float node.
+- `float` (func) — Converts a node to float.
+- `float` (func) — Returns a zero float node.
+- `floor` (func) — Returns the floor of a value.
+- `fract` (func) — Returns the fractional part of a value.
+- `frameGroup` (func) — Returns the shared frame uniform group.
+- `frontFacing` (func) — Creates a node that reports whether the fragment is front-facing.
+- `fwidth` (func) — Returns the derivative width.
+- `getAlignmentFromType` (func) — Returns the alignment requirement in four-byte elements.
+- `getComponentType` (func) — Returns the scalar component type for a node type.
+- `getLengthFromType` (func) — Returns the number of scalar components for a node type.
+- `getMemoryLengthFromType` (func) — Returns the MSL-style memory length in four-byte elements.
+- `getTextureType` (func) — Returns the sampled value type for a texture.
+- `getTypeFromLength` (func) — Returns the node data type for a component count.
+- `getValueFromType` (func) — Creates a default Swift value for a node type.
+- `getValueType` (func) — Infers a node type name from a Swift value.
+- `hash` (func) — Computes a stable 53-bit hash from a list of integers.
+- `hashArray` (func) — Computes a stable 53-bit hash from an integer array.
+- `hashString` (func) — Computes a stable 53-bit hash from a string.
+- `int` (func) — Converts a value or node to an int node.
+- `int` (func) — Converts a node to int.
+- `int` (func) — Returns a zero int node.
+- `inverse` (func) — Returns the inverse of a matrix.
+- `inverseSqrt` (func) — Returns the inverse square root.
+- `ivec2` (func) — Creates an ivec2 node from integer components.
+- `ivec3` (func) — Creates an ivec3 node from integer components.
+- `ivec4` (func) — Creates an ivec4 node from integer components.
+- `length` (func) — Returns the vector length.
+- `lengthSq` (func) — Returns the squared vector length.
+- `log` (func) — Returns the natural logarithm.
+- `log2` (func) — Returns the base-2 logarithm.
+- `mat2` (func) — Creates a mat2 node from a matrix value.
+- `mat3` (func) — Creates a mat3 node from a matrix value.
+- `mat3` (func) — Creates a mat3 node from a node.
+- `mat3` (func) — Returns an identity mat3 node.
+- `mat4` (func) — Creates a mat4 node from a matrix value.
+- `mat4` (func) — Creates a mat4 node from a node.
+- `mat4` (func) — Returns an identity mat4 node.
+- `max` (func) — Returns the greater of two values.
+- `max` (func) — Returns the greater of a node and a scalar.
+- `min` (func) — Returns the lesser of two values.
+- `min` (func) — Returns the lesser of a node and a scalar.
+- `mix` (func) — Mixes two values by a factor.
+- `mix` (func) — Mixes two values by a scalar factor.
+- `modelDirection` (func) — Creates a node for the model direction.
+- `modelNormalMatrix` (func) — Creates a node for the model normal matrix.
+- `modelPosition` (func) — Creates a node for the model world position.
+- `modelScale` (func) — Creates a node for the model scale.
+- `modelViewMatrix` (func) — Creates a node for the model view matrix.
+- `modelViewPosition` (func) — Creates a node for the model view position.
+- `modelWorldMatrix` (func) — Creates a node for the model world matrix.
+- `negate` (func) — Returns the negated value.
+- `normalFlat` (func) — Creates a node for the flat view-space normal derived from derivatives.
+- `normalGeometry` (func) — Creates a node for the geometry normal attribute.
+- `normalLocal` (func) — Creates a node for the local-space normal.
+- `normalView` (func) — Creates a node for the view-space normal.
+- `normalWorld` (func) — Creates a node for the world-space normal.
+- `normalize` (func) — Normalizes a vector.
+- `objectGroup` (func) — Returns the object uniform group.
+- `oneMinus` (func) — Returns one minus the value.
+- `outputStruct` (func) — Creates an output struct node.
+- `positionGeometry` (func) — Creates a node for the geometry position attribute.
+- `positionLocal` (func) — Creates a node for the local-space vertex position.
+- `positionView` (func) — Creates a node for the view-space vertex position.
+- `positionViewDirection` (func) — Creates a node for the normalized view-space position direction.
+- `positionWorld` (func) — Creates a node for the world-space vertex position.
+- `positionWorldDirection` (func) — Creates a node for the normalized world-space position direction.
+- `pow` (func) — Raises a value to a power.
+- `pow` (func) — Raises a value to a power.
+- `pow2` (func) — Returns a number raised to the power of two.
+- `pow3` (func) — Returns a number raised to the power of three.
+- `pow4` (func) — Returns a number raised to the power of four.
+- `projectionMatrix` (func) — Creates a node for the projection matrix.
+- `property` (func) — Creates a property node.
+- `radians` (func) — Converts degrees to radians.
+- `reciprocal` (func) — Returns the reciprocal.
+- `reflect` (func) — Reflects a vector about a normal.
+- `refract` (func) — Computes a refraction vector.
+- `refract` (func) — Computes a refraction vector with a scalar ratio.
+- `renderGroup` (func) — Returns the shared render uniform group.
+- `round` (func) — Returns the rounded value.
+- `sampler` (func) — Creates a sampler node for a texture.
+- `sampler` (func) — Returns a sampler node for an existing texture node.
+- `saturate` (func) — Clamps a value to the unit range.
+- `select` (func) — Selects between two nodes based on a condition.
+- `sharedUniformGroup` (func) — Creates a shared uniform group.
+- `sign` (func) — Returns the sign of a value.
+- `sin` (func) — Returns the sine.
+- `sinh` (func) — Returns the hyperbolic sine.
+- `smoothstep` (func) — Returns a smooth Hermite interpolation between bounds.
+- `split` (func) — Creates a split node extracting vector components.
+- `sqrt` (func) — Returns the square root.
+- `stack` (func) — Adds a node to the evaluation graph for its side effects and returns it.
+- `step` (func) — Steps between two values.
+- `step` (func) — Steps between a scalar edge and a value.
+- `structType` (func) — Creates a structure type node.
+- `structValue` (func) — Builds a structure value node.
+- `tan` (func) — Returns the tangent.
+- `tanh` (func) — Returns the hyperbolic tangent.
+- `texture` (func) — Creates a texture node sampling a texture with optional coordinates.
+- `texture` (func) — Creates a texture node without a texture value; assign one before rendering.
+- `transformDirection` (func) — Transforms a direction by a matrix.
+- `transpose` (func) — Transposes a matrix.
+- `trunc` (func) — Returns the truncated value.
+- `uint` (func) — Converts a value or node to an unsigned int node.
+- `uint` (func) — Converts a value to an unsigned int node.
+- `uint` (func) — Converts a node to unsigned int.
+- `uint` (func) — Returns a zero unsigned int node.
+- `uniform` (func) — Creates a uniform node backed by a Swift value.
+- `uniformGroup` (func) — Creates a uniform group.
+- `uv` (func) — Creates a UV node for a channel.
+- `uvec2` (func) — Creates a uvec2 node from unsigned components.
+- `uvec3` (func) — Creates a uvec3 node from unsigned components.
+- `uvec4` (func) — Creates a uvec4 node from unsigned components.
+- `varying` (func) — Creates a varying node.
+- `varyingProperty` (func) — Creates a varying property node.
+- `vec2` (func) — Creates a vec2 node from a value.
+- `vec2` (func) — Creates a vec2 node from scalar components.
+- `vec2` (func) — Creates a vec2 node from component nodes.
+- `vec2` (func) — Creates a vec2 node from a node and a scalar component.
+- `vec2` (func) — Creates a vec2 node from a scalar and a node component.
+- `vec2` (func) — Broadcasts a scalar node to vec2.
+- `vec2` (func) — Returns a zero vec2 node.
+- `vec3` (func) — Creates a vec3 node from a value.
+- `vec3` (func) — Creates a vec3 node from scalar components.
+- `vec3` (func) — Creates a vec3 node from component nodes.
+- `vec3` (func) — Creates a vec3 node from two nodes and a scalar.
+- `vec3` (func) — Creates a vec3 node from a node, a scalar, and a node.
+- `vec3` (func) — Creates a vec3 node from a scalar, a node, and a node.
+- `vec3` (func) — Creates a vec3 node from a node, two scalars.
+- `vec3` (func) — Creates a vec3 node from a scalar, a node, and a scalar.
+- `vec3` (func) — Creates a vec3 node from two scalars and a node.
+- `vec3` (func) — Broadcasts a scalar node to vec3.
+- `vec3` (func) — Returns a zero vec3 node.
+- `vec4` (func) — Creates a vec4 node from a value.
+- `vec4` (func) — Creates a vec4 node from a color.
+- `vec4` (func) — Creates a vec4 node from scalar components.
+- `vec4` (func) — Creates a vec4 node from component nodes.
+- `vec4` (func) — Creates a vec4 node from a vec3 node and a scalar alpha.
+- `vec4` (func) — Creates a vec4 node from a vec3 node and an alpha node.
+- `vec4` (func) — Broadcasts a scalar node to vec4.
+- `vec4` (func) — Returns a zero vec4 node.
+- `vectorComponents` (let) — Vector component suffixes accepted by swizzles.
+- `viewMatrix` (func) — Creates a node for the view matrix.
